@@ -21,7 +21,12 @@ const SEANCES = [
   { d: "2026-09-28", titre: "Kant (1) : le point de vue de la raison pure" },
   { d: "2026-10-05", titre: "Kant (2) : double caractère, antinomies, raison pratique" },
   { d: "2026-10-12", titre: "Kant (3) : formules de l’impératif, devoirs, éducation, culture" },
-  { d: "2026-11-02", titre: "Kant (4) : histoire, paix perpétuelle, règne des fins, jugement de goût" }
+  { d: "2026-11-02", titre: "Kant (4) : histoire, paix perpétuelle, règne des fins, jugement de goût" },
+  { d: "2026-11-09", titre: "Kant (5) : sublime, fin ultime, races ; Comte : la loi des trois états" },
+  { d: "2026-11-16", titre: "Comte : ordre et progrès, théorie cérébrale, religion de l’Humanité" },
+  { d: "2026-11-23", titre: "Heidegger : Dasein, vérité, angoisse, critique de l’humanisme, technique" },
+  { d: "2026-11-30", titre: "Heidegger : le temple ; Lévi-Strauss : structure, inceste, totémisme, Tristes tropiques" },
+  { d: "2026-12-07", titre: "Lévi-Strauss : Race et histoire, critiques ; Penser l’humanité : l’âme, l’animal raisonnable" }
 ];
 
 const AUTEURS_INCONTOURNABLES = [
@@ -231,14 +236,24 @@ const AUTEURS = [
     x: "Sécularisation du « règne de la grâce » de Leibniz. L’humanité est pensée comme communauté morale universelle, plus large que toute communauté politique. Elle se réalise dans les interactions avec autrui : le règne des fins est un horizon. Contre les critiques de l’universalisme abstrait (culturalisme, communautariens, pensée décoloniale) : nier la possibilité de se mettre à la place de l’autre enferme chacun dans son identité.",
     n: ["règne des fins", "universel", "communauté", "autrui", "identité"] },
   { t: "Les maximes du sens commun", s: "2026-11-02", k: "cours", o: "Critique de la faculté de juger, § 40",
-    x: "Penser par soi-même (sans préjugés), penser en se mettant à la place de l’autre, penser de manière conséquente. Se mettre à la place de l’autre par la réflexion et non par le sentiment, en imaginant les objections qu’on peut se faire (pas seulement « penser contre soi », Sartre).",
+    x: "Penser par soi-même (sans préjugés), penser en se mettant à la place de l’autre, penser de manière conséquente. Se mettre à la place de l’autre par la réflexion et non par le sentiment, en imaginant les objections qu’on peut se faire (pas seulement « penser contre soi », Sartre). Se mettre à la place de tout autre, c’est aussi comprendre l’autre. Le jugement de goût invite à penser l’humanité comme un horizon, mais il autorise la divergence : nous ne sommes pas obligés de penser comme les autres. Le sens commun est une Idée, un horizon qui permet de ne pas désespérer de l’humanité. L’être humain se caractérise ainsi par la communicabilité (la capacité d’échanger avec autrui), et non par la simple communication.",
     n: ["jugement", "autrui", "sens commun", "intersubjectivité"] },
   { t: "L’homme, fin ultime de la nature", s: "2026-11-02", k: "cours", o: "Critique de la faculté de juger",
-    x: "La troisième Critique jette un pont entre nature et liberté. L’homme est fin en soi ; la nature est pensée selon la finalité (organismes, finalité sans fin du beau). L’homme comme fin ultime (Endzweck) de la nature articule les deux.",
-    n: ["nature", "liberté", "fin", "finalité"] },
+    x: "La troisième Critique jette un pont entre nature et liberté. L’homme est fin en soi ; la nature est pensée selon la finalité (organismes, finalité sans fin du beau). L’homme comme fin ultime (Endzweck) de la nature articule les deux. Il faut distinguer la fin dernière (intégrer l’homme aux autres êtres de la nature : conception relative de l’homme) et la fin ultime (viser la totalité) ; ce ne sont pas des fins voulues par l’homme, et la nature est ici une sécularisation de la providence. L’homme travaille pour le bonheur mais n’est pas le favori de la nature (verdict pessimiste de Rousseau sur le progrès). Il est « seigneur de la nature » non pour y établir son hégémonie, mais parce que la fin de la nature est subordonnée à sa fin ultime. Ambiguïté : ce n’est pas l’homme particulier qui est fin ultime, mais ce qui le rend digne, sa moralité. Cette relation exclut toute relation morale avec la nature (contrairement à Hans Jonas, Le Principe responsabilité). La nature de l’homme n’est pas fixée : la seule fin naturelle est qu’il n’y en a pas, c’est l’homme qui réalise les fins. Kant rejette la critique rousseauiste des arts et des sciences, mais il faut tenir compte de Rousseau : se développer ne rend pas l’humanité meilleure.",
+    n: ["nature", "liberté", "fin", "finalité", "dignité", "morale"] },
   { t: "« Le beau est le symbole du bien »", s: "2026-11-02", k: "cours", o: "Critique de la faculté de juger",
-    x: "Le beau est l’harmonie libre de l’imagination et de l’entendement ; il plaît sans intérêt, prétend à l’universel et suppose un sens commun. Finalité sans fin (critique de l’art engagé). Le sublime (mathématique ou dynamique) est un désaccord : la raison fait violence à l’imagination. Le jugement de goût est dialogique : il se prête à la discussion. Celui qui éprouve le beau a de bonnes dispositions morales.",
-    n: ["beau", "goût", "jugement", "sublime", "art", "morale"] }
+    x: "Le beau est l’harmonie libre de l’imagination et de l’entendement ; il plaît sans intérêt, prétend à l’universel et suppose un sens commun. Finalité sans fin (critique de l’art engagé). Le sublime (mathématique ou dynamique) est un désaccord : la raison fait violence à l’imagination. Le jugement de goût est dialogique : il se prête à la discussion. Celui qui éprouve le beau a de bonnes dispositions morales. Le lien entre le beau et le bien est le désintérêt : le jugement de goût est désintéressé, et la morale consiste à ne pas favoriser son intérêt particulier. Le jugement désintéressé dans l’art est un indice qu’on peut être un bon sujet moral (reste à savoir si une personne de goût ne peut pas être immorale).",
+    n: ["beau", "goût", "jugement", "sublime", "art", "morale"] },
+  { t: "Le sublime : le rien physique de l’homme révèle sa destination morale", s: "2026-11-09", k: "cours", o: "Critique de la faculté de juger, Analytique du sublime",
+    x: "Dans le beau, il y a harmonie et sentiment d’épanouissement vital ; le sublime est au contraire une violence faite à l’imagination, un désaccord entre la raison et l’imagination. Sublime mathématique : l’absolument grand, qui sature l’imagination (plaisir qui déplaît, la raison n’arrive pas à intégrer ce qu’elle voit). Sublime dynamique : la puissance déchaînée de la nature, éprouvée à condition d’être à l’abri, de l’observer de loin. Par un retour réflexif, l’homme découvre qu’il est le plus grand : ce n’est pas l’homme de chair et d’os qui est sublime, mais quelque chose en lui. Le sublime ne concerne que les idées de la raison, et ce rien physique de l’homme est l’occasion de découvrir sa grandeur, sa destination morale. Le sublime vient du Pseudo-Longin (Du sublime, catégorie du discours ; cf. les maximes de Corneille) et devient une catégorie esthétique au XVIIIe siècle (Burke : ce qui devrait faire peur nous émerveille).",
+    n: ["sublime", "raison", "imagination", "nature", "dignité", "morale"] },
+  { t: "« Le ciel étoilé au-dessus de moi » et la loi morale en moi", s: "2026-11-09", k: "cours", o: "Critique de la raison pratique, Conclusion",
+    c: "Le ciel étoilé au-dessus de moi [et la loi morale en moi].",
+    x: "Le ciel n’est pas une absorption cosmique : il renvoie à la capacité de l’homme à comprendre l’immensément grand, et la conscience de la loi morale en moi me donne un sentiment légitime d’exister. Kant absolutise la moralité : on reconnaît à l’homme le pouvoir d’agir et de réaliser des actions morales dans le monde. Question : la moralité n’est-elle pas un lit de Procuste de l’humanité ? À l’inverse, Pascal use dans les Pensées de procédés rhétoriques pour que l’homme prenne conscience de son insignifiance (« que le cœur de l’homme est creux et plein d’ordure »).",
+    n: ["morale", "loi", "dignité", "finitude"] },
+  { t: "La question des races : une seule souche, aucune race supérieure", s: "2026-11-09", k: "cours", o: "Écrits sur les races (appendice du cours)",
+    x: "Au XVIIIe siècle s’opposent monogénisme et polygénisme ; parler de racisme, c’est en fait viser le racialisme, qui déduit des caractères moraux des caractères physiques (Lévi-Strauss préfère parler de xénophobie). Kant s’accorde avec Buffon pour définir la race par l’interfécondité et retient l’hypothèse monogéniste : une seule espèce, une souche commune, qui permet de ne pas se focaliser sur les différences. La couleur de peau permet d’identifier une pluralité de races, produites par le climat, mais ce ne sont pas des dégénérescences : ce sont des substructures de l’universel. Contre Buffon et Blumenbach, il est impossible de remonter à la couleur originelle de la peau : aucune race n’est supérieure. Kant ne fétichise pas l’origine : l’essentiel est ce que l’humanité fait d’elle-même. Le concept d’humanité n’est pas un cache-misère du colonialisme.",
+    n: ["race", "universel", "espèce", "origine", "racisme"] }
 ]},
 
 /* ============================ ARISTOTE ============================ */
@@ -268,7 +283,13 @@ const AUTEURS = [
     n: ["raison", "équité", "jugement"] },
   { t: "La colère, sentiment de l’injustice", s: "2026-09-21", k: "cours", o: "Rhétorique",
     x: "Pour les aristotéliciens, la colère est le sentiment de l’injustice et le bon orateur sait susciter les passions ; pour les stoïciens, toute passion est une maladie de l’âme.",
-    n: ["passions", "colère", "justice"] }
+    n: ["passions", "colère", "justice"] },
+  { t: "La main, outil universel : la bipédie et la station droite", s: "2026-12-07", k: "cours", o: "Les Parties des animaux ; Métaphysique",
+    x: "Bipédie et station droite inscrivent l’homme dans l’univers : il est « l’animal le plus conforme à la nature », peut observer le cours réglé des astres et est fait pour connaître (cf. l’étymologie fantaisiste d’anthrôpos dans le Cratyle : celui qui regarde vers le ciel). Contre Anaxagore (l’homme est intelligent parce qu’il a une main), Aristote soutient qu’il a une main parce qu’il est intelligent : la main est l’outil universel, polyvalente et non spécialisée (pour Descartes, c’est la raison qui est l’instrument universel). Ces définitions feront obstacle quand on voudra réintégrer l’homme dans la chaîne du vivant (découverte des orangs-outans).",
+    n: ["corps", "propre de l’homme", "animal", "technique", "raison"] },
+  { t: "L’esclave, instrument animé : la forme commune n’implique pas l’égalité", s: "2026-12-07", k: "cours", o: "Politiques, I",
+    x: "L’âme est forme du corps et n’en est pas séparable. Mais la forme commune (la substance seconde, le logos en partage) n’implique pas l’égalité politique : l’esclave représente la partie irrationnelle de l’homme, il ne sait pas se gouverner et il est normal qu’un maître le gouverne ; il est un instrument, une extension de la main du maître. L’Antiquité dénigre le travail manuel, qui dégraderait l’intelligence (Descartes voudra au contraire délivrer l’humanité du fardeau du travail). Seuls les sophistes reconnaissaient l’égalité entre hommes libres et esclaves.",
+    n: ["esclavage", "inégalité", "âme", "travail", "politique"] }
 ]},
 
 /* ============================= PLATON ============================= */
@@ -287,28 +308,154 @@ const AUTEURS = [
   { t: "Participer de l’éternité : reproduction ou contemplation", s: "2026-09-07", k: "cours", o: "Banquet ; Timée",
     c: "Le temps est l’image mobile de l’éternité. (Timée)",
     x: "L’humanité vulgaire participe indirectement de l’éternité par la reproduction (Aphrodite terrestre) ; le sage y participe en contemplant le beau en soi, au terme de la dialectique ascendante : beaux corps, belles âmes, belles sciences, Idée du beau.",
-    n: ["éternité", "beau", "amour", "sagesse", "reproduction"] }
+    n: ["éternité", "beau", "amour", "sagesse", "reproduction"] },
+  { t: "Le corps, tombeau de l’âme (sôma / sêma)", s: "2026-12-07", k: "cours", o: "Phédon ; Gorgias (héritage orphique)",
+    x: "Définition restrictive : « l’homme, c’est l’âme ». Platon reprend à l’orphisme (mouvement religieux pour qui la vie charnelle est impure et qui veut supprimer tout ce qui rapproche de la mort animale) le jeu de mots entre sôma (le corps) et sêma (le tombeau). Le corps est un obstacle à la saisie des vérités intelligibles. Problème : cette dualité risque de séparer l’homme de lui-même. Mais le mépris du corps n’est pas l’ascétisme chrétien : c’est la gymnastique, ne pas être gouverné par le corps.",
+    n: ["âme", "corps", "dualisme", "animal"] },
+  { t: "Le mythe de la chute de l’âme", s: "2026-12-07", k: "cours", o: "Phèdre",
+    x: "L’âme, attelage qui vivait avec les dieux, a perdu ses ailes et chuté dans un corps. Éros, l’amour, lui redonne des ailes : il lui donne la volonté de s’unir à la beauté, de la beauté des corps à la beauté intelligible. Les quadrupèdes, incapables de voir le ciel, ont une vie misérable. Le mythe a une fonction pédagogique.",
+    n: ["âme", "amour", "beau", "mythe", "animal"] },
+  { t: "L’âme tripartite, analogue de la cité juste", s: "2026-12-07", k: "cours", o: "République",
+    x: "Platon étudie l’humanité par l’analogie de l’âme juste et de la cité juste, unité d’éléments qui s’opposent. La cité se divise en trois classes (artisans, gardiens, chefs), l’âme de l’homme juste en trois parties (désirante, énergique, intellective). Une âme incomplète est symbolisée comme une bête discordante.",
+    n: ["âme", "justice", "politique", "animal"] }
 ]},
 
 /* =========================== LÉVI-STRAUSS =========================== */
 { id: "levi-strauss", nom: "Lévi-Strauss", dates: "1908 – 2009", courant: "Anthropologie structurale", majeur: true,
-  intro: "Auteur incontournable du thème (les leçons de l’anthropologie structurale). Apparaît pour l’instant de façon dispersée dans le cours.",
+  intro: "Auteur incontournable du thème (les leçons de l’anthropologie structurale) : l’humanité n’a pas d’essence, elle se déploie dans la pluralité des systèmes de signes et dans l’écart entre les cultures.",
   theses: [
   { t: "Préserver la diversité des cultures", s: "2026-09-21", k: "cours", o: "Race et culture",
-    x: "On ne peut pas supprimer les barrières culturelles : on formerait une homogénéité dangereuse. La destruction de l’identité des cultures est un danger.",
-    n: ["culture", "diversité", "relativisme", "identité"] },
+    a: "Il vaut mieux citer Race et histoire, moins ambigu, et surtout ne pas parler de la situation politique actuelle.",
+    x: "On ne peut pas supprimer les barrières culturelles : on formerait une homogénéité dangereuse. La destruction de l’identité des cultures est un danger. Race et culture bascule vers un jugement de valeur : on ne peut expliquer la culture par la race ; la seule chose naturelle est la faculté de l’homme de se différencier de la nature. Nouveau problème : l’intolérance entre cultures, qui suppose une distance suffisante entre elles. D’où une méfiance redoublée envers la civilisation mondiale, destructrice des « vieux particularismes auxquels revient l’honneur d’avoir créé les valeurs esthétiques et spirituelles qui donnent son prix à la vie ». On ne peut pas jeter ce que les autres nous ont légué.",
+    n: ["culture", "diversité", "relativisme", "identité", "tolérance"] },
   { t: "« Dissoudre l’homme »", s: "2026-10-05", k: "cours", o: "La Pensée sauvage",
-    x: "L’homme ne doit plus se voir comme supérieur, unité, « maître de soi comme de l’univers ». Kant y répond d’avance : la raison pratique limite la dissolution de l’humanité.",
-    n: ["science", "humanité", "anthropocentrisme", "sciences humaines"] },
+    x: "L’homme ne doit plus se voir comme supérieur, unité, « maître de soi comme de l’univers ». Kant y répond d’avance : la raison pratique limite la dissolution de l’humanité. « Dissoudre l’homme » ne veut pas dire le détruire, mais l’intégrer dans un tout plus vaste : les structures cognitives du cerveau seraient dans la continuité des structures de la matière, ce qui donne une vision plus compréhensive de l’humanité, attentive aux sciences de la nature. C’est rejeter une indépendance illusoire, non nier l’homme (contresens fréquent ; cf. Foucault, la « mort de l’homme »). Lévi-Strauss veut « étendre l’humanisme à la mesure de l’humanité » et intègre une vision écologique : à rapprocher du « devoir d’humanité » de Montaigne.",
+    n: ["science", "humanité", "anthropocentrisme", "sciences humaines", "humanisme", "écologie"] },
   { t: "L’échange fonde la société", s: "2026-09-14", k: "cours", o: "Les Structures élémentaires de la parenté",
-    x: "Échange des mots, des biens, des femmes. La prohibition de l’inceste a un volet négatif (interdit) et positif (obligation d’échange). Les cyclopes, sans sacrifice, s’excluent de l’échange.",
+    x: "Échange des mots, des biens, des femmes. La prohibition de l’inceste a un volet négatif (interdit) et positif (obligation d’échange). Les cyclopes, sans sacrifice, s’excluent de l’échange. La prohibition de l’inceste noue la nature et la culture : ce n’est pas un interdit parmi d’autres mais la négation de l’endogamie (une espèce qui se reproduit uniquement par endogamie s’affaiblit), et elle ne s’oppose pas forcément à la nature. Face négative : tu ne t’uniras pas avec les membres de ta famille ; face positive : tu t’uniras avec ceux d’une autre famille. Les règles d’alliance, qui ne sont pas créées par l’individu, peuvent être décalées sur plusieurs générations ; l’interdit a été violé dans plusieurs sociétés sans cesser d’exister.",
     n: ["échange", "société", "inceste", "culture"] },
   { t: "La nostalgie des commencements", s: "2026-09-14", k: "cours", o: "Tristes tropiques ; « Leçon d’écriture »",
-    x: "Lévi-Strauss parle de « la grandeur des commencements », comme s’il regrettait une humanité primitive dont le mode de vie plus simple aurait beaucoup à nous apprendre. Pour lui le symbolique est déjà préfiguré dans la nature.",
+    x: "Lévi-Strauss parle de « la grandeur des commencements », comme s’il regrettait une humanité primitive dont le mode de vie plus simple aurait beaucoup à nous apprendre. Pour lui le symbolique est déjà préfiguré dans la nature. Dans sa Leçon au Collège de France, il parle de « la grandeur indéfinissable des commencements » et de sa nostalgie de la « vie cristalline » des sociétés. Tension : une approche scientifique qui arase toutes les différences, et quelque chose dans l’origine qui l’attire. Tristes tropiques montre pourtant que la société bororo, complexe et hiérarchisée, est une mystification (sa fraternité est une façade impitoyable) ; chez les Nambikwara (harmonie de l’« éros innocent », cf. Diderot, Supplément au voyage de Bougainville), une déviation est peut-être présente dès les commencements. Lévi-Strauss semble réécrire le second Discours de Rousseau.",
     n: ["origine", "nature", "culture", "primitif"] },
   { t: "Une machine à fabriquer des représentations transcendantes", s: "2026-11-02", k: "cours",
     x: "Paradoxe : Lévi-Strauss adopte une approche culturelle de l’humanité tout en considérant qu’il existe chez l’homme une machine universelle à produire des représentations.",
-    n: ["culture", "universel", "culturalisme"] }
+    n: ["culture", "universel", "culturalisme"] },
+  { t: "Le projet d’une science de l’homme : la structure comme modèle", s: "2026-11-30", k: "cours", o: "Anthropologie structurale",
+    x: "Les sciences de la nature recourent au langage mathématique ; dans les sciences sociales, le chercheur se situe dans une société déjà constituée et les sociétés sont des expériences toutes faites, qu’il faut simplifier par un modèle. Il y a un dualisme de l’observateur et de son objet : en situation d’interaction, la conscience peut nous faire prendre position. Durkheim considère les faits sociaux comme des choses, mais se réfère aux représentations collectives, donc à la psychologie : c’est ce qui le distingue de Lévi-Strauss, pour qui la structure est un modèle, une position formaliste de l’objet de connaissance.",
+    n: ["sciences humaines", "science", "méthode", "société"] },
+  { t: "L’humanité se déploie dans les systèmes de signes", s: "2026-11-30", k: "cours", o: "Anthropologie structurale ; Saussure, Cours de linguistique générale",
+    x: "L’anthropologie, d’abord physique et née du colonialisme, est redéfinie par l’ethnologie, qui étudie des objets lointains mais concrets ; le fait social est un fait total (Mauss). Avec Saussure, il n’y a pas de société sans système de signes : la vie sociale consiste à communiquer par des signes (échanges de paroles, de biens, de femmes) et l’humanité se déploie dans tous ces systèmes. On étudie en synchronie (la langue à un moment donné) plutôt qu’en diachronie : il y a une structure commune à toutes les variantes d’un mythe. Le propre de l’humanité n’est pas une essence, mais la capacité de l’esprit humain à mettre en forme l’expérience. L’empathie est insuffisante pour comprendre autrui.",
+    n: ["langage", "culture", "symbole", "propre de l’homme", "échange"] },
+  { t: "La pensée sauvage, science du concret : le bricoleur et l’ingénieur", s: "2026-11-30", k: "cours", o: "La Pensée sauvage",
+    c: "L’univers est objet de pensée, au moins autant que moyen de satisfaire des besoins.",
+    x: "Contre Lévy-Bruhl (une mentalité « prélogique »), il y a de la pensée dans les sociétés traditionnelles : la pensée sauvage est une science du concret. Rupture avec l’évolutionnisme positiviste, pour lequel la science ne commence qu’une fois l’étape du mythe franchie. Le bricoleur, au savoir modeste, crée des instruments avec ce qu’il a, comme le mythe bricole un récit à partir d’éléments de la nature ; l’ingénieur réalise des choses qui n’existent pas. Le mythe transforme par la pensée symbolique l’infrastructure dont il faut tenir compte. La reconnaissance de règles de généalogie complexes ruine le présupposé que les peuples « primitifs » ne pensaient pas.",
+    n: ["mythe", "primitif", "science", "culture"] },
+  { t: "Le totémisme, système de différences", s: "2026-11-30", k: "cours", o: "Le Totémisme aujourd’hui",
+    x: "Chez les Ojibwa, cinq clans correspondent à cinq espèces (poisson, grue, plongeon, ours, orignal). L’erreur est de chercher une relation entre un clan et une espèce : ce sont les écarts entre les animaux qui s’appliquent aux écarts entre les clans. Le totémisme est un système de différences, à comprendre par la linguistique structurale ; c’est un fait intellectuel (logique du sensible) et sociologique (image de la société au prisme de la nature, cf. les castes). « Penser, c’est classer » (Perec). Lévi-Strauss juge « démente » l’hypothèse de Freud (Totem et tabou), qui fait naître l’humanité du parricide originel.",
+    n: ["animal", "mythe", "différence", "religion", "société"] },
+  { t: "La « Leçon d’écriture » : l’écriture, instrument d’asservissement", s: "2026-11-30", k: "cours", o: "Tristes tropiques, chap. XXVIII, « Leçon d’écriture »",
+    x: "Le chef nambikwara, qui ne supporte pas d’être privé de la technique qu’il voit l’ethnologue utiliser, fait semblant d’écrire pour ne pas affaiblir son pouvoir. L’écriture est à l’origine d’un processus d’asservissement de l’humanité à une norme étatique (violence symbolique). Son introduction crée remous et perfidie : son prestige est à la fois repoussé et admiré, et le mal, venu du dehors, est admiré par les Nambikwara, qui ne sont donc pas insensibles au pouvoir. Cf. Platon, Phèdre : l’écriture est un pharmakon, remède et poison.",
+    n: ["langage", "pouvoir", "technique", "primitif"] },
+  { t: "Race et histoire : la critique de l’humanisme abstrait et du faux évolutionnisme", s: "2026-11-30", k: "cours", o: "Race et histoire (1952)",
+    a: "Ne pas entrer dans les considérations sur le racisme dans une copie. Préférer citer Race et histoire plutôt que Race et culture.",
+    x: "Chaque groupe tend à s’identifier à l’humanité (le barbare est celui qui ne parle pas grec, dont le langage ressemble au chant inarticulé des oiseaux). Proclamer l’égalité naturelle des hommes ne la réalise pas : l’humanité est une parce qu’elle est plurielle, et la pluralité n’est pas un moment destiné à converger. Critique du faux évolutionnisme : on ne peut appliquer à l’espèce humaine ce qu’on applique aux espèces animales ; il n’y a pas de série linéaire du progrès, les techniques et les sociétés coexistent. Il faut remplacer le paradigme du temps par celui de l’espace, qui permet de penser plusieurs possibles. Analogie avec la relativité : les sociétés qui vont à notre vitesse nous paraissent en mouvement, les autres immobiles, mais il n’y a pas de société statique. Le progrès procède par sauts, en escalier, comme le cavalier aux échecs : tension entre le hasard (mutations) et l’intention.",
+    n: ["progrès", "histoire", "pluralité", "ethnocentrisme", "relativisme", "universel"] },
+  { t: "Des critères de jugement sans référence aux valeurs", s: "2026-12-07", k: "cours", o: "Race et histoire",
+    x: "Pour juger une société, Lévi-Strauss propose plusieurs critères : l’aptitude à triompher de milieux hostiles (les Eskimos), à réduire les conséquences psychologiques d’un déséquilibre démographique, à théoriser les formes de la solidarité humaine (l’islam). Il ne fait jamais référence aux valeurs : silence signifiant, qui découle du relativisme ethnologique (toutes les sociétés se valent, ce qui interdirait de contester une société qui nie les droits de l’homme). Or l’Occident est la seule civilisation à avoir produit les éléments de sa propre critique, les droits de l’homme (Condorcet contre l’esclavage ; F. Jullien).",
+    n: ["relativisme", "morale", "droits de l’homme", "culture"] },
+  { t: "La contradiction interne de l’histoire de l’humanité : identité et diversité", s: "2026-12-07", k: "cours", o: "Race et histoire",
+    c: "Une humanité confondue dans un genre de vie unique est inconcevable, parce que ce serait une humanité ossifiée.",
+    x: "Cercle vicieux différent de celui de Kant : la collaboration entre les cultures ne suffit pas, car en se rapprochant et en s’identifiant elles produisent une homogénéité qui fait disparaître la diversité qui les rendait fécondes. Il ne faut pas dire que nous sommes « riches de nos différences » : au-delà d’une certaine diversité, il y a un risque de guerre. Lévi-Strauss ne parle pas du multiculturalisme. Cf. Marcuse, L’Homme unidimensionnel (uniformisation par la consommation).",
+    n: ["diversité", "identité", "culture", "histoire", "pluralité"] },
+  { t: "« Les mythes se pensent dans les hommes, et à leur insu »", s: "2026-12-07", k: "cours", o: "Le Cru et le cuit ; Le Regard éloigné",
+    c: "Les mythes se pensent dans les hommes, et à leur insu.",
+    x: "L’homme structural est un système différentiel du cerveau pour se représenter le monde. Le mythe n’est pas étudié comme rapport de l’homme à la transcendance, mais en totale extériorité, comme un observateur qui reconstitue le système d’une voyante tirant les cartes : les mythes n’ont pas de sens ultime, le secret de l’humanité ne s’y cache pas. La parenté est comme un échiquier. Il n’y a pas de constitution substantielle de l’humanité, seulement des écarts différentiels entre les cultures. Comme Durkheim traite les faits sociaux comme des choses, Lévi-Strauss pose que l’esprit est une chose, pour renaturaliser l’homme et le réintroduire dans le cosmos (cf. Rousseau, 7e promenade : la réconciliation de l’homme et de la nature).",
+    n: ["mythe", "sujet", "nature", "structure"] },
+  { t: "Les critiques adressées à Lévi-Strauss, et ses réponses", s: "2026-12-07", k: "cours",
+    x: "Critique marxiste (Claude Lefort) : mathématisation et chosification des rapports sociaux (l’échange des femmes). Critique phénoménologique (Merleau-Ponty, Signes) : on part toujours de sa société pour faire des variations, alors que Lévi-Strauss suppose qu’on peut échapper à la vision occidentale. Critique herméneutique (Ricœur, Le Conflit des interprétations) : un « kantisme » où le sujet anonyme est remplacé par un système, mélange de formalisme et de matérialisme. Popper : si la structure est partout, elle n’est nulle part. Roger Caillois (Illusions à rebours) : peut-on mettre toutes les sociétés au même niveau ? Réponses : Le Cru et le cuit (étude « anaclastique », on ne peut remonter à l’origine du système), Entretiens (les mythes peuvent ressembler en partie à une idéologie), et la reconnaissance, dans L’Homme nu, d’une « absolue supériorité ».",
+    n: ["science", "méthode", "relativisme", "sujet"] }
+]},
+
+/* ============================== COMTE ============================== */
+{ id: "comte", nom: "Auguste Comte", dates: "1798 – 1857", courant: "Positivisme", majeur: true,
+  intro: "Auteur incontournable du thème (les lois de développement de l’humanité) : il fonde la sociologie, fait de l’Humanité le seul véritable individu et l’objet d’une religion, le Grand-Être.",
+  theses: [
+  { t: "Organiser l’humanité : de Saint-Simon à Comte", s: "2026-11-09", k: "cours",
+    c: "Le gouvernement des vivants par les morts.",
+    a: "Retenir par cœur les quatre premières citations du polycopié.",
+    x: "Disciple de Saint-Simon (l’industrialisme, Le Nouveau Christianisme), Comte lui reproche de minorer le rôle des savants dans la nouvelle société. La Révolution a changé le pouvoir temporel et déstabilisé l’Europe : il reste à changer le pouvoir spirituel. « Il faut organiser » : bâtir des principes après la critique. Saint-Simon : « le gouvernement des principes remplacera celui des hommes » ; Comte : « le gouvernement des vivants par les morts ». Jules Ferry reprendra le projet : « organiser l’humanité sans Dieu et sans roi ».",
+    n: ["société", "politique", "science", "religion"] },
+  { t: "La sociologie, science du développement de l’humanité", s: "2026-11-09", k: "cours", o: "Cours de philosophie positive",
+    c: "Science, d’où prévoyance ; prévoyance, d’où action.",
+    x: "La sociologie étudie le développement de l’humanité, non l’homme au sens physique ou anthropologique ; l’histoire n’en fait pas partie. Comme la biologie ne s’explique pas par la chimie, il y a des lois propres de la physique sociale (contesté par Popper) ; la nature est une fatalité extérieure dont l’homme ne peut modifier les lois. La biologie est la science charnière entre sciences de la nature et sciences de l’homme ; la sociologie est la dernière science, qui présuppose toutes les précédentes sans les résumer. Contre Condorcet, Comte refuse de mathématiser l’homme (on ne réduit pas les hommes à des statistiques, même si elles nous apprennent des choses : Emmanuel Todd annonçait la chute de l’URSS par l’effondrement de la natalité). La politique positive est la sociologie appliquée.",
+    n: ["science", "sciences humaines", "société", "biologie", "histoire"] },
+  { t: "La loi des trois états : le désenchantement du monde", s: "2026-11-09", k: "cours", o: "Cours de philosophie positive",
+    x: "L’humanité passe par l’état théologique ou fictif (fétichisme, polythéisme, monothéisme), l’état métaphysique ou abstrait (explication des phénomènes par des entités abstraites, comme la « vertu dormitive » de l’opium) et l’état positif (lois invariables de la nature). L’état métaphysique est un moment nécessaire pour se débarrasser de la vision religieuse du monde, mais « le métaphysique est la maladie chronique de l’humanité ». Le développement de l’humanité suit celui du cerveau humain.",
+    n: ["histoire", "science", "religion", "métaphysique", "progrès"] },
+  { t: "L’homme n’existe pas en général : il n’a que des devoirs", s: "2026-11-09", k: "cours",
+    x: "Les droits de l’homme sont une définition normative et métaphysique de l’humanité : en opposant le contrat à la monarchie de droit divin, on croit qu’il suffit de trouver la bonne structure politique. Les révolutionnaires ont nié le passé pour construire une humanité nouvelle : c’est une erreur (Saint-Just : « le bonheur est une idée neuve en Europe » ; Mona Ozouf : l’idée d’une humanité régénérée ; Jean Clair et Emilio Gentile : fascisme, communisme et nazisme hantés par l’homme nouveau). Pour Comte, l’homme n’a que des devoirs, c’est-à-dire des dettes envers le passé : enchâssé dans des structures sociales, il ne subit pas l’arbitraire d’autrui et n’a pas besoin de droits. Objection : c’est par leur extrême généralité que les droits de l’homme sont féconds, l’humanité étant pensée comme un idéal, un horizon.",
+    n: ["droits de l’homme", "devoir", "révolution", "métaphysique", "individu", "dette"] },
+  { t: "Ordre et progrès : le progrès n’est que le développement de l’ordre", s: "2026-11-09", k: "cours", o: "Cours de philosophie positive",
+    c: "Les vivants sont toujours, et de plus en plus, gouvernés nécessairement par les morts.",
+    x: "Comte intègre l’ordre (écoles rétrogrades, contre-révolutionnaires) et le progrès (Lumières, destructeur s’il se prolonge indéfiniment). Point de vue statique : le consensus, toutes les parties de l’organisme concourant au tout (Durkheim : il faut une confiance préalable pour que le contrat fonctionne). Point de vue dynamique : le progrès est continuité et non rupture ; l’erreur de Condorcet est de négliger le passé. Comte préfère « développement » à « perfectionnement », qui supposerait de changer l’ordre. Il s’inspire de Bonald et de Maistre pour l’ordre, mais reste dans l’immanence : notre dette n’est pas envers Dieu mais envers les morts. Fragilité : « l’ordre intellectuel est la base de l’ordre » suppose un système stable de vérités, alors que la science remplace sans cesse ses théories (Popper).",
+    n: ["progrès", "ordre", "histoire", "société", "mort"] },
+  { t: "L’Humanité, seul véritable individu", s: "2026-11-16", k: "cours",
+    x: "Ni individualisme, ni holisme : la famille est plus réelle que l’individu, mais l’humanité est le seul individu véritable, la seule capable de former une unité. Comte rejette par avance l’individualisme méthodologique ; contre Rousseau (Émile : c’est parce que nous sommes faibles que nous sommes sociaux), sans la société nous ne sommes rien. Cf. le solidarisme de Léon Bourgeois : un quasi-contrat nous endette envers nos prédécesseurs. Limite de l’analogie de l’organisme (le polype) : pour ne pas faire de chacun une unité absolue (ce que fait la religion des droits de l’homme selon Durkheim), Comte parle d’organes, ce qui aboutit à une conception conservatrice de la société.",
+    n: ["individu", "société", "humanité", "communauté", "dette"] },
+  { t: "La théorie cérébrale : le cerveau, organe du lien entre l’individu et l’Humanité", s: "2026-11-16", k: "cours",
+    x: "Inspirée de la phrénologie du docteur Gall (succès dû à l’illusion d’une science matérialiste englobante ; Hegel : « l’esprit n’est pas un os »). Comte distingue 18 fonctions du cerveau ; l’action des morts sur les vivants passe par lui. Conséquences : la primauté de l’affectivité (rôle de la femme dans la famille), et le cerveau comme organe du lien de l’individu à l’humanité (« double placenta »). Le langage n’est pas tourné vers le futur (Habermas) : il nous attache au passé et l’empêche de disparaître ; il faut « fixer l’intérieur par l’extérieur », sinon la société devient liquide. En pastichant Schopenhauer : le monde social est ma représentation.",
+    n: ["société", "langage", "mémoire", "femme", "corps"] },
+  { t: "La religion de l’Humanité : le Grand-Être", s: "2026-11-16", k: "cours", o: "Système de politique positive ; Catéchisme positiviste",
+    c: "L’amour pour principe, l’ordre pour base, et le progrès pour but.",
+    x: "Comte croyait la religion finie, mais sa rencontre avec Clotilde de Vaux intègre l’amour au positivisme. Double incorporation : du fétichisme au positivisme (on a le droit de se représenter l’univers comme produisant des conditions idéales pour l’humanité) et du sujet individuel à l’humanité. Trinité positiviste, pastiche du catholicisme : le Grand-Être (l’Humanité), le Grand-Fétiche (la Terre), le Grand-Milieu (l’univers). Piège : le Grand-Être est l’humanité au sens qualitatif, non quantitatif ; Comte en retire ceux qui ont fait couler le sang et n’y garde que les êtres dignes d’être commémorés (animaux compris). Les morts « ne cessent pas d’aimer, et même de penser, en nous et par nous ».",
+    n: ["religion", "humanité", "mémoire", "mort", "amour"] },
+  { t: "Le culte positiviste : la seconde mort est l’oubli", s: "2026-11-16", k: "cours",
+    x: "Culte privé, centré sur une personne aimée décédée, sur le modèle de l’Imitation de Jésus-Christ ; sacrements : présentation, initiation, admission, destination, mariage, maturité, retraite, transformation (la mort) et incorporation, sept ans après. La seconde mort est l’oubli : l’humanité se définit comme un culte de la mémoire. Culte public : calendrier dont les mois portent les noms de grands hommes, commençant le 22 septembre. La foi est faite des vérités scientifiques simplifiées pour le peuple. La sociocratie remplace les États-nations, fondés pour la guerre, par des réseaux d’institutions scientifiques et culturelles, dont les prêtres sont indépendants du politique.",
+    n: ["religion", "mémoire", "mort", "science"] },
+  { t: "Les critiques de la religion positiviste, et le mérite de Comte", s: "2026-11-16", k: "cours",
+    a: "Utiliser Comte en dissertation : l’humanité devient d’abord l’objet d’une science (première tentative de sciences humaines), puis, au moment où la religion se défait, l’objet d’une religion (Durkheim : ce sont les athées qui ont le plus défendu la religion comme lien entre les hommes).",
+    x: "Un pastiche de l’Église catholique, dont Comte admire l’encadrement de l’individu. Comte croit que la science fournit un corpus de vérités : illusion, car les vérités scientifiques sont seulement corroborées (Popper), et il est vain de fonder sur elles une sociocratie ou épistémocratie (cf. Renan, « organiser scientifiquement l’humanité » ; Pierre Boulle, Les Jeux de l’esprit). Sa nécrophilie repose sur une philosophie statique, alors qu’admettre le progrès, c’est admettre la pluralité des civilisations. Mais son grand mérite est d’avoir compris la désymbolisation à l’œuvre dans nos sociétés.",
+    n: ["religion", "science", "progrès", "sciences humaines"] }
+]},
+
+/* ============================ HEIDEGGER ============================ */
+{ id: "heidegger", nom: "Heidegger", dates: "1889 – 1976", courant: "Phénoménologie, ontologie", majeur: true,
+  intro: "Auteur incontournable du thème (la question de l’humanitas et de l’humanisme) : il refuse de partir de l’homme comme centre et pense l’humanité à partir de l’être.",
+  theses: [
+  { t: "On a oublié l’être, et on a oublié cet oubli", s: "2026-11-23", k: "cours", o: "Être et temps",
+    x: "Disciple de Husserl (phénoménologie : « toute conscience est conscience de », épochè, monde de la vie), Heidegger lui reproche de partir du sujet ; il part de l’existence, de l’homme comme être-au-monde. La seule question de la philosophie est : qu’est-ce que l’être ? Il ne faut pas confondre l’être et l’étant, et l’être ne peut être défini sans être chosifié. L’ontothéologie représente Dieu comme un étant suprême, cause de tous les êtres. La philosophie, née avec les présocratiques (Parménide : « l’être est, le non-être n’est pas »), meurt avec Platon et Aristote, quand elle devient scolaire et donne la primauté à la pensée et au regard sur l’être : c’est là la racine de l’humanisme.",
+    n: ["être", "métaphysique", "Dieu", "humanisme"] },
+  { t: "Le Dasein : l’essence de l’homme réside dans son existence", s: "2026-11-23", k: "cours", o: "Être et temps ; Lettre sur l’humanisme",
+    a: "Ne JAMAIS citer L’Existentialisme est un humanisme de Sartre dans une copie.",
+    x: "Heidegger récuse le concept d’homme, prisonnier du système traditionnel des catégories : il parle du Dasein, l’être-le-là, privilégié dans son rapport à l’être. Contre Sartre (« l’existence précède l’essence »), on ne quitte pas la métaphysique en renversant un énoncé. L’être-au-monde, défini par des existentiaux (l’affection ou disposibilité, Befindlichkeit, qui renvoie à l’être-jeté, Geworfenheit ; le comprendre ; le discours), remplace la définition universelle de l’humanisme. Une anthropologie philosophique qui situe l’homme dans le continuum du vivant et le distingue par l’esprit n’est pas assez fondamentale.",
+    n: ["existence", "essence", "humanisme", "métaphysique"] },
+  { t: "La vérité comme dévoilement (alètheia)", s: "2026-11-23", k: "cours", o: "Être et temps ; De l’essence de la vérité",
+    x: "La vérité n’est pas d’abord l’adéquation de la pensée à la chose (tradition depuis Platon) : c’est un rapport d’ouverture au monde, la « clairière ». Dire qu’une chose est vraie suppose un comportement du Dasein envers l’étant, donc un monde déjà ouvert : la vérité théorique suppose une vérité ontologique, le « laisser-être », antérieur à toute attitude objectivante. Ce n’est pas l’homme qui fait la vérité, mais son rapport au monde. L’erreur est une errance de l’homme obnubilé par l’étant.",
+    n: ["vérité", "connaissance", "être"] },
+  { t: "La pierre est sans monde, l’animal pauvre en monde, l’homme être-au-monde", s: "2026-11-23", k: "cours", o: "Les Concepts fondamentaux de la métaphysique",
+    x: "Le rapport au monde n’est pas d’abord intellectuel : le bricoleur se comporte avec ses outils, et la conscience n’apparaît que lorsque l’outil se casse. L’animal a un monde réduit (ce n’est pas un jugement de valeur) : son essence est l’accaparement, il est tout entier à ce qu’il fait (Heidegger ne parle pas d’instinct). Le lézard sur la roche n’a pas de rapport au soleil comme soleil ; l’abeille sectionnée continue d’absorber le miel. L’homme, lui, peut laisser être ou non les choses et se rapporter à d’autres étants : il est ouverture au monde.",
+    n: ["animal", "propre de l’homme", "monde", "technique"] },
+  { t: "« L’homme est la sentinelle du néant » : l’angoisse", s: "2026-11-23", k: "cours", o: "Qu’est-ce que la métaphysique ?",
+    c: "L’homme est la sentinelle du néant.",
+    x: "Pour que l’homme soit au monde, il faut qu’il ne soit rien au monde : ce n’est pas la conscience qui ouvre un monde, mais le néant (ce n’est pas une définition nihiliste). Dans l’angoisse, sans objet (contrairement à la peur, peur d’un étant particulier), le Dasein découvre qu’il est au monde et qu’il s’y projette (« je suis un être des lointains »). L’ennui profond révèle de même que je suis jeté au monde et dois me projeter dans des possibles propres. Sartre en tire, par une lecture fautive, le pour-soi comme néant ; Bergson objecte que le néant est une pensée seconde.",
+    n: ["néant", "angoisse", "liberté", "existence"] },
+  { t: "La quotidienneté et le « on » : la déchéance du Dasein", s: "2026-11-23", k: "cours", o: "Être et temps",
+    x: "Tout être est là avec les autres (Mitsein). Dans la quotidienneté, obnubilé par l’étant, je me détourne de l’authenticité : le « on » dicte ce qu’il faut faire. Le bavardage (alors qu’un être est honorable par le silence dont il s’entoure) et la curiosité (fausse ouverture qui nous disperse) caractérisent la chute ; le Mitsein authentique est un compagnonnage silencieux. Critique quasi précurseure de la société de masse (cf. Adorno et Horkheimer, La Dialectique de la raison). Mais Bourdieu y voit une critique de la république de Weimar (révolution conservatrice), et la déploration de l’absence de sol, du déracinement, peut cacher une vision antisémite ; il n’y a pas de morale chez Heidegger, qui voit dans le nazisme une alternative à la modernité.",
+    n: ["autrui", "société", "authenticité", "politique"] },
+  { t: "L’être-pour-la-mort : seul l’homme meurt", s: "2026-11-23", k: "cours", o: "Être et temps",
+    x: "Il faut distinguer périr et mourir : seul l’homme meurt, les animaux périssent. L’angoisse arrache à l’inauthenticité et rend la liberté de choisir. Le Dasein se projette toujours vers des possibles, inauthentiques lorsqu’ils sont médiatisés par le « on » ; il faut prendre conscience de la finitude et se projeter vers la possibilité de l’impossibilité, la mort, qui fait partie de l’immanence de l’existence. Contre Sartre, pour qui la mort est irréalisable. La conscience morale (Gewissen) est un appel dont l’appelant n’est déterminable par rien : être en dette envers ce que je devrais être, dette vidée de toute solidarité historique (contrairement à Comte). Celui qui est sourd à cet appel reste prisonnier du « on ».",
+    n: ["mort", "finitude", "mortalité", "conscience", "liberté", "dette"] },
+  { t: "L’homme, « berger de l’être » : la critique de l’humanisme", s: "2026-11-23", k: "cours", o: "Lettre sur l’humanisme (réponse à Jean Beaufret)",
+    c: "L’homme est le berger de l’être.",
+    x: "L’homme n’est plus le centre du monde (contre Michelet : « l’homme est son propre Prométhée ») : sa grandeur est de se soumettre à la vérité de l’être, d’exister en se tenant dans l’éclaircie de l’être, qui ne peut être nommé. Décentrement radical qui évite de faire de l’homme un sujet absolu. Les humanistes ont rompu leur promesse : la grandeur de l’homme est devenue énormité, le gigantesque, augmentation du quantitatif dans tous les domaines. Nietzsche est le dernier métaphysicien (« l’animal estimateur »). Heidegger est un philosophe non universaliste : seule la langue allemande pourrait renouer avec la pensée grecque. Toute définition de l’humanité est excluante, puisqu’elle se définit par ce qu’elle n’est pas.",
+    n: ["humanisme", "être", "métaphysique", "universel"] },
+  { t: "L’essence de la technique n’a rien de technique : le Gestell", s: "2026-11-23", k: "cours", o: "La Question de la technique",
+    x: "La technique est le devenir-monde de la métaphysique, de Descartes (« comme maîtres et possesseurs de la nature ») à la modernité : au lieu d’écouter l’être, le sujet cartésien établit des critères de certitude ; « la science ne pense pas ». Dans l’époque de l’objectivité, tout étant devient disponible (fongibilité universelle) : la nature est arraisonnée, forcée à produire (la centrale sur le Rhin, autour de laquelle tout le paysage se redéploie ; dès le Moyen Âge, les moulins). La technique est un moment de l’histoire de l’être : les hommes se croient responsables, mais ne sont que des acteurs de second plan. Il y a ainsi une relation entre la destruction de la planète et la grandeur de l’homme : une lecture intégrable dans l’histoire de l’écologie.",
+    n: ["technique", "science", "nature", "écologie", "métaphysique"] },
+  { t: "Le dépassement de l’humanitas : la poésie et le temple", s: "2026-11-30", k: "cours", o: "L’Origine de l’œuvre d’art",
+    c: "C’est le temple qui donne aux hommes la vue sur eux-mêmes.",
+    x: "La philosophie a fait son temps : elle doit devenir une pensée à l’écoute de l’être, par la poésie de Hölderlin (« le désert croît » ; « poétiquement toujours, sur terre habite l’homme ») et le quadriparti. Ce n’est plus le Dasein mais la lumière de la clairière (Lichtung) qui ouvre le monde ; la Dichtung est le dire de l’être. Ce n’est pas l’homme qui crée le temple grec, ni l’humanité qui est le sujet de son histoire : le temple crée un espace qui permet à l’homme d’habiter le monde, il pose la terre et articule terre et ciel ; il remplace le Dasein dans l’ouverture du monde, et tout le savoir humain le suppose. Arendt objecte qu’il faut l’œuvre, mais aussi l’espace public.",
+    n: ["art", "poésie", "humanisme", "être"] }
 ]},
 
 /* ============================ BERGSON ============================ */
@@ -320,7 +467,10 @@ const AUTEURS = [
     n: ["mythe", "religion", "société", "intelligence", "mort", "instinct"] },
   { t: "Homo faber et homo loquax", s: "2026-09-07", k: "cours",
     x: "L’homme se définit comme fabricant d’outils et comme être bavard.",
-    n: ["définition", "technique", "langage"] }
+    n: ["définition", "technique", "langage"] },
+  { t: "Le néant est une pensée seconde", s: "2026-11-23", k: "cours", o: "L’Évolution créatrice",
+    x: "L’homme part d’abord de son existence, puis par la pensée nie l’être dans son entier : la pensée du néant ne précède pas l’être, elle lui succède. La vie existe toujours et intègre la mort dans son processus : le néant n’existe pas. Objection à Heidegger et à Sartre (Merleau-Ponty reprend la même critique contre Lévi-Strauss).",
+    n: ["néant", "vie", "mort", "existence"] }
 ]},
 
 /* ========================== SCHOPENHAUER ========================== */
@@ -360,7 +510,10 @@ const AUTEURS = [
     n: ["reconnaissance", "autrui", "conscience"] },
   { t: "La liberté se réalise objectivement", s: "2026-10-05", k: "cours", o: "Principes de la philosophie du droit",
     x: "L’être objectif que je suis se réalise dans la propriété. Hegel s’indigne de la conception kantienne du mariage comme usage du corps d’autrui.",
-    n: ["liberté", "droit", "propriété", "mariage"] }
+    n: ["liberté", "droit", "propriété", "mariage"] },
+  { t: "La pensée la plus stupide est plus grande que la nature", s: "2026-11-09", k: "cours", o: "Encyclopédie des sciences philosophiques",
+    x: "Comme Kant, Hegel affirme que même la pensée de l’homme le plus stupide est plus grande que la nature. Mais, contrairement à Kant, il fait du sublime une forme abstraite de l’art, qui ne renvoie pas à la beauté de l’âme. Contre la phrénologie : on ne peut expliquer l’individu par son apparence, « l’esprit n’est pas un os ».",
+    n: ["esprit", "nature", "sublime", "art"] }
 ]},
 
 /* ============================ NIETZSCHE ============================ */
@@ -375,7 +528,10 @@ const AUTEURS = [
     n: ["morale", "devoir", "sacrifice", "domination"] },
   { t: "La cruauté au cœur de la morale", s: "2026-09-21", k: "cours", o: "Généalogie de la morale",
     x: "Il cite Thomas d’Aquin : voir souffrir les damnés serait une des jouissances des bienheureux.",
-    n: ["cruauté", "religion", "souffrance"] }
+    n: ["cruauté", "religion", "souffrance"] },
+  { t: "L’homme, « l’animal estimateur par excellence »", s: "2026-11-23", k: "cours", o: "Généalogie de la morale ; Humain, trop humain",
+    x: "L’homme est l’animal qui évalue et qui mesure (jeu de mots entre Mensch et messen). Pour Heidegger, Nietzsche est ainsi le dernier métaphysicien. Nietzsche voit aussi l’homme comme capable de se priver, de s’imposer des contraintes ; et la science lui enlève tout espoir : la planète n’est qu’une croûte où l’homme est un ver.",
+    n: ["animal", "morale", "métaphysique", "propre de l’homme"] }
 ]},
 
 /* ========================== MARIE DE GOURNAY ========================== */
@@ -405,7 +561,10 @@ const AUTEURS = [
     n: ["animal", "cruauté", "inégalité", "société", "nature"] },
   { t: "L’éducation selon la nature", s: "2026-10-05", k: "cours", o: "Émile",
     x: "Suivre les rythmes de l’enfant. Kant, d’abord empiriste, l’avait lu avant d’élaborer sa propre morale.",
-    n: ["éducation", "nature", "enfance"] }
+    n: ["éducation", "nature", "enfance"] },
+  { t: "L’humanité se définit par la liberté : la réfutation de l’esclavage", s: "2026-12-07", k: "cours", o: "Du contrat social, I, 4",
+    x: "Rousseau reproche à Grotius d’avoir justifié l’esclavage. Si l’humanité se définit par la liberté, les justifications des juristes s’effondrent (même les ministres des empereurs sont des esclaves, puisqu’on peut les décapiter). Mais les juristes ne font qu’analyser les pratiques des hommes. M. Finley : l’esclavage a disparu parce qu’il coûtait trop cher.",
+    n: ["liberté", "esclavage", "droit", "dignité"] }
 ]},
 
 /* ============================= FREUD ============================= */
@@ -493,7 +652,10 @@ const AUTEURS = [
   theses: [
   { t: "Don et contre-don", s: "2026-09-01", k: "cours", o: "Essai sur le don",
     x: "Pour penser la philanthropie actuelle : l’évergétisme gréco-romain (devoir moral des riches de financer la cité) ; le philanthrope se sent en dette morale envers la population. La philanthropia antique est-elle sincère ou logique de réciprocité contrainte ?",
-    n: ["don", "philanthropie", "réciprocité", "société"] }
+    n: ["don", "philanthropie", "réciprocité", "société"] },
+  { t: "Le fait social total ; l’intériorisation de la condamnation", s: "2026-11-30", k: "cours",
+    x: "Le fait social est un fait total, que reprend Lévi-Strauss. Quand un individu viole un tabou, il intériorise la condamnation de la société, faute de quoi il serait une malédiction pour elle (dimension apotropaïque du tabou).",
+    n: ["société", "religion", "culpabilité"] }
 ]},
 
 /* =========================== HANS JONAS =========================== */
@@ -511,7 +673,10 @@ const AUTEURS = [
   theses: [
   { t: "Écologie et marxisme", s: "2026-09-07", k: "cours",
     x: "Le marxisme repose sur l’espoir de sauver l’humanité, l’écologie sur la peur de sa fin. « Pollution », d’abord terme moral (l’impur), a pris un sens écologique ; les deux sens fusionnent chez des écologistes qui haïssent l’humanité. Incompatibilité théorique des deux.",
-    n: ["écologie", "marxisme", "espérance", "peur"] }
+    n: ["écologie", "marxisme", "espérance", "peur"] },
+  { t: "Les droits de l’homme ne sont pas une politique", s: "2026-12-07", k: "cours", o: "Le Débat",
+    x: "Les droits de l’homme, relais de l’universalisme depuis les années 1980 (après la République des lettres, le cosmopolitisme et le marxisme), permettent de protester contre des politiques injustes mais n’ont pas pour fonction de proposer des lois : position de confort. Le cours note que ce relais est en train de s’effondrer.",
+    n: ["droits de l’homme", "politique", "universel"] }
 ]},
 
 /* =========================== RAYMOND ARON =========================== */
@@ -604,7 +769,14 @@ const AUTEURS = [
   theses: [
   { t: "La religion, forme transfigurée de la société", s: "2026-09-14", k: "cours", o: "Les Formes élémentaires de la vie religieuse",
     x: "En adorant les dieux, les hommes adorent la société ; ils s’immergent dans le bain social qui donne sens à leur existence.",
-    n: ["religion", "société", "sacrifice"] }
+    n: ["religion", "société", "sacrifice"] },
+  { t: "Considérer les faits sociaux comme des choses", s: "2026-11-30", k: "cours", o: "Les Règles de la méthode sociologique",
+    c: "Il faut considérer les faits sociaux comme des choses.",
+    x: "Le sociologue doit étudier les faits sociaux de l’extérieur. Mais Durkheim se réfère aux représentations collectives, donc à la psychologie : c’est ce qui le distingue de Lévi-Strauss, qui ira jusqu’à dire que l’esprit est une chose.",
+    n: ["société", "science", "méthode", "sciences humaines"] },
+  { t: "Les droits de l’homme, une nouvelle religion", s: "2026-11-16", k: "cours",
+    x: "Les droits de l’homme sont une religion qui fait de chacun un représentant de l’humanité : chacun mérite le respect et a une valeur absolue. Paradoxe : ce sont les athées qui ont le plus défendu la religion comme lien entre les hommes. Il faut d’abord une confiance entre les individus pour que le contrat fonctionne : le climat moral ne se crée pas artificiellement.",
+    n: ["droits de l’homme", "religion", "individu", "respect", "société"] }
 ]},
 { id: "dumezil", nom: "Georges Dumézil", dates: "1898 – 1986", courant: "Mythologie comparée",
   intro: "Le schéma trifonctionnel indo-européen.",
@@ -667,7 +839,10 @@ const AUTEURS = [
   theses: [
   { t: "L’enfant qui tombe dans le puits", s: "2026-11-02", k: "cours",
     x: "Il y a des situations où l’humanité se manifeste : on ne peut pas ne pas sauver l’enfant.",
-    n: ["humanité", "pitié", "universel"] }
+    n: ["humanité", "pitié", "universel"] },
+  { t: "La grandeur de l’Occident : les droits de l’homme", s: "2026-12-07", k: "cours",
+    x: "La grandeur de l’Occident tient au développement des droits de l’homme : c’est la seule civilisation qui ait produit les éléments de sa propre critique. Jullien distingue aussi l’uniforme et le divers.",
+    n: ["droits de l’homme", "culture", "universel", "diversité"] }
 ]},
 { id: "communautariens", nom: "Les communautariens", dates: "XXe – XXIe s.", courant: "Philosophie politique",
   intro: "Critiques de l’universalisme abstrait.",
@@ -712,7 +887,10 @@ const AUTEURS = [
   theses: [
   { t: "« Je n’ai jamais vu d’homme »", s: "2026-09-01", k: "cours", o: "Considérations sur la France",
     x: "Il n’y a que des Français, des Italiens, etc. : rejet de l’universel abstrait des droits de l’homme.",
-    n: ["universel", "droits de l’homme", "nation"] }
+    n: ["universel", "droits de l’homme", "nation"] },
+  { t: "« L’histoire est la politique expérimentale »", s: "2026-11-16", k: "cours",
+    x: "Ce n’est pas à la raison de dire comment former les sociétés. Avec Bonald, de Maistre représente l’école rétrograde : l’humanité ne peut former un ordre stable sans référence à une transcendance religieuse ; la seule ouverture est Dieu, non l’humanité. Comte s’en inspire pour penser l’ordre, mais reste dans l’immanence.",
+    n: ["histoire", "politique", "religion", "Dieu"] }
 ]},
 { id: "lacan", nom: "Lacan", dates: "1901 – 1981", courant: "Psychanalyse",
   intro: "« La femme n’existe pas ».",
@@ -726,7 +904,10 @@ const AUTEURS = [
   theses: [
   { t: "L’archipélisation", s: "2026-11-02", k: "cours",
     x: "Fragmentation du territoire en communautés selon les affinités. Le cours cite aussi Homo occidentalis à propos de la société de consommation où l’on croit que tout est donné.",
-    n: ["société", "identité", "communauté", "consommation"] }
+    n: ["société", "identité", "communauté", "consommation"] },
+  { t: "L’homme sans dette, stade suprême de l’individualisme", s: "2026-11-09", k: "cours", o: "Homo occidentalis (attribution à confirmer)",
+    x: "L’homme occidental contemporain est un homme sans dette : tout repose sur lui (« moi, mon chat et mon poisson rouge »). La mort nous renvoie à nous-mêmes : l’augmentation de la crémation traduit la conscience que les hommes ont de leur disparition. À opposer à Comte, pour qui l’individu est toujours endetté envers les morts.",
+    n: ["individu", "dette", "mort", "modernité"] }
 ]},
 /* ---------------------- auteurs issus des colles ---------------------- */
 { id: "porphyre", nom: "Porphyre", dates: "v. 234 – 305", courant: "Néoplatonisme",
@@ -779,6 +960,146 @@ const AUTEURS = [
   { t: "« L’éducation fait danser l’ours »", s: "2026-10-12", k: "cours", o: "De l’homme (1773)",
     x: "Il n’est rien d’impossible à l’éducation.",
     n: ["éducation", "animal", "perfectibilité"] }
+]},
+{ id: "saint-simon", nom: "Saint-Simon", dates: "1760 – 1825", courant: "Socialisme utopique, industrialisme",
+  intro: "Maître de Comte : réorganiser la société post-révolutionnaire par l’industrie.",
+  theses: [
+  { t: "« Le gouvernement des principes remplacera celui des hommes »", s: "2026-11-09", k: "cours", o: "Le Nouveau Christianisme",
+    x: "Il faut réorganiser la société post-révolutionnaire pour privilégier la paix : l’état industriel est l’état définitif de l’humanité. Il est temps de réaliser matériellement les promesses du christianisme, en produisant des biens pour les masses les plus nécessiteuses, par l’alliance du travail et du capital (socialisation des moyens de production par le haut, propriété respectée). Ses disciples (Bazard, Enfantin) critiqueront le salariat.",
+    n: ["politique", "travail", "religion", "progrès"] }
+]},
+{ id: "bonald", nom: "Louis de Bonald", dates: "1754 – 1840", courant: "Contre-révolution",
+  intro: "Penseur de l’école rétrograde dont Comte reprend l’idée d’ordre.",
+  theses: [
+  { t: "Une transcendance dans l’immanence", s: "2026-11-16", k: "cours",
+    x: "L’homme est totalement immanent à sa société, mais la famille étant à l’image de Dieu, il y a une transcendance dans l’immanence. Dieu a donné le langage à l’homme, et avec lui les premières vérités.",
+    n: ["religion", "société", "langage", "Dieu"] }
+]},
+{ id: "popper", nom: "Karl Popper", dates: "1902 – 1994", courant: "Épistémologie",
+  intro: "Critique de l’idée de lois de l’histoire et de vérités scientifiques définitives.",
+  theses: [
+  { t: "« La science doit détruire l’idole de la vérité »", s: "2026-11-16", k: "cours", o: "La Logique de la découverte scientifique",
+    x: "Les théories scientifiques ne sont que corroborées, jamais définitivement vraies : la science remplace des théories insatisfaisantes par d’autres. Il est donc vain de fonder une sociocratie ou une épistémocratie sur la science (contre Comte) ; Popper conteste aussi l’existence de lois de la physique sociale. Contre Lévi-Strauss (La Connaissance objective) : si la structure est partout, elle n’est nulle part.",
+    n: ["science", "vérité", "histoire", "connaissance"] }
+]},
+{ id: "sartre", nom: "Sartre", dates: "1905 – 1980", courant: "Existentialisme",
+  intro: "L’homme comme pour-soi, néant qui se nie sans cesse ; une lecture contestée de Heidegger.",
+  theses: [
+  { t: "L’en-soi et le pour-soi : être homme, c’est se nier sans cesse", s: "2026-11-23", k: "cours", o: "L’Être et le néant",
+    a: "Ne JAMAIS citer L’Existentialisme est un humanisme dans une copie.",
+    x: "L’en-soi est tout ce qui ne relève pas de la conscience ; le pour-soi, la conscience, est un néant : pour me rapporter au monde, il faut que je ne sois pas au monde. Être homme, c’est se nier en permanence pour s’affirmer ; tant que je suis, je peux me changer : c’est la liberté. Sources : une lecture (fautive) de Heidegger et les cours de Kojève sur Hegel (le temps est « l’être qui est en tant qu’il n’est pas et qui n’est pas en tant qu’il est »). La mort est irréalisable : impossible de l’intégrer dans mon existence. Cf. la citation du polycopié : « nous sommes sur un plan où il n’y a que des hommes ».",
+    n: ["néant", "liberté", "conscience", "temps", "mort"] }
+]},
+{ id: "arendt", nom: "Hannah Arendt", dates: "1906 – 1975", courant: "Philosophie politique",
+  intro: "L’humanité comme espace public de la parole et lien entre les générations.",
+  theses: [
+  { t: "La barbarie, c’est penser que le monde commence avec soi", s: "2026-11-16", k: "cours",
+    x: "Penser l’humanité à partir de soi seul, c’est le début de la barbarie (à opposer à l’idée comtienne de dette envers les morts, et à Spengler).",
+    n: ["barbarie", "histoire", "mémoire"] },
+  { t: "L’humanité, espace public de la parole : « la science a perdu le monde »", s: "2026-11-23", k: "cours", o: "Condition de l’homme moderne",
+    x: "La parole est dialogue et crée un lien entre les générations humaines : elle fonde l’historicité et inscrit l’homme dans l’espace public, ce que la définition de l’homme comme animal rationnel efface. L’humanité est un espace public où les hommes se définissent par le débat et le langage ; contre Heidegger, l’œuvre ne suffit pas, il faut aussi l’espace public.",
+    n: ["langage", "politique", "histoire", "science"] }
+]},
+{ id: "dilthey", nom: "Wilhelm Dilthey", dates: "1833 – 1911", courant: "Herméneutique, sciences de l’esprit",
+  intro: "Distingue les sciences de la nature, qui expliquent, et les sciences de l’esprit, qui comprennent.",
+  theses: [
+  { t: "Expliquer et comprendre : contre le réductionnisme", s: "2026-11-30", k: "cours", o: "Introduction aux sciences de l’esprit",
+    x: "La métaphysique n’a plus de valeur, mais le naturalisme est stérile (contre Taine : tout s’expliquerait par la race, le milieu, le moment). Dilthey distingue expliquer (erklären) et comprendre (verstehen), sans les opposer : comprendre, c’est se mettre à la place de celui qui a fait quelque chose, d’où le rôle de la psychologie, de la sympathie et de l’identification (pour comprendre la poésie lyrique, il faut être passé par des états émotifs). C’est un individualisme méthodologique, applicable aux individus et aux cultures. Limite : le formalisme du droit romain a une origine religieuse, mais l’organisation du système est indépendante de toute psyché.",
+    n: ["sciences humaines", "méthode", "sympathie", "esprit"] }
+]},
+{ id: "derrida", nom: "Jacques Derrida", dates: "1930 – 2004", courant: "Déconstruction",
+  intro: "Critique de Lévi-Strauss : l’ethnocentrisme paradoxal de l’ethnologue.",
+  theses: [
+  { t: "L’ethnocentrisme paradoxal de Lévi-Strauss : archi-écriture et différance", s: "2026-11-30", k: "cours", o: "De la grammatologie",
+    x: "Derrida conteste l’opposition entre parole et écriture et la primauté de la pensée sur la parole. Chez Saussure, un signe n’a de sens que par rapport aux autres : il n’y a pas de signe premier, seulement un espacement, l’écart (la « différance ») ; chez Derrida, contrairement à Lévi-Strauss, il n’y a plus d’origine. En définissant l’ethnologie comme science des peuples sans écriture et en associant parole, nature et pureté, Lévi-Strauss reproduit la hiérarchie qu’il veut contester ; il extorque par la ruse les noms propres (violence symbolique). Filiation rousseauiste : présence, fraternité, éros innocent, désir d’immédiateté.",
+    n: ["langage", "ethnocentrisme", "origine", "différence"] }
+]},
+{ id: "levy-bruhl", nom: "Lucien Lévy-Bruhl", dates: "1857 – 1939", courant: "Ethnologie",
+  intro: "La thèse d’une mentalité primitive « prélogique », réfutée par Lévi-Strauss.",
+  theses: [
+  { t: "La mentalité prélogique", s: "2026-11-30", k: "cours", o: "La Mentalité primitive ; L’Âme primitive",
+    x: "Dans la pensée « prélogique », l’association des idées l’emporte sur la pensée scientifique : les espèces d’hommes seraient les Blancs, les Noirs, les crocodiles et les Portugais. Lévi-Strauss y oppose la pensée sauvage comme science du concret : le vrai problème est la compréhension du cerveau humain.",
+    n: ["primitif", "science", "raison"] }
+]},
+{ id: "douglas", nom: "Mary Douglas", dates: "1921 – 2007", courant: "Anthropologie",
+  intro: "Le pur et l’impur : ce qui n’a pas sa place.",
+  theses: [
+  { t: "L’impur est ce qui n’a pas sa place", s: "2026-11-30", k: "cours", o: "De la souillure",
+    x: "Dans le judaïsme antique, on ne peut consommer de poissons qui marchent : ils sont impurs parce qu’ils ne font pas sens, n’ont pas leur place dans la classification. De même pour l’exclusion des femmes qui ont accouché ou du sang menstruel. L’humanité crée des interdits pour se mettre à distance d’elle-même et définir des catégories (tabou, propitiatoire, apotropaïque).",
+    n: ["religion", "corps", "femme", "culture"] }
+]},
+{ id: "heritier", nom: "Françoise Héritier", dates: "1933 – 2017", courant: "Anthropologie",
+  intro: "Elle intègre le corps dans l’analyse des catégories du masculin et du féminin.",
+  theses: [
+  { t: "Le corps et la valence différentielle des sexes", s: "2026-11-30", k: "cours", o: "Masculin / Féminin, I",
+    x: "Contrairement à Lévi-Strauss, Héritier intègre la dimension corporelle : les fluides qui sortent du corps. Deux scandales : devoir passer par les femmes pour se reproduire ; le sang des blessures s’explique, non le sang menstruel. Le pur et l’impur sont ce que l’on projette sur le monde et sur les êtres.",
+    n: ["femme", "corps", "genre", "culture"] }
+]},
+{ id: "caillois", nom: "Roger Caillois", dates: "1913 – 1978", courant: "Sociologie, essai",
+  intro: "Critique du relativisme de Lévi-Strauss.",
+  theses: [
+  { t: "Illusions à rebours : contre le relativisme de Lévi-Strauss", s: "2026-12-07", k: "cours", o: "Illusions à rebours",
+    x: "Lévi-Strauss, proche des surréalistes à ses débuts, critique-t-il l’Occident ? Peut-on mettre toutes les sociétés au même niveau ? L’efficacité symbolique du chamane lors d’un accouchement ne vaut pas les antalgiques. L’intelligence de sociétés capables d’élaborer des règles de parenté complexes est-elle une supériorité, ou une manière de se développer à la place de la technique ? Lévi-Strauss prendra ces critiques en compte.",
+    n: ["relativisme", "culture", "progrès", "technique"] }
+]},
+{ id: "spengler", nom: "Oswald Spengler", dates: "1880 – 1936", courant: "Philosophie de l’histoire",
+  intro: "La thèse de la différence : autant de cultures, autant d’humanités.",
+  theses: [
+  { t: "« L’humanité est un concept zoologique ou un mot vide de sens »", s: "2026-12-07", k: "cours", o: "Le Déclin de l’Occident",
+    c: "L’« humanité » est un concept zoologique ou un mot vide de sens.",
+    x: "Thèse de la différence, qui nie l’unité de l’humanité en amont : autant de cultures, autant d’humanités, qui germent, mûrissent, se fanent et disparaissent selon des cycles (« il n’y a pas d’“humanité” vieillissante »). L’Occident a une âme faustienne : hypertrophie du sujet dans son rapport au monde. Paradoxe : Spengler refuse de penser l’humanité de façon zoologique, mais utilise lui-même des concepts biologiques.",
+    n: ["humanité", "culture", "histoire", "pluralité"] }
+]},
+{ id: "plotin", nom: "Plotin", dates: "205 – 270", courant: "Néoplatonisme",
+  intro: "La tentation escapiste : sauver son âme en retournant à l’Un.",
+  theses: [
+  { t: "La tentation escapiste : l’âme doit retrouver sa vraie patrie", s: "2026-12-07", k: "cours", o: "Ennéades",
+    a: "Le système des hypostases est à savoir, mais inutile d’en parler dans une copie.",
+    x: "L’Odyssée est l’image du transit de l’âme, qui doit retrouver sa vraie patrie, le monde intelligible : le salut se fait par la pratique de la philosophie (vertus théoriques et pratiques). Les trois hypostases : de l’Un, source inépuisable de lumière, émane l’Intellect, qui n’existe qu’en se tournant vers sa source, puis l’Âme universelle, l’âme du monde, les âmes individuelles et la matière (procession et conversion). Selon Porphyre, Plotin refusait qu’on fasse son portrait, pour ne pas se rattacher à la mortalité.",
+    n: ["âme", "corps", "salut", "mortalité"] }
+]},
+{ id: "augustin", nom: "Saint Augustin", dates: "354 – 430", courant: "Christianisme, Pères de l’Église",
+  intro: "Le salut de l’individu devient le salut du genre humain.",
+  theses: [
+  { t: "Les deux cités", s: "2026-12-07", k: "cours", o: "La Cité de Dieu",
+    x: "Avec Augustin et le christianisme, le salut de l’homme individuel devient le salut du genre humain (catholique : universel), alors que chez Plotin seuls les sages sont associés à Dieu. Le chrétien vit dans la cité céleste et, parmi les païens, dans la cité terrestre : dualité indépassable. À partir du XIIe siècle, la cité terrestre devient un horizon valable pour le chrétien (reterritorialisation de la patrie), ce qui change le rapport de l’individu au collectif.",
+    n: ["religion", "universel", "salut", "politique"] }
+]},
+{ id: "descartes", nom: "Descartes", dates: "1596 – 1650", courant: "Rationalisme",
+  intro: "Le paradigme mécanique et le projet de maîtrise de la nature.",
+  theses: [
+  { t: "Le paradigme mécanique : « comme maîtres et possesseurs de la nature »", s: "2026-11-23", k: "cours", o: "Discours de la méthode, VI",
+    x: "Il n’y a pas de différence entre l’animal et la machine ; le monde est une production qu’on pourra utiliser selon nos besoins. Selon son biographe Baillet, la mécanique devait permettre de soulager le travail humain. Pour Heidegger, c’est la métaphysique cartésienne du sujet certain de lui-même qui rend possible la technique moderne.",
+    n: ["technique", "nature", "animal", "travail", "science"] }
+]},
+{ id: "bacon", nom: "Francis Bacon", dates: "1561 – 1626", courant: "Empirisme",
+  intro: "Commander à la nature en lui obéissant.",
+  theses: [
+  { t: "« On ne commande à la nature qu’en lui obéissant »", s: "2026-11-23", k: "cours", o: "Novum Organum ; La Nouvelle Atlantide",
+    c: "On ne commande à la nature qu’en lui obéissant.",
+    x: "Dans La Nouvelle Atlantide, les hommes d’une île changent la nature à volonté, luttent contre les maladies et conservent leur nourriture : la science comme puissance sur la nature, que Heidegger rattachera à l’arraisonnement technique.",
+    n: ["science", "technique", "nature"] }
+]},
+{ id: "voltaire", nom: "Voltaire", dates: "1694 – 1778", courant: "Lumières",
+  intro: "Le polygénisme ironique, contre l’Église.",
+  theses: [
+  { t: "Le rejet ironique du monogénisme", s: "2026-11-09", k: "cours",
+    x: "Pour contester l’Église, Voltaire considère que chaque population est une race (si deux populations étaient de même race, cela pourrait donner raison au récit biblique). Approche racialiste, mais il affirme aussi qu’on est capable de dépasser la fragmentation de l’humanité.",
+    n: ["race", "religion", "espèce", "origine"] }
+]},
+{ id: "buffon", nom: "Buffon", dates: "1707 – 1788", courant: "Histoire naturelle",
+  intro: "Le monogénisme : une seule espèce humaine.",
+  theses: [
+  { t: "La dégénération : une seule espèce", s: "2026-11-09", k: "cours", o: "Histoire naturelle",
+    x: "Contre le polygénisme, Buffon soutient l’unité de l’espèce humaine, définie par l’interfécondité. Le concept de dégénération désigne une transformation (sous l’effet du climat), pas forcément une déperdition. Kant le suit, mais refuse l’idée qu’on puisse remonter à une couleur originelle.",
+    n: ["espèce", "race", "nature", "origine"] }
+]},
+{ id: "foucault", nom: "Michel Foucault", dates: "1926 – 1984", courant: "Structuralisme, archéologie du savoir",
+  intro: "La « mort de l’homme ».",
+  theses: [
+  { t: "La mort de l’homme", s: "2026-12-07", k: "cours", o: "Les Mots et les Choses ; La Volonté de savoir",
+    x: "La « mort de l’homme » signifie que les systèmes qui permettent de penser l’homme se modifient, non que l’homme disparaît : même contresens que sur la « dissolution de l’homme » chez Lévi-Strauss. Dans La Volonté de savoir, Foucault conteste le discours de l’interdiction du sexe.",
+    n: ["humanisme", "sciences humaines", "histoire"] }
 ]}
 ];
 
@@ -798,7 +1119,17 @@ const QUESTIONS = [
   { s: "2026-11-02", statut: "a-poser", auteur: "kant",
     q: "Homo occidentalis est attribué à Jérôme Fourquet le 12/10 et à « Ravinovitch » le 02/11 : quel est l’auteur exact ? Et quel est le lien entre l’exemple de Tolstoï (Maître et serviteur, la gangrène) et l’homme comme fin ultime de la nature ?" },
   { s: "2026-11-02", statut: "a-poser", auteur: "kant",
-    q: "Kant juge la Révolution en spectateur et « s’en tient à 1789 ». Mais Le Conflit des facultés paraît en 1798, après la Terreur : comment Kant peut-il maintenir son enthousiasme en connaissant 1793 ?" }
+    q: "Kant juge la Révolution en spectateur et « s’en tient à 1789 ». Mais Le Conflit des facultés paraît en 1798, après la Terreur : comment Kant peut-il maintenir son enthousiasme en connaissant 1793 ?" },
+  { s: "2026-12-07", statut: "a-poser", auteur: "levi-strauss",
+    q: "Parmi les critères de jugement d’une société chez Lévi-Strauss, le cours cite la Chine et la politique de l’enfant unique. Race et histoire datant de 1952, cet exemple est-il de Lévi-Strauss lui-même, ou est-ce une actualisation de votre part ? Quel exemple citer dans une copie ?" },
+  { s: "2026-12-07", statut: "a-poser", auteur: "levi-strauss",
+    q: "Dans les critiques adressées à Lévi-Strauss, j’ai noté que Ricœur parle de « kantisme combinatoire ». S’agit-il bien de la formule « un kantisme sans sujet transcendantal » (Le Conflit des interprétations) ? Et dans L’Homme nu, de quoi Lévi-Strauss reconnaît-il « l’absolue supériorité » ?" },
+  { s: "2026-12-07", statut: "a-poser", auteur: "augustin",
+    q: "Dans le passage sur le christianisme, mes notes attribuent à Paul la formule « je ne suis pas venu faire la loi, mais pour l’abolir ». Le texte de Matthieu (5, 17) dit au contraire « je ne suis pas venu abolir, mais accomplir » : quelle est la bonne formule et quelle idée vouliez-vous illustrer sur la loi et l’universalisme ?" },
+  { s: "2026-12-07", statut: "a-poser", auteur: "plotin",
+    q: "À propos de la tentation escapiste et de la « conversion du salut individuel au salut collectif » en Occident, vous avez cité « après nous le déluge » : de qui est cette formule et quel lien faites-vous avec Plotin et Augustin ?" },
+  { s: "2026-12-07", statut: "a-poser", auteur: "platon",
+    q: "La partie « I. Penser l’humanité » (l’homme c’est l’âme, l’animal raisonnable, avec le plan qui suit) appartient-elle au cours du 07/12, ou s’agit-il du plan général de la deuxième partie du cours ? La numérotation (1.3 L’homme, l’ange, la bête ; 2.1 La substance pensante…) n’est pas claire dans mes notes." }
 ];
 
 /* ========================= SUJETS DE COLLE =========================
