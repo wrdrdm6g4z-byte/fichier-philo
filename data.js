@@ -2810,6 +2810,2908 @@ const COLLES = [
       ]
     }
   ]
+},
+{
+  "id": "deviens-homme-que-tu-es",
+  "titre": "Deviens l’homme que tu es",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [
+    "Pindare, IIe Pythique, v. 72 : « Puisses-tu devenir tel que tu es, après l’avoir appris »"
+  ],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Si je deviens l’homme que je suis, c’est que mon essence humaine précède mon devenir et le conditionne",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Incompatibilité temporelle de l’être et du devenir",
+          "idee": "Si mon être était le produit rétroactif de mon devenir, il faudrait intégrer toute la série de ce qui m’est arrivé dans sa définition. Or le devenir, passage alterné de l’être au non-être, s’oppose à l’identité. On ne peut donc pas dire que je deviens l’homme que je suis, mais seulement que je suis homme dans ce que je deviens : mon humanité comme essence est la condition ontologique de mon devenir.",
+          "refs": [
+            {
+              "auteur": "Augustin",
+              "oeuvre": "Confessions, XI",
+              "these": "« Le passé n’est plus, et l’avenir n’est pas encore », et le présent n’est qu’en passant. Seul l’esprit, qui n’est pas purement temporel, mesure le temps et l’empêche de sombrer dans le néant : le passé est souvenir, le présent attention, l’avenir attente, opérations qui s’effectuent toujours au présent."
+            }
+          ],
+          "exemple": "Le cantique : chaque syllabe n’existe que par la rétention des précédentes et l’attente des suivantes ; de même « la vie entière de l’homme » est tenue par l’esprit qui retient son passé et l’étend vers le futur.",
+          "defs": [
+            {
+              "terme": "Devenir",
+              "def": "Passage alternatif de l’être au non-être, qui implique le temps comme succession."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’être comme substance et condition du devenir",
+          "idee": "Il faut une définition de mon être plus précise que l’être en tant qu’être : la substance individuelle. Ma vie n’est que le développement dans le temps de mon identité substantielle préexistante, anticipée intégralement par Dieu. Je deviens l’homme que je suis par le développement de mon essence singulière, selon le plan divin.",
+          "refs": [
+            {
+              "auteur": "Leibniz",
+              "oeuvre": "Discours de métaphysique",
+              "these": "Dieu choisit parmi les possibles la meilleure série de compossibles. La notion individuelle (haeccéité) d’Alexandre contient a priori tous les prédicats qui se diront de lui : qu’il vaincra Darius et Porus, et même s’il mourra de mort naturelle ou par poison. Actiones sunt suppositorum : les actions appartiennent nécessairement à un sujet."
+            }
+          ],
+          "exemple": "Alexandre le Grand découvre au cours du temps ce qui lui arrive et pressent la cohérence de sa vie, mais ne peut prendre un point de vue total sur l’enchaînement de ses déterminations.",
+          "defs": [
+            {
+              "terme": "Substance individuelle",
+              "def": "Notion complète d’un individu, qui enferme tout ce qui lui arrivera."
+            },
+            {
+              "terme": "Compossibles",
+              "def": "Possibles capables de coexister pour former la meilleure série (maximum d’effets, minimum de contraintes)."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "1° Si l’être précède le temps, ce ne peut être que l’être des êtres, Dieu (« Je suis qui je suis »), dont l’éternité est l’essence du temps ; toute créature finie est affectée par le temps. 2° La substance individuelle répond à la question « quoi ? » (la quiddité), non à la question « qui ? » : Leibniz a un point de vue substantiel sur l’individu et le dépossède de toute initiative. Alexandre vit sans être l’auteur de ce qu’il fait : la dualité de l’essence et de l’existence devient celle de la personne et des événements qu’elle subit.",
+          "refs": [
+            {
+              "auteur": "Ancien Testament",
+              "oeuvre": "Exode",
+              "these": "Dieu se nomme « Je suis qui je suis » : seul l’être éternel précède le temps."
+            }
+          ],
+          "exemple": "La liberté d’Alexandre : ce qu’il est découle d’une nécessité morale voulue par Dieu, il ne peut rien changer à son existence.",
+          "defs": [
+            {
+              "terme": "Quiddité",
+              "def": "Du latin quid, « qu’est-ce ? » : ce qui répond à la question de l’essence, et non à celle de l’individu (« qui ? »)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Ce que je suis comme homme dépend du processus singulier par lequel je forme mon identité au cours du temps : la personne est l’unité d’une multiplicité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Identité et mémoire",
+          "idee": "La substance ne permet pas de penser l’auto-identification de soi à travers le temps. L’identité de la personne n’est pas absolue mais relative à une pluralité d’états ou d’actions dont je suis conscient : devenir l’homme que je suis est une synthèse temporelle que je dois refaire à chaque fois. Locke pose ainsi les bases de l’ipséité, distincte de l’identité d’une chose.",
+          "refs": [
+            {
+              "auteur": "Locke",
+              "oeuvre": "Essai philosophique concernant l’entendement humain, II, 27",
+              "these": "Trois identités : celle d’une chose (même commencement dans le temps et le lieu), celle du vivant (l’organisation qui restaure l’unité de l’organisme) et celle de la personne, « un être pensant et intelligent […] qui se peut consulter soi-même comme le même […] en différents temps et différents lieux », par la conscience et la mémoire. Approche juridique : je suis responsable des actions dont je peux répondre."
+            }
+          ],
+          "exemple": "La responsabilité juridique suppose que je puisse répondre d’une affaire présente ou passée.",
+          "defs": [
+            {
+              "terme": "Ipséité",
+              "def": "Identité subjective, fondée sur l’auto-identification, par opposition à l’identité d’une chose."
+            },
+            {
+              "terme": "Personne",
+              "def": "Être conscient de soi à travers le temps, et donc responsable de ses actes."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La personnalité comme synthèse de la singularité et de l’humanité",
+          "idee": "Pour savoir qui je suis, il faut des facteurs discriminants (« il n’y a de science que du général », Aristote). Chaque être passe par des étapes qui le différencient de plus en plus ; la personnalité est le moment où, dans le rapport de moi à moi, je m’élève à l’universel en jugeant moralement de ce qui doit être. L’être humain devient activement ce qu’il est, par l’affirmation de soi.",
+          "refs": [
+            {
+              "auteur": "Alain",
+              "oeuvre": "Éléments de philosophie",
+              "these": "L’humeur (échange avec le milieu et échanges internes au corps), le caractère (l’humeur simplifiée en éthos), la fonction sociale ou le métier (routine, habitudes), enfin la personnalité, « ce qui surmonte et juge toutes ces choses » : conscience morale et volonté en rapport avec ces éléments."
+            }
+          ],
+          "exemple": "La bonne et la mauvaise humeur, simplification d’un régime de variation tenant à l’échange avec le monde extérieur.",
+          "defs": [
+            {
+              "terme": "Personnalité",
+              "def": "Selon Alain, ce qui surmonte et juge l’humeur, le caractère et la fonction sociale : à la fois ma singularité et mon accès à l’universel moral."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Le processus est immanent et économe en présupposés, mais 1° la vie mentale peut être à éclipses (sommeil, évanouissement, aliénation mentale) : qui témoigne de ce qui s’est passé, sinon autrui ? Comment concilier cette médiation et l’auto-identification ? 2° Chez Alain, la personnalité « surmonte » les étapes sans en être le produit : soit elle est déjà là, soit elle ne l’est pas. Il faut penser la personnalité à la fois comme produite par ce qu’elle n’est pas et comme se produisant elle-même par un effort.",
+          "refs": [
+            {
+              "auteur": "Locke",
+              "oeuvre": "Essai philosophique concernant l’entendement humain",
+              "these": "Locke reconnaît lui-même des cas de discontinuité de la vie mentale."
+            }
+          ],
+          "exemple": "L’évanouissement : seul le témoignage d’autrui peut rétablir le lien entre le moment d’avant et le réveil.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "L’impératif a du sens parce que la formation de ma personnalité peut aliéner l’individu : je ne reconquiers ma véritable humanité que contre ce qui s’oppose à elle",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le On et la quotidienneté",
+          "idee": "Pour échapper à l’alternative du potentiel (la personne déjà là) et de l’actuel (la personne qui surgit comme un miracle), il faut partir de la quotidienneté. Je ne suis jamais d’abord moi-même : je suis On avant de le devenir, par un processus d’isolement qui s’oppose aux processus socialisants qui occultent la facticité de l’existence.",
+          "refs": [
+            {
+              "auteur": "Heidegger",
+              "oeuvre": "Être et temps",
+              "these": "La quotidienneté est le règne du On : lire ce qu’on doit lire, faire comme on doit faire sont des protections illusoires qui cachent la contingence et la finitude de l’existence. Ce n’est pas une aliénation économique : même un système socialiste aurait son On. Le Dasein ne s’individue qu’en se projetant vers l’être-pour-la-mort, la possibilité de l’impossibilité."
+            }
+          ],
+          "exemple": "Gide, Retour de l’U.R.S.S. (1937) : l’organisation collectiviste de la vie et des loisirs des citoyens soviétiques sous Staline.",
+          "defs": [
+            {
+              "terme": "Dasein",
+              "def": "L’être-le-là : l’homme comme étant qui se comprend à partir de son être-au-monde."
+            },
+            {
+              "terme": "Être-pour-la-mort",
+              "def": "Projection du Dasein vers la possibilité de l’impossibilité de tout possible."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le moi profond et le moi social",
+          "idee": "Il faut comprendre le mécanisme de l’aliénation pour lutter contre elle. Il n’y a pas deux moi, mais une déformation : la multiplicité qualitative et fluide du vécu devient, sous l’effet du langage et de la vie sociale, une multiplicité quantitative d’états distincts. Alain ne va pas assez loin : la fonction sociale finit par séparer le moi de lui-même. Devenir l’homme que je suis, c’est lutter contre la réduction au « quoi », contre le triomphe de l’espace sur la durée.",
+          "refs": [
+            {
+              "auteur": "Bergson",
+              "oeuvre": "Essai sur les données immédiates de la conscience",
+              "these": "La vie du moi profond est une fusion d’états qualitatifs, séparables mais jamais séparés ; le langage dépersonnalisant et la vie sociale l’obligent à se simplifier en états aux contours définis. L’intelligence, qui a une affinité avec l’espace, commence ce processus d’extériorisation."
+            }
+          ],
+          "exemple": "Celui qui perd sa vie à la gagner, spectateur de sa propre vie au service de tâches inutiles et répétitives.",
+          "defs": [
+            {
+              "terme": "Multiplicité qualitative / quantitative",
+              "def": "La première est la fusion des états vécus dans la durée ; la seconde, leur juxtaposition en éléments distincts dans l’espace."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "L’ipséité narrative",
+          "idee": "Depuis la fin des grands discours politiques, prospèrent les pratiques de bien-être et les psychothérapies. Que peut en dire la philosophie ? L’humanité n’est pas une essence immédiatement donnée : je deviens l’être humain que je suis quand je me détache en permanence de ce que je suis et de ce que j’ai été, par la liberté comme négation active de l’en-soi et des identités posées par les autres.",
+          "refs": [
+            {
+              "auteur": "Simone de Beauvoir",
+              "oeuvre": "Le Deuxième Sexe",
+              "these": "« On ne naît pas femme : on le devient. » Ni homme, ni femme, ni doué de telle sexualité : on le devient, par la réalisation volontaire et lucide d’un projet existentialiste (inspiré de Sartre), une liberté en situation, incarnée dans une société et une histoire."
+            }
+          ],
+          "exemple": "Les pratiques de bien-être (sophrologie, naturopathie, yoga) censées libérer l’individu du stress d’un mode de vie où il ne s’épanouirait pas.",
+          "defs": [
+            {
+              "terme": "Liberté en situation",
+              "def": "Liberté incarnée dans une société et une histoire particulières, qui se réalise par des possibles réalisables ou non."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "progres-perfectionnement-indefini",
+  "titre": "Est-il illusoire de se représenter le progrès de l’humanité comme un perfectionnement indéfini ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Si l’illusion est un décalage entre ce qui est et ce qu’on perçoit, le progrès de l’humanité n’est pas illusoire : c’est un fait, une tendance globale, qui s’explique par la nature de l’homme (la perfectibilité)",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’humanité faite pour l’infinité",
+          "idee": "Le progrès est un fait mesurable (par exemple la baisse de la mortalité), non le produit du hasard : il résulte d’efforts plus ou moins coordonnés pour rendre la condition humaine meilleure, non parfaite. L’évolution de l’humanité se pense comme un progrès cumulatif, sans limites assignables a priori, où le passé est dépassé dans un présent plus riche.",
+          "refs": [
+            {
+              "auteur": "Pascal",
+              "oeuvre": "Préface au Traité du vide",
+              "these": "Dans la querelle des Anciens et des Modernes, Pascal prend le parti du progrès cumulatif : contrairement à l’animal limité par l’instinct, l’homme « est fait pour l’infinité ». « Toute la suite des hommes, pendant le cours de tous les siècles, doit être considérée comme un même homme qui subsiste toujours et qui apprend continuellement. »"
+            }
+          ],
+          "exemple": "Pascal laïcise une image chrétienne : pour Paul (Première Lettre aux Corinthiens, 12), tous les chrétiens sont les membres d’un même corps, celui du Christ.",
+          "defs": [
+            {
+              "terme": "Progrès cumulatif",
+              "def": "Progrès où chaque acquis s’ajoute aux précédents sans les perdre."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La perfectibilité",
+          "idee": "Le propre de l’homme n’est pas de chercher l’équilibre avec la nature, mais d’y introduire des déséquilibres par son action. La perfectibilité n’est pas un produit de la société (ce serait un cercle vicieux) : elle caractérise l’homme à l’état de nature et le distingue de l’animal. Ni instinct, ni raison, ni liberté, elle est une qualité quasi biologique qui rend possibles l’invention, la réflexion et la liberté ; elle s’actualise au contact de circonstances qui jouent comme causes occasionnelles.",
+          "refs": [
+            {
+              "auteur": "Rousseau",
+              "oeuvre": "Discours sur l’origine et les fondements de l’inégalité",
+              "these": "Avec la pitié, la « faculté de se perfectionner » définit la nature humaine ; elle réside dans l’espèce comme dans l’individu, alors qu’« un animal est, au bout de quelques mois, ce qu’il sera toute sa vie ». L’homme seul peut devenir imbécile : en perdant ce que sa perfectibilité lui avait fait acquérir, il « retombe ainsi plus bas que la bête même »."
+            }
+          ],
+          "exemple": "Le vieillard qui perd ses facultés retombe plus bas que la bête, qui n’ayant rien acquis n’a rien à perdre.",
+          "defs": [
+            {
+              "terme": "Perfectibilité",
+              "def": "Selon Rousseau, faculté de se perfectionner qui, à l’aide des circonstances, développe toutes les autres ; qualité neutre, capable du pire comme du meilleur."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "La perfectibilité semble justifier la représentation linéaire du progrès des Lumières. Mais c’est une qualité neutre, qui peut produire le pire comme le meilleur : a) la direction du progrès n’est pas prévisible, car on ne maîtrise jamais tous les paramètres ; b) penser le progrès comme perfectionnement indéfini, c’est ignorer ses externalités négatives.",
+          "refs": [
+            {
+              "auteur": "Condorcet",
+              "oeuvre": "Esquisse d’un tableau historique des progrès de l’esprit humain",
+              "these": "Dix époques, de la réunion des hommes en peuplades aux progrès futurs (agriculture, sciences grecques, imprimerie…). « Nos espérances sur l’état à venir de l’espèce humaine peuvent se réduire à ces trois points importants : la destruction de l’inégalité entre les nations, les progrès de l’égalité dans un même peuple, enfin le perfectionnement réel de l’homme. »"
+            }
+          ],
+          "exemple": "Les savants qui étudiaient la structure de l’atome ne pensaient pas contribuer à la bombe nucléaire. La voiture individuelle des Trente Glorieuses, moyen d’émancipation, a eu des externalités environnementales (pollution) et sanitaires (particules fines).",
+          "defs": [
+            {
+              "terme": "Externalité",
+              "def": "Effet indirect, positif ou négatif, d’une activité sur des tiers ou sur l’environnement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Ce qui est illusoire, c’est le caractère linéaire et apparemment sans limites de cette représentation : le progrès est un fait, mais pas un parcours cumulatif ignorant les échecs",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Critique de la conception abstraite de la perfectibilité",
+          "idee": "Croire au perfectionnement indéfini, c’est ranger les civilisations sur une ligne du pire au meilleur et croire naïvement que le présent est un optimum. Nos rythmes de vie et les progrès technologiques nous font privilégier la rupture sur la continuité. On passe abusivement du symbole (la flèche du temps comme évolution) à la réalité.",
+          "refs": [
+            {
+              "auteur": "Hegel",
+              "oeuvre": "La Raison dans l’histoire",
+              "these": "Le « progrès à l’infini » n’est qu’une croissance quantitative qui élimine le qualitatif ; un développement indéfini est une contradiction, car un être organique conserve ses proportions en se développant. Le progrès de l’esprit est un travail sur soi et contre soi : la négation crée du nouveau dans l’histoire, alors que dans la nature elle reproduit l’identique."
+            }
+          ],
+          "exemple": "La graine se nie dans la plante qui produit une graine : le cycle se répète. Un peuple qui change de régime ne peut plus revenir en arrière comme si rien ne s’était passé.",
+          "defs": [
+            {
+              "terme": "Négation concrète / abstraite",
+              "def": "La négation concrète crée du nouveau (progrès qualitatif) ; la négation abstraite n’est qu’une transformation quantitative de l’existant."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Critique de la conception linéaire et cumulative du progrès",
+          "idee": "Les comparaisons à court terme montrent des améliorations, mais cela ne suffit pas à en faire un perfectionnement, et rien n’indique que ce progrès sera sans limites. Il ne s’agit pas de dire que tout gain est compensé par une perte (ce serait une somme nulle), mais de tenir compte de la multiplicité des cas particuliers, qui rend suspecte toute affirmation d’un progrès universel et permet d’éviter l’ethnocentrisme.",
+          "refs": [
+            {
+              "auteur": "Lévi-Strauss",
+              "oeuvre": "Race et histoire",
+              "these": "« Le progrès […] n’est ni nécessaire, ni continu ; il procède par sauts, par bonds, ou, comme diraient les biologistes, par mutations », avec des changements d’orientation, comme le cavalier aux échecs. L’humanité ne monte pas un escalier : elle ressemble au joueur qui lance les dés, et l’histoire n’est cumulative que lorsque les coups forment une combinaison favorable."
+            }
+          ],
+          "exemple": "Les plus grands savants ont servi l’art de la guerre, d’Archimède et ses catapultes aux physiciens de la bombe atomique.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Hegel rejette le progrès abstrait parce qu’il prête à l’histoire un but caché : l’objectivation de la liberté dans l’État (la monarchie constitutionnelle de son époque), la « fin de l’histoire » comme telos. Mais l’histoire a-t-elle un but unique, ou le philosophe le fixe-t-il arbitrairement ? Et si le progrès n’est plus indéfini, il ne peut plus être un perfectionnement, qui implique durée et continuité : on se réduit au scepticisme, au jugement au cas par cas, voire au silence.",
+          "refs": [
+            {
+              "auteur": "Hegel",
+              "oeuvre": "La Raison dans l’histoire",
+              "these": "Le but de l’histoire est la réalisation de la liberté dans des institutions rationnelles ; la fin de l’histoire n’est pas un arrêt temporel mais un telos."
+            }
+          ],
+          "exemple": "L’évolution biologique ne vaut pas pour l’espèce humaine : le progrès de la civilisation ne s’identifie pas à la survie des plus aptes.",
+          "defs": [
+            {
+              "terme": "Telos",
+              "def": "Fin, au sens de but vers lequel tend un processus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "L’idée de perfectionnement indéfini est naïve si elle signifie que l’humanité deviendra une surhumanité, mais c’est cette absence de fin qui donne un sens à l’histoire humaine",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’idole du progrès et l’idole de la malédiction du progrès",
+          "idee": "Nos contemporains ont remplacé un lieu commun par un autre : la croyance en la malédiction du progrès. Le progrès fait éclater l’histoire humaine (les hommes passés deviennent des étrangers) et intensifie les puissances de l’intellect, ce qui pose problème : il entre en conflit avec les mœurs, plus conservatrices, et dévalorise les productions présentes au nom de celles du futur proche, en empêchant de penser la continuité des efforts humains.",
+          "refs": [
+            {
+              "auteur": "Valéry",
+              "oeuvre": "Propos sur le progrès",
+              "these": "Valéry dénonce à la fois « l’idole du Progrès » et « l’idole de la malédiction du Progrès ». Le progrès opère une rupture dans l’ordre de la représentation : les hommes actuels se rapportent aux hommes passés comme à des inconnus."
+            }
+          ],
+          "exemple": "La procréatique (fécondation in vitro) heurte la conception traditionnelle de la reproduction « naturelle ». L’IA résout en quelques secondes un problème mathématique, ce qui dévalorise l’intelligence humaine.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "Le perfectionnement comme horizon de l’humanité",
+          "idee": "On ne peut se passer de la représentation du perfectionnement indéfini : c’est la meilleure manière de donner un sens au développement de l’humanité. Il ne s’agit pas d’atteindre un état de perfection ultime, mais d’une actualisation indéfinie des capacités cognitives, pratiques et techniques de l’espèce, due à l’effort collectif. Sinon, l’aventure humaine serait soit un concours épicurien de causes (hasard), soit un ordre caché, soit un statu quo où tout s’annule.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Idée d’une histoire universelle d’un point de vue cosmopolitique ; Le Conflit des facultés",
+              "these": "Les dispositions naturelles de l’homme ne se développent pleinement que dans l’espèce, non dans l’individu. La nature a voulu que l’homme ne doive qu’à lui-même son estime raisonnable : il doit lutter contre la nature extérieure et contre ses penchants. Le Conflit des facultés distingue trois hypothèses : régression perpétuelle (terrorisme moral), progression constante (eudémonisme), piétinement (abdéritisme)."
+            }
+          ],
+          "exemple": "L’homme, être « contre-naturel », doit s’aménager un séjour sur terre contre les éléments hostiles et contre sa propre apathie.",
+          "defs": [
+            {
+              "terme": "Point de vue cosmopolitique",
+              "def": "Considérer l’ensemble des actions humaines du point de vue de l’espèce et non de l’individu."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Le perfectionnement du tout et des parties ?",
+          "idee": "On distinguait le progrès de l’espèce et le caractère stationnaire des individus. Mais aujourd’hui le progrès du tout peut se répéter dans chacun de ses exemplaires : les individus deviennent moins vulnérables aux maladies, le vieillissement recule, le corps échappe à la fatalité biologique. Cela pose des problèmes de bioéthique et d’inégalité d’accès, et le transhumanisme rêve d’un dépassement de l’humanité. Un corps détaché de la terre est-il encore humain ?",
+          "refs": [
+            {
+              "auteur": "Comte",
+              "oeuvre": "Cours de philosophie positive",
+              "these": "La loi des trois états (théologique, métaphysique, positif) vaut aussi bien pour une civilisation que pour un individu : le perfectionnement vaut du tout comme des parties."
+            },
+            {
+              "auteur": "Pierre Lévy",
+              "oeuvre": "Qu’est-ce que le virtuel ? (1995)",
+              "these": "Éloge de la dissolution du corps : « Mon corps personnel est l’actualisation d’un énorme hypercorps hybride, social et technobiologique. Le corps contemporain ressemble à une flamme. »"
+            }
+          ],
+          "exemple": "Le téléchargement de l’esprit dans des matériaux inaltérables, rêvé par les prophètes du transhumanisme ; l’ubiquité des réseaux sociaux, qui ne remplace pas une communauté fondée sur des échanges concrets.",
+          "defs": [
+            {
+              "terme": "Transhumanisme",
+              "def": "Projet de dépassement radical de la condition humaine par la technique (fin du vieillissement, voire de la mort)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "organiser-scientifiquement",
+  "titre": "Est-il souhaitable d’organiser scientifiquement l’humanité ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [
+    "Campanella, La Cité du Soleil",
+    "Bacon, La Nouvelle Atlantide"
+  ],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Il est souhaitable d’organiser scientifiquement l’humanité : gouverner par la science, c’est diminuer la part de hasard dans la vie humaine par des méthodes efficaces",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La science comme pouvoir donné à l’humanité sur la nature",
+          "idee": "La connaissance scientifique est vraie et donne une prise sur le monde : la découverte des lois de la nature est destinée à l’action, au bénéfice du genre humain. La science donne un double pouvoir, sur la nature et, par là, sur l’organisation des sociétés, que le hasard de l’histoire avait façonnées.",
+          "refs": [
+            {
+              "auteur": "Descartes",
+              "oeuvre": "Discours de la méthode, VI",
+              "these": "La science doit rendre l’homme « comme maître et possesseur de la nature » ; elle agira notamment sur « la conservation de la santé, laquelle est sans doute le premier bien et le fondement de tous les autres biens de cette vie »."
+            }
+          ],
+          "exemple": "La médecine modifie la nature des sociétés : elle ralentit le renouvellement des générations et permet un vieillissement de la population en relative bonne santé ; le hasard de la génétique est remis en cause.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "La politique réformée au nom de la science",
+          "idee": "La science disqualifie les représentations qui structuraient les sociétés traditionnelles. Ce que seules les utopies imaginaient devient un programme : une politique positive, fondée sur la science, qui remplace les politiques théologique et métaphysique. C’est la nature des choses qui doit donner la loi, non la volonté arbitraire d’un seul.",
+          "refs": [
+            {
+              "auteur": "Comte",
+              "oeuvre": "Plan des travaux scientifiques nécessaires pour réorganiser la société",
+              "these": "L’état théologique (tout arrive par la volonté de Dieu : la peste comme punition) et l’état militaire (la guerre comme moyen de suprématie) doivent céder la place à une politique positive, qui découvre au lieu d’inventer, s’en tient au relatif et évite l’arbitraire : « l’absolu dans la théorie conduit à l’arbitraire dans la pratique »."
+            },
+            {
+              "auteur": "Saint-Simon",
+              "oeuvre": "",
+              "these": "Ce qui importe, c’est « l’administration des choses, non le gouvernement des hommes »."
+            }
+          ],
+          "exemple": "Les utopies de Campanella (La Cité du Soleil) et de Bacon (La Nouvelle Atlantide), où une organisation purement rationnelle remodèle la société.",
+          "defs": [
+            {
+              "terme": "Politique positive",
+              "def": "Chez Comte, politique fondée sur la science et destinée à remplacer toute politique antérieure : la sociologie appliquée."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Face à la croissance démographique, aux défis alimentaires, à la rareté des ressources et au réchauffement climatique, s’en remettre à la science paraît rationnel. Mais 1) quelle légitimité face au consensus démocratique (les savants conseillent-ils ou dirigent-ils ?) ; 2) les critères de la rationalité scientifique s’appliquent-ils à l’humanité, existe-t-il des lois de la nature humaine ? 3) Qu’est-ce qui autorise le passage du pouvoir sur la nature au pouvoir sur les hommes ? La nature ne résiste pas ; le pouvoir sur les hommes suppose le consentement, sinon on les traite comme des choses, ce que la dignité interdit.",
+          "refs": [
+            {
+              "auteur": "Max Weber",
+              "oeuvre": "Économie et société",
+              "these": "Trois formes de domination : traditionnelle (fondée sur les coutumes), charismatique (fondée sur des dons), légale-rationnelle ou impersonnelle (fondée sur des lois)."
+            }
+          ],
+          "exemple": "L’allocation et la répartition des ressources entre pays confiées à un gouvernement inspiré par la science.",
+          "defs": [
+            {
+              "terme": "Domination",
+              "def": "Relation de pouvoir qui suppose chez les hommes une forme de consentement, contrairement à la maîtrise de la nature."
+            },
+            {
+              "terme": "Dignité",
+              "def": "Droit absolu de ne pas être traité comme une chose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Ce qui est techniquement possible n’est pas pour autant moralement souhaitable : organiser scientifiquement l’humanité n’est pas souhaitable",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le cauchemar scientifique",
+          "idee": "Aucune société n’a jamais été entièrement dominée par la science : on est dans le domaine du possible, et le souhaitable dépend ici de ce qu’il produirait. Une société entièrement scientifique serait oligarchique : la classe gouvernante interviendrait dans la vie privée. Le prix d’une gestion rationnelle des ressources serait la négation des libertés individuelles, même si celles-ci entraînent gaspillage et conduites erratiques.",
+          "refs": [
+            {
+              "auteur": "Bertrand Russell",
+              "oeuvre": "L’Esprit scientifique et la science dans le monde moderne",
+              "these": "Dans une société gouvernée par la science, on n’investirait pas dans des affaires rentables mais socialement utiles, on vivrait dans des bâtiments communs, on ne choisirait pas sa profession mais la plus efficace, on ne se reproduirait pas librement mais selon des quotas."
+            }
+          ],
+          "exemple": "Les quotas de reproduction et le logement imposé dans l’intérêt des enfants.",
+          "defs": [
+            {
+              "terme": "Souhaitable",
+              "def": "Possible qui devrait être désiré pour lui-même ou pour ce qu’il produit."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Science et idéologie scientifique",
+          "idee": "Encore faudrait-il être sûr d’avoir affaire à de vrais savants et non à des charlatans ou des idéologues. Les idéologies scientifiques miment le discours de la science, en méconnaissent les exigences méthodologiques et abritent des idées pernicieuses : elles sont d’autant plus dangereuses que ceux qui les professent influencent ou exercent le pouvoir.",
+          "refs": [
+            {
+              "auteur": "Canguilhem",
+              "oeuvre": "Idéologie et rationalité dans l’histoire des sciences de la vie",
+              "these": "Il distingue l’idéologie de scientifique (discours de la science sur sa place dans la culture) et l’idéologie scientifique : « des idéologies de philosophes, des discours à prétention scientifique tenus par des hommes qui ne sont, en la matière, que des scientifiques présomptifs et présomptueux »."
+            }
+          ],
+          "exemple": "Lyssenko prétendit remplacer la génétique « bourgeoise » par une génétique soviétique : le milieu modifierait le patrimoine génétique et les caractères acquis seraient transmis. Staline s’en servit pour liquider les opposants à sa politique agricole ; l’enseignement de la génétique fut bloqué.",
+          "defs": [
+            {
+              "terme": "Idéologie scientifique",
+              "def": "Discours qui mime la science en méconnaissant ses exigences méthodologiques (Canguilhem)."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Donner les pleins pouvoirs aux savants aurait des conséquences inhumaines : liquider l’héritage de l’humanisme juridique et politique (gouvernement démocratique, droits et libertés), et accepter des violations morales au nom de la rareté. L’être humain deviendrait une donnée parmi d’autres dans un calcul. Mais par peur de ces conséquences, faut-il renoncer à toute action ? On ne peut s’en tenir au statu quo.",
+          "refs": [
+            {
+              "auteur": "Harry Harrison",
+              "oeuvre": "Soleil vert (roman adapté au cinéma)",
+              "these": "Dystopie où l’épuisement des ressources pousse les dirigeants de New York à recycler les cadavres en protéines pour nourrir la population, à son insu."
+            }
+          ],
+          "exemple": "Exiger des centenaires qu’ils se sacrifient pour laisser la place aux générations suivantes ; calculer pour chacun une ration de bonheur et de nourriture selon son intérêt pour l’humanité.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Pour éviter les abus de pouvoir au nom de la science, il faut un dialogue critique entre les savants et ceux qui bénéficient de ses progrès, avec le pouvoir politique comme médiation",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le danger d’une instrumentalisation de la science",
+          "idee": "Les savants dépendent, pour financer leurs recherches, de décideurs industriels et politiques qui ont presque droit de vie et de mort sur leur activité. L’idée de savants dominant les dominants ne résiste pas à l’examen : la science peut être instrumentalisée malgré eux, par un cercle fermé de décideurs dangereux pour les démocraties.",
+          "refs": [
+            {
+              "auteur": "Jean-Jacques Salomon",
+              "oeuvre": "Les Scientifiques entre savoir et pouvoir",
+              "these": "« L’idéal du scientifique renvoie à la vérité, non à l’utilité ; et le pouvoir politique ne s’intéresse à la vérité qu’en fonction de l’utilité. » C’est surtout pour la guerre que les savants ont été promus par les politiques."
+            }
+          ],
+          "exemple": "Lavoisier nommé par Turgot à la Régie des poudres et salpêtres ; le nucléaire civil issu de la bombe atomique ; les technologies nées de la Guerre froide et de la course à la Lune.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "Le sens du principe de précaution",
+          "idee": "Un encadrement normatif empêche de faire n’importe quoi. Au principe curatif (pollueur-payeur) et au principe de prévention (risques quantifiables) s’ajoute le principe de précaution, pour les risques imprévisibles, incertains et non quantifiables. Il oblige la science à tenir compte de l’incertitude, à « penser l’impensable », et à intégrer les connaissances non spécialisées et le point de vue des intéressés. Plus la science se développe, plus elle suppose la délibération entre experts et usagers.",
+          "refs": [
+            {
+              "auteur": "Rapport mondial d’éthique des connaissances scientifiques et des technologies",
+              "oeuvre": "UNESCO (COMEST), mars 2005",
+              "these": "L’alliance de la science et de la technologie risque de créer « de nouvelles menaces pour l’existence humaine ou pour la qualité de la vie » : il faut imaginer des événements futurs peu probables et indésirables et élaborer des scénarios plausibles de leur réalisation."
+            }
+          ],
+          "exemple": "Les substances chimiques qui interagissent avec les organismes sur la longue durée.",
+          "defs": [
+            {
+              "terme": "Principe de précaution",
+              "def": "Principe d’action face à des risques imprévisibles, incertains et non quantifiables, distinct de la prévention (risques connus) et du principe pollueur-payeur (réparation)."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "« Démoraliser le pouvoir »",
+          "idee": "Toute norme dépend de la bonne volonté de qui l’applique, sauf si l’humanité devient un interlocuteur actif. Il faut éviter à la fois le paternalisme politico-scientifique vertical et le mirage de l’autogestion populaire. La reconnaissance de certains risques vient de la résistance des populations, non de l’anticipation des savants. Démoraliser le pouvoir, c’est refuser la réduction précoce au simple et demander : « en quoi ce que vous proposez est-il pertinent pour nous ? ».",
+          "refs": [
+            {
+              "auteur": "Isabelle Stengers",
+              "oeuvre": "Sciences et pouvoirs. La démocratie face à la technoscience",
+              "these": "Chaque fois qu’on fait taire, au nom de la science, des questions qui pourraient contester une proposition, on court-circuite à la fois la démocratie et la mise en risque qui fait la fiabilité du savoir. « Ce que nous appelons rationalité aussi bien que ce que nous appelons démocratie progressent chaque fois que se constitue un collectif rassemblant des citoyens jugés jusque-là incapables de faire valoir leurs intérêts. »"
+            }
+          ],
+          "exemple": "Les voitures sont plus sûres aux États-Unis grâce aux combats de Ralph Nader, les centrales nucléaires plus sûres à l’Ouest grâce aux mouvements antinucléaires. Ne pas dire que les dinosaures ont disparu parce qu’ils étaient plus lents, comme si les meilleurs devaient l’emporter.",
+          "defs": []
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "nier-sa-nature",
+  "titre": "Faut-il nier sa nature pour devenir humain ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Pour devenir humain, il faut laisser se développer sa nature humaine, ce qui est commun à tous les hommes : nier ma nature serait me nier moi-même, ce qui est absurde",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Négation et privation",
+          "idee": "Appartenir à l’humanité suppose de présenter les caractères essentiels de la nature humaine : il suffit de posséder ses dispositions, sans rien nier. On ne définit pas un être par ce qu’il n’est pas (dire que A n’est pas B n’apprend rien de A). Le seul concept opératoire est celui de privation, absolue (un manque) ou relative (ce qui n’est pas encore là). Il faut affirmer sa nature pour être pleinement soi-même et pleinement humain.",
+          "refs": [
+            {
+              "auteur": "Aristote",
+              "oeuvre": "Politiques, I, 2",
+              "these": "« L’homme est un animal politique plus que n’importe quelle abeille » : seul il a le langage, qui manifeste « l’avantageux et le nuisible, et par suite le juste et l’injuste », alors que la voix n’est que le signe du douloureux et de l’agréable. Définir l’homme par la raison, c’est le déterminer, non nier quelque chose en lui."
+            }
+          ],
+          "exemple": "Privation absolue : Victor, l’enfant sauvage de l’Aveyron, découvert trop tard pour accéder pleinement à l’humanité (Itard, Mémoire et rapport sur Victor de l’Aveyron). Privation relative : l’enfant, qui finira par atteindre l’âge de raison.",
+          "defs": [
+            {
+              "terme": "Privation",
+              "def": "Absence d’une qualité qu’un être devrait avoir : absolue (manque définitif) ou relative (pas encore actualisée)."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’interdit de l’inceste comme articulation de la nature et de la culture",
+          "idee": "L’homme est aussi humain par la culture, qui renvoie à sa nature d’être obéissant à des règles. Relève de la nature ce qui est universel, de la culture ce qui relève de la règle ; l’interdit de l’inceste est à la fois universel et particulier. La négation (ne pas épouser telle personne) ne vaut que par l’affirmation (épouser telle autre catégorie). Nier ma nature d’être soumis à l’exogamie, ce serait nier la condition de ma pleine humanité.",
+          "refs": [
+            {
+              "auteur": "Lévi-Strauss",
+              "oeuvre": "Les Structures élémentaires de la parenté",
+              "these": "L’homme est la seule espèce qui s’impose des règles, d’où la diversité des cultures. L’interdit de l’inceste, règle fondamentale, n’exprime pas une répugnance naturelle (les primitifs ignoraient les risques génétiques) : universel comme la nature, il est défini différemment par chaque société."
+            }
+          ],
+          "exemple": "Dans certaines sociétés, on peut épouser la cousine croisée (fille du frère de la mère ou de la sœur du père), mais pas la cousine parallèle (fille du frère du père ou de la sœur de la mère). Les interdits alimentaires.",
+          "defs": [
+            {
+              "terme": "Nature / culture",
+              "def": "Chez Lévi-Strauss, est naturel ce qui est universel, culturel ce qui relève de la règle."
+            },
+            {
+              "terme": "Exogamie",
+              "def": "Règle qui oblige à s’unir hors d’un groupe défini."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "L’individu ne s’explique jamais entièrement par l’essence : il s’en écarte par des déterminations accidentelles. Ce n’est pas l’addition de traits particuliers qui fait l’humanité de chacun. Faut-il affirmer sa nature propre ou la rendre conforme à la nature humaine ? S’affirmer dans sa personnalité éloigne-t-il de ce qui est commun, ou faut-il effacer ses traits pour correspondre à une essence anonyme ?",
+          "refs": [
+            {
+              "auteur": "Rabelais",
+              "oeuvre": "Gargantua, Prologue",
+              "these": "Reprenant l’éloge d’Alcibiade dans Le Banquet, Rabelais compare Socrate aux Silènes, boîtes peintes de figures risibles qui renferment de fines drogues : laid de corps et ridicule en son maintien, il cache « une intelligence plus qu’humaine, une force d’âme prodigieuse »."
+            }
+          ],
+          "exemple": "Socrate et Platon sont tous deux raisonnables, mais la laideur de Socrate ne peut être contenue dans la définition de la nature humaine.",
+          "defs": [
+            {
+              "terme": "Accident",
+              "def": "Détermination qui n’appartient pas à l’essence d’un être (la laideur de Socrate)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Devenir humain prend du temps et suppose un effort : on parvient à l’humanité par une éducation qui est une négation de sa nature, une transformation qui ne laisse pas notre nature à l’état immédiat",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le rôle de l’éducation",
+          "idee": "Être homme, c’est actualiser ses dispositions par l’éducation et la discipline, limites posées de l’extérieur aux tendances spontanées de l’enfant. Nier sa nature ne veut pas dire la détruire ou rechercher la souffrance, mais orienter ce que nous sommes par un savoir-être et des savoir-faire. Le particulier s’élève ainsi à l’universel : nier sa nature, c’est dépasser l’immédiateté de ses pulsions pour intérioriser l’universel.",
+          "refs": [
+            {
+              "auteur": "Érasme",
+              "oeuvre": "De pueris instituendis",
+              "these": "« On ne naît pas homme, on le devient » : même doué et sans mauvaises tendances, l’enfant laissé à sa nature immédiate ne s’élèvera jamais seul à l’humanité."
+            },
+            {
+              "auteur": "Hegel",
+              "oeuvre": "Textes pédagogiques",
+              "these": "« L’école est la sphère médiane qui fait passer l’homme du cercle de la famille dans le monde. » L’enfant y apprend à agir d’après un but et des règles, « cesse de valoir à cause de sa personne immédiate, et commence de valoir suivant ce qu’il fait » ; il apprend à tenir compte d’autrui et pratique les vertus sociales."
+            }
+          ],
+          "exemple": "L’apprentissage de la politesse et celui des humanités.",
+          "defs": [
+            {
+              "terme": "Médiation",
+              "def": "Ce qui fait passer d’un terme à un autre : l’école entre la famille (sentiment, amour) et le monde (règle, universel)."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’éducation du genre humain",
+          "idee": "L’éducation vaut aussi pour le genre humain : l’histoire n’a de sens que si l’homme sort de sa condition fruste pour organiser le monde rationnellement. Nier sa nature, c’est remplacer l’existence immédiate par une existence autonome, mais aussi quitter l’inertie grâce au conflit. Le bien ne se réalise pas parce que les hommes le veulent : la nature égoïste de l’homme se nie dans un processus historique qui produit la concorde à partir des passions.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Idée d’une histoire universelle au point de vue cosmopolitique",
+              "these": "« L’homme veut la concorde, mais la nature sait mieux que lui ce qui est bon pour son espèce : elle veut la discorde. » L’insociable sociabilité applique à l’homme le modèle newtonien de l’attraction et de la répulsion : elle explique la rivalité des ego comme la dynamique des États poussés par la guerre à dépasser leurs antagonismes."
+            }
+          ],
+          "exemple": "Le modèle newtonien : l’attraction sans répulsion concentrerait toute la matière, la répulsion sans attraction la disperserait à l’infini.",
+          "defs": [
+            {
+              "terme": "Insociable sociabilité",
+              "def": "Tendance des hommes à entrer en société, liée à une résistance qui menace sans cesse de la rompre ; moteur du développement des dispositions de l’espèce."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "L’éducation ne suffit pas. « Sa nature » est ambivalente. Si c’est la nature commune, la nier ferait violence aux individus : on l’évite en affirmant des droits naturels communs, mais « nature » prend alors un sens normatif, ce qui ne peut être nié par un usage arbitraire du pouvoir. Si c’est une nature singulière, la nier serait enfermer l’individu dans un carcan : l’éducation corrige ce qui est spontané, mais rien ne garantit qu’elle révèle notre nature authentique. Nier notre personnalité libre, ce serait nier notre singularité et donc notre humanité.",
+          "refs": [
+            {
+              "auteur": "Déclarations des droits de l’homme",
+              "oeuvre": "1789 et 1948",
+              "these": "Elles affirment des droits individuels naturels communs à tous les hommes : la nature y a le sens normatif d’un droit fondamental, non d’un donné."
+            }
+          ],
+          "exemple": "La discipline scolaire, qui soumet à des règles ce qu’il y a d’immédiat en nous sans dire s’il faut aller jusqu’à nier la personnalité.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Pour réaliser son humanité, il faut partir de sa nature immédiate en se faisant reconnaître par autrui, tout en se faisant ce qu’on est par la série de ses actions",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Devenir ce que l’on est",
+          "idee": "Nier ce qu’il y a d’original en nous au profit du On serait dangereux. Mais on identifie souvent un être à ce que les hasards de la génétique ont fait de lui. Être humain suppose de prendre de la distance avec ce qui nous définit extérieurement sans être le produit d’un choix : l’humanité ne coïncide pas avec une pseudo-nature réifiée, même si Beauvoir ne nie pas la dimension naturelle de la subjectivité.",
+          "refs": [
+            {
+              "auteur": "Simone de Beauvoir",
+              "oeuvre": "Le Deuxième Sexe",
+              "these": "« On ne naît pas femme, on le devient. » Selon la morale existentialiste, « tout sujet se pose concrètement à travers des projets comme une transcendance » ; quand la transcendance retombe en immanence, l’existence se dégrade en « en soi ». La femme se découvre dans un monde où les hommes prétendent la figer en objet et la vouer à l’immanence."
+            }
+          ],
+          "exemple": "Beauvoir étudie en détail la condition biologique de la femme, à partir de la puberté, pour montrer ce qui la distingue de l’homme.",
+          "defs": [
+            {
+              "terme": "Transcendance / immanence",
+              "def": "Chez Beauvoir, le dépassement de soi par des projets libres, opposé à la retombée dans l’en-soi, la facticité."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La lutte pour la reconnaissance",
+          "idee": "On ne devient humain qu’en se faisant reconnaître comme tel, en montrant qu’on ne se définit pas par un être naturel, qu’on est libre et indifférent à sa condition naturelle. L’homme ne se définit pas par l’être, mais par l’action, par ce qu’il fait de son être : il faut nier sa nature pour s’affirmer comme sujet libre.",
+          "refs": [
+            {
+              "auteur": "Hegel",
+              "oeuvre": "Phénoménologie de l’esprit",
+              "these": "Deux consciences « enfoncées dans l’être de la vie » se rencontrent ; chacune traite l’autre en objet, d’où la lutte à mort. Il faut une relation asymétrique : le maître a affirmé sa liberté en risquant la mort, le serviteur a reculé ; mais c’est par le travail que le serviteur conquiert son humanité et se fait reconnaître, en niant progressivement sa nature."
+            }
+          ],
+          "exemple": "La lutte à mort : aucune humanité n’est possible si l’une des deux consciences meurt.",
+          "defs": [
+            {
+              "terme": "Reconnaissance",
+              "def": "Fait d’être reconnu par une autre conscience comme sujet libre et non comme chose."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Le dépassement de l’humanité ?",
+          "idee": "Cette négation doit avoir des limites, sinon l’homme se dépasserait dans une surhumanité. Nier la nature ne veut pas dire la détruire, ce que l’auto-anéantissement est devenu techniquement possible depuis la Seconde Guerre mondiale. Les biotechnologies et le transhumanisme promettent la fin de la naissance (clonage, ectogenèse), de la maladie (nanomédecine) et de la mort (téléchargement de l’esprit) : jusqu’où la négation de sa nature peut-elle émanciper l’homme des normes de l’humain ?",
+          "refs": [
+            {
+              "auteur": "Günther Anders",
+              "oeuvre": "L’Obsolescence de l’homme (1956)",
+              "these": "La « honte prométhéenne » est « la honte qui s’empare de l’homme devant l’humiliante qualité des choses qu’il a lui-même fabriquées » : l’homme a honte d’être né et de ne pas avoir été fabriqué. Rester humain, ce serait peut-être avoir honte de cette honte."
+            }
+          ],
+          "exemple": "Pascal : l’homme est « fait pour l’infinité » ; mais faut-il remplacer sans cesse ce qu’on trouve par ce qu’on fait, jusqu’à prolonger la vie au-delà de son terme normal ?",
+          "defs": [
+            {
+              "terme": "Ectogenèse",
+              "def": "Développement d’un embryon hors du corps maternel, dans un utérus artificiel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "guerre-maladie",
+  "titre": "L’état de guerre est-il la maladie de l’humanité ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "L’état de guerre est la maladie de l’humanité : comme la maladie, la guerre épuise les sociétés rivales, et comme elle peut mener à la mort, elle risque de détruire l’humanité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La guerre épuise l’humanité comme la maladie épuise le corps",
+          "idee": "Comme l’organisme produit des anticorps, le corps politique recourt à des forces spécialisées (mercenaires, condottieri, armées régulières) contre l’ennemi intérieur ou extérieur. Dans les deux cas, il y a un coût : aucun organisme n’est tout-puissant contre une maladie grave, aucune guerre ne se finance sans emprunt, sans ressources détournées ou sans pillage. Se soucier de la paix et du bonheur des peuples vaut mieux pour l’humanité que de rechercher la gloire.",
+          "refs": [
+            {
+              "auteur": "Fénelon",
+              "oeuvre": "Lettre à Louis XIV",
+              "these": "Les guerres menées pour la gloire contredisent l’Évangile, les devoirs des peuples chrétiens entre eux et la bonne politique ; elles ruinent le peuple par l’impôt. « La France entière n’est plus qu’un grand hôpital désolé et sans provision. » Fénelon en appelle à l’humanité du roi envers ses sujets, qu’il devrait « aimer comme [ses] enfants »."
+            }
+          ],
+          "exemple": "Les guerres de Louis XIV : les terres abandonnées, les villes et les campagnes dépeuplées, le commerce anéanti, « pour faire et pour défendre de vaines conquêtes au dehors ».",
+          "defs": [
+            {
+              "terme": "Maladie",
+              "def": "Affection d’un ou de plusieurs organes ou fonctions de l’organisme."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La guerre civile ou la guerre intestine",
+          "idee": "L’état de guerre existe aussi quand les facteurs de division l’emportent dans un corps politique et que les factions ne s’accordent que par l’élimination physique de l’adversaire : le frère devient l’ennemi du frère. Si la maladie est une division où chaque organe croit pouvoir vivre isolé, la guerre civile est la dissolution de la vie commune d’hommes qui croient n’avoir plus rien en commun : la négation de la santé qu’est la paix.",
+          "refs": [
+            {
+              "auteur": "Tite-Live",
+              "oeuvre": "Histoire romaine, II (apologue de Menenius Agrippa)",
+              "these": "Lors de la sécession de la plèbe sur le Mont Sacré, Menenius Agrippa raconte la révolte des membres contre l’estomac qu’ils croient oisif : en refusant de le nourrir, ils tombent eux-mêmes en langueur, car l’estomac redistribue le sang à tout le corps. L’apologue apaise la colère du peuple contre le sénat."
+            }
+          ],
+          "exemple": "Le conflit des patriciens et de la plèbe, qui aboutit à la création du tribunat de la plèbe.",
+          "defs": [
+            {
+              "terme": "Guerre civile",
+              "def": "Guerre intestine où les factions d’un même corps politique ne s’accordent que par l’élimination de l’adversaire."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "De là est née l’idée que la guerre est moralement condamnable et doit être limitée par le droit, faute de pouvoir l’interdire (pacifisme intégral). Mais la condamnation est-elle morale ou économique ? Si la guerre n’est condamnée que parce qu’elle est ruineuse, elle cesserait de l’être si elle était rentable. Et la distinction entre santé et maladie n’est pas évidente : une société peut être malade sans que cela l’empêche de vivre.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Vers la paix perpétuelle",
+              "these": "Articles préliminaires : pas de paix avec réserve secrète ; aucun État acquis par échange, achat ou don ; disparition à terme des armées permanentes ; pas de dettes pour des querelles extérieures ; pas d’ingérence violente dans la constitution d’un autre État ; pas d’hostilités qui rendraient impossible la confiance dans la paix future (assassins, empoisonneurs, trahison). Une structure fédérale doit rendre le recours à la force progressivement inutile."
+            }
+          ],
+          "exemple": "Le diabète, indétectable au début, se révèle progressivement ; la démocratie athénienne guerroya sans cesse contre les autres cités grecques sans cesser de vivre.",
+          "defs": [
+            {
+              "terme": "Pacifisme intégral",
+              "def": "Renonciation unilatérale d’un État à tout recours à la force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "L’état de guerre est une manifestation essentielle de l’humanité organisée en sociétés différentes : sans autodéfense, le corps politique risque d’être vassalisé ou détruit",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La guerre juste n’est pas condamnable en principe",
+          "idee": "Dire que la guerre est une maladie, c’est un jugement moral déguisé en description médicale. La guerre est un mal, mais souvent un mal nécessaire pour éviter des maux plus grands. Une guerre juste n’est pas une guerre bonne : c’est le devoir d’user de la force pour repousser une menace. Il est meilleur de la faire lorsqu’on doit éviter une injustice.",
+          "refs": [
+            {
+              "auteur": "Thomas d’Aquin",
+              "oeuvre": "Somme théologique",
+              "these": "Trois conditions de la guerre juste : l’autorité du prince, gouvernant légitime agissant pour le bien public ; une cause juste (selon Augustin, « châtier un peuple ou une cité qui a négligé de punir un tort commis par les siens, ou de restituer ce qui a été enlevé par violence ») ; une intention droite, viser le bien et diminuer le mal."
+            }
+          ],
+          "exemple": "On cautérise au fer brûlant pour éviter l’infection : la douleur actuelle évite une douleur plus grande.",
+          "defs": [
+            {
+              "terme": "Guerre juste",
+              "def": "Guerre décidée par une autorité légitime, pour une cause juste et avec une intention droite."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’état de guerre est la manifestation extérieure de la souveraineté",
+          "idee": "Le vivant meurt parce qu’il se reproduit (seule la lignée germinale est immortelle) ; le corps politique, lui, ne se reproduit pas : il persévère indéfiniment dans l’être et doit résister à ce qui s’oppose à sa perpétuation. Souverain, il ne dépend d’aucun autre, et la guerre est le moyen par lequel il assure sa permanence. Les États peuvent rendre la guerre moins inhumaine par des conventions, mais il est illusoire de croire que l’humanité y renoncera.",
+          "refs": [
+            {
+              "auteur": "Hegel",
+              "oeuvre": "Principes de la philosophie du droit, § 333-334",
+              "these": "Contre la fédération kantienne : les États souverains restent dans un état de nature les uns envers les autres. Le conflit entre États, faute d’accord des volontés particulières, « ne peut […] être tranché que par la guerre » ; un État peut placer son infinité et son honneur en chacune de ses singularités, et un long repos intérieur le pousse à chercher une matière à son activité au-dehors."
+            }
+          ],
+          "exemple": "« Les peuples heureux n’ont pas d’histoire » : si les États étaient toujours en paix, l’histoire serait un livre de pages blanches.",
+          "defs": [
+            {
+              "terme": "Souveraineté",
+              "def": "Indépendance d’un corps politique qui ne dépend d’aucun autre, sauf alliances respectant cette indépendance."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "« Si vis pacem, para bellum » demeure, car on ne peut supposer en l’homme une bienveillance généralisée. La guerre n’est pas une fin mais un moyen subordonné au politique : une guerre gagnée sans les moyens de réaliser la paix est une catastrophe. Mais cette subordination devient problématique quand les moyens de destruction deviennent trop puissants : la disproportion rend la guerre de moins en moins possible.",
+          "refs": [
+            {
+              "auteur": "Clausewitz",
+              "oeuvre": "De la guerre",
+              "these": "« La guerre est la continuation de la politique par d’autres moyens » : stratégie et tactique réalisent une finalité politique supérieure. La formule de Cicéron, cedant arma togae (« que les armes cèdent à la toge »), est donc en partie fausse."
+            }
+          ],
+          "exemple": "La seconde guerre du Golfe : guerre gagnée contre Saddam Hussein, paix perdue faute d’objectifs politiques réalisables. Un siège affame une ville sans détruire sa structure ; un bombardement peut aujourd’hui la rayer de la carte.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "L’humanité est devenue vulnérable à de nouvelles menaces (terrorisme, cybercriminalité), ce qui réactualise l’analogie entre corps biologique et corps politique dans un contexte totalement différent",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La guerre improbable ?",
+          "idee": "Pendant cinquante ans, les catégories de la guerre froide ont dominé : une troisième guerre mondiale était improbable (non impossible), en raison du faible gain marginal d’une guerre nucléaire, synonyme d’autodestruction. Ce n’est plus celui qui a le plus de troupes ou le meilleur stratège qui l’emporte, mais celui qui a le plus de mégatonnes. Ces catégories permettent-elles de penser le présent ?",
+          "refs": [
+            {
+              "auteur": "Raymond Aron",
+              "oeuvre": "Le Grand Schisme",
+              "these": "« Paix impossible, guerre improbable » : les différences idéologiques rendent la paix impossible, l’arme nucléaire rend la guerre improbable entre les deux blocs."
+            }
+          ],
+          "exemple": "La dissuasion nucléaire française, réponse « du faible au fort » ; l’épisode de la baie des Cochons ; les micro-conflits à l’ombre des deux blocs.",
+          "defs": [
+            {
+              "terme": "Dissuasion",
+              "def": "Menace de représailles assez terribles pour ôter à l’adversaire l’intérêt d’attaquer."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le cadre actuel",
+          "idee": "Après la Seconde Guerre mondiale (40 à 55 millions de morts civils, 20 à 25 millions de militaires), l’ONU puis l’Europe réalisent l’idéalisme juridique kantien : encadrer la violence par le droit. La guerre n’est plus un moyen normal de régler un différend ; l’ONU privilégie médiation, diplomatie et sanctions. Mais l’idéalisme juridique qui ignore le réalisme politique risque de produire de l’injustice au nom de la justice. L’humanité n’est ni en bonne santé, ni complètement malade.",
+          "refs": [
+            {
+              "auteur": "Robert Kagan",
+              "oeuvre": "La Puissance et la Faiblesse",
+              "these": "Nous vivons dans un monde où « le fort impose aux autres sa vision de la justice ». Mais le libéral moderne ne peut croire que toutes les prétentions morales se valent : « une application trop rigide des principes du droit international peut être une entrave à la poursuite de la morale et de la justice »."
+            }
+          ],
+          "exemple": "L’affaire du Kosovo, où les Européens ont reconnu les limites d’une application rigide du droit international.",
+          "defs": [
+            {
+              "terme": "Idéalisme juridique / réalisme politique",
+              "def": "Le premier veut encadrer la violence par le droit ; le second part des rapports de force et des cas concrets."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Les nouvelles menaces",
+          "idee": "Une guerre est limitée dans le temps et l’espace, menée par des troupes régulières, entre une déclaration et un armistice. Les nouvelles menaces rendent l’ennemi invisible : de la maladie déclarée, on passe au virus mutant. Terrorisme, piratage, espionnage industriel, « guerre économique » brouillent la distinction de l’ennemi intérieur et extérieur ; les digues de l’État-nation sont devenues poreuses. Le conflit entre sécurité et liberté se réactualise, et une logique néo-impériale de zones d’influence menace l’ordre juridique de 1945.",
+          "refs": [
+            {
+              "auteur": "Habermas",
+              "oeuvre": "Entretien au Grand Continent",
+              "these": "Contre le pessimisme de Weber (l’histoire comme champ de bataille de systèmes de croyances rivaux), les normes peuvent prétendre à la primauté sur les valeurs particulières si leur validité repose sur une reconnaissance générale, fondée sur de bonnes raisons convaincantes pour tous. « L’idée que l’histoire du monde serait un abattoir n’est pas un fait fondé dans la nature humaine. »"
+            },
+            {
+              "auteur": "Hegel",
+              "oeuvre": "La Raison dans l’histoire",
+              "these": "« L’Histoire n’est rien d’autre que l’autel [ou l’abattoir] où ont été sacrifiés le bonheur des peuples, la sagesse des États et la vertu des individus. »"
+            }
+          ],
+          "exemple": "Le terroriste fanatique peut être n’importe qui ; le pirate informatique vide un compte à distance ; la Chine, la Russie et l’Amérique délimitent des zones d’influence. Pour qu’un malade se soigne, encore faut-il qu’il reconnaisse qu’il est malade.",
+          "defs": []
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "homme-objet-etude",
+  "titre": "L’homme est-il un objet d’étude comme les autres ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "L’homme est un être à part : tout ce qu’il sait se rattache à son humanité comme à sa fin dernière, même quand ce savoir porte sur son humanité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’humanitas de l’homme",
+          "idee": "La supériorité de l’homme ne serait rien si elle n’était analysée dans des discours qui objectivent l’humanitas : c’est par l’étude des bonae litterae que l’humanisme de la Renaissance a redécouvert la figure de l’homme. L’étude révèle que l’humanité est d’abord source et objet de savoir : tout le savoir encyclopédique est au service de l’étude de l’homme, et tout ce que l’homme sait de la nature agit à terme sur lui.",
+          "refs": [
+            {
+              "auteur": "Rabelais",
+              "oeuvre": "Pantagruel, chap. 8 (lettre de Gargantua à Pantagruel)",
+              "these": "Gargantua veut que son fils apprenne parfaitement le grec, le latin, l’hébreu, le chaldéen et l’arabe, les arts libéraux, l’astronomie (mais non l’astrologie), le droit, la médecine, et que par de fréquentes dissections il acquière « une connaissance parfaite de l’autre monde qu’est l’homme » : « que je voie en toi un abîme de science »."
+            }
+          ],
+          "exemple": "La médecine, fondée sur la connaissance des herbes et des ingrédients naturels, permet d’agir sur l’homme.",
+          "defs": [
+            {
+              "terme": "Humanitas / humanités",
+              "def": "La culture des belles-lettres antiques, censée développer les qualités intellectuelles et morales de l’homme."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’impossibilité de réduire l’humanité de l’homme au cerveau",
+          "idee": "Par son corps, l’homme appartient à la nature ; comme être libre, il échappe à toute tentative de naturaliser entièrement sa subjectivité, qui le réifierait. Localiser l’activité cérébrale ne permet pas d’en comprendre le contenu, et l’étude d’un cerveau identique chez tous ne rend pas compte de la pluralité des idéologies et des religions. L’homme est à la fois sujet et objet.",
+          "refs": [
+            {
+              "auteur": "Jean-Pierre Changeux",
+              "oeuvre": "L’Homme neuronal ; L’Homme de vérité",
+              "these": "La pensée se réduit aux neurones ; une meilleure connaissance du cerveau « favorisera la tolérance et le respect mutuel » et permettra à l’humanité « d’inventer un futur où l’on pourra atteindre la vie bonne, avec et pour les autres, au sein d’institutions justes ». Matérialisme cognitif potentiellement réducteur."
+            }
+          ],
+          "exemple": "La localisation de la zone cérébrale active lors d’une activité psychique ne dit rien de son contenu.",
+          "defs": [
+            {
+              "terme": "Réification",
+              "def": "Fait de réduire l’homme à une chose."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "On ne peut pourtant pas isoler l’homme : vivant, il relève des lois de la nature vivante ; pensant, d’un ensemble plus vaste comme le langage. Si l’on veut étudier l’humanité, il faut suivre la méthode de la connaissance objective sans faire d’exception pour aucun être.",
+          "refs": [
+            {
+              "auteur": "Spinoza",
+              "oeuvre": "Éthique, III, Préface",
+              "these": "La plupart conçoivent l’homme dans la nature « comme un empire dans un empire » : ils croient qu’il perturbe l’ordre de la nature et a sur ses actions une puissance absolue. Spinoza veut expliquer « les actions et appétits humains comme s’il était question de lignes, de plans ou de corps » : la liberté comme pouvoir absolu est une fiction, rien n’échappe à la nécessité."
+            }
+          ],
+          "exemple": "Ceux qui pleurent, rient ou maudissent l’impuissance de l’esprit humain, comme s’il s’agissait d’un vice de la nature humaine.",
+          "defs": [
+            {
+              "terme": "Déterminisme",
+              "def": "Thèse selon laquelle tout ce qui arrive, actions humaines comprises, suit des lois nécessaires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "L’homme étant sujet et objet, l’étudier, c’est objectiver le sujet humain en évitant l’introspection et en forgeant des méthodes propres : c’est l’ambition des sciences humaines et sociales",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’homme ne peut s’objectiver lui-même",
+          "idee": "Le sujet ne peut être objet pour lui-même : il faut passer par un tiers extérieur, par l’observation. Même si l’on dépassait cet obstacle, l’auto-analyse ne permettrait pas de passer du singulier à l’universel. C’est du dehors, par des phénomènes constatables dans l’espace public, qu’on se forge un savoir sur l’humanité.",
+          "refs": [
+            {
+              "auteur": "Comte",
+              "oeuvre": "Cours de philosophie positive",
+              "these": "« L’esprit humain peut observer directement tous les phénomènes, excepté les siens propres. » La passion prononcée est incompatible avec l’état d’observation ; quant à la pensée, « l’individu pensant ne saurait se partager en deux, dont l’un raisonnerait, tandis que l’autre regarderait raisonner ». Comte s’appuie sur Gall (facultés affectives à l’arrière du cerveau, intellectuelles à l’avant)."
+            }
+          ],
+          "exemple": "Pour connaître la passion, on observe ses manifestations : modification du rythme cardiaque, sujet absorbé par une idée fixe.",
+          "defs": [
+            {
+              "terme": "Introspection",
+              "def": "Observation de soi par soi, de ses propres états mentaux."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’humanité et l’échange",
+          "idee": "Tous les phénomènes humains ne se réduisent pas à la psychologie. Faire une science de l’homme suppose de faire abstraction de la conscience pour s’occuper de ce qui peut être formalisé. Les faits significatifs sont inconscients (au sens non freudien) : ce sont les structures sociales accessibles au seul savant. Étudier l’homme, c’est créer des modèles de la structure profonde des sociétés.",
+          "refs": [
+            {
+              "auteur": "Lévi-Strauss",
+              "oeuvre": "Critères scientifiques dans les disciplines sociales et humaines (conférence à l’Unesco)",
+              "these": "Toute société repose sur trois échanges : de biens, de femmes, de messages de parole. Ces systèmes (parenté, langues, mythologies) ne se réduisent ni à la psychologie ni aux représentations collectives."
+            }
+          ],
+          "exemple": "Les enfants du frère du père ou de la sœur de la mère sont appelés « frère » ou « sœur » et interdits ; ceux du frère de la mère ou de la sœur du père sont des conjoints préférentiels, et les oncles maternels et tantes paternelles sont appelés « beau-père » et « belle-mère ». L’apparente exception s’explique entièrement par les règles de l’échange.",
+          "defs": [
+            {
+              "terme": "Inconscient (structural)",
+              "def": "Ce qui structure la vie sociale hors de la conscience des acteurs, sans référence à l’inconscient freudien."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Les sciences humaines étudient l’homme sans doctrine philosophique ou religieuse. Mais leur image de l’homme est-elle irréductible aux sciences de la nature, ou seulement provisoirement ? Lévi-Strauss oscille : l’anthropologie est l’extension de l’humanisme par la reconnaissance des autres modes de vie, mais elle doit aussi fonder les sciences humaines dans le connaissable en général, jusqu’à dissoudre l’homme dans la neurobiologie. N’est-ce pas réducteur ?",
+          "refs": [
+            {
+              "auteur": "Lévi-Strauss",
+              "oeuvre": "La Pensée sauvage",
+              "these": "Les sciences humaines doivent « dissoudre l’homme » : l’homme ne se caractérise pas par sa conscience mais par les systèmes symboliques dont il dépend ; il n’est pas une cause directe, mais le support de déterminations qui le dépassent, un effet de structures."
+            }
+          ],
+          "exemple": "L’historien n’applique pas une thèse philosophique sur l’histoire, mais les méthodes de l’histoire scientifique (l’étude des documents).",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Pour ne pas tomber dans le dogmatisme, il ne faut pas demander aux sciences humaines plus qu’elles ne peuvent donner : elles constituent un savoir original sur une humanité remise en question",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’humanité et la moyenne",
+          "idee": "Les sciences humaines ne sont pas un savoir ultime sur l’homme : il ne faut pas confondre l’être et ses modélisations. On crée des fictions pour comprendre selon les probabilités le comportement humain ; on n’a pas besoin de l’hypothèse d’une nature humaine. Mais pas plus que l’individu n’est l’humanité, une moyenne seule ne dit rien si on ne la croise pas avec d’autres données.",
+          "refs": [
+            {
+              "auteur": "Adolphe Quetelet",
+              "oeuvre": "Physique sociale (1835)",
+              "these": "On ne comprend l’humanité qu’en partant de la masse, de la population : le calcul des probabilités produit un « homme moyen », fiction épistémologique nécessaire, qui n’est pas la somme des individus. Il distingue la moyenne objective (mesurer une maison) et la moyenne arithmétique (moyenne des mesures des maisons d’une rue)."
+            }
+          ],
+          "exemple": "La moyenne des mesures de toutes les maisons d’une rue, qui ne correspond à aucune maison réelle.",
+          "defs": [
+            {
+              "terme": "Homme moyen",
+              "def": "Fiction statistique (Quetelet) qui permet de modéliser et de prévoir le comportement humain."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Du bon usage de ces moyennes",
+          "idee": "Il est tentant d’utiliser les moyennes pour diriger le comportement humain, mais le déterminisme statistique constate ce qui vaut dans la plupart des cas sans l’expliquer absolument : il ne supprime pas l’initiative humaine. On ne peut expérimenter sur l’homme comme sur la nature. Les données quantitatives sont indispensables, mais ne remplacent pas une compréhension philosophique de l’humanité.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Idée d’une histoire universelle au point de vue cosmopolitique, introduction",
+              "these": "Les actions humaines sont déterminées par les lois de la nature comme tout événement : mariages, naissances et décès, qui semblent sans règle, suivent dans les tables annuelles des lois constantes, comme la météorologie. Mais le philosophe cherche un « dessein de la nature » dans le cours insensé des choses humaines, comme Kepler et Newton ont trouvé les lois des planètes : un fil directeur qui n’est pas une réduction naturaliste."
+            }
+          ],
+          "exemple": "Les tables de natalité et de mortalité ; l’expérimentation de nouveaux médicaments, soumise à conditions.",
+          "defs": [
+            {
+              "terme": "Déterminisme statistique",
+              "def": "Régularité constatée à l’échelle d’une population, qui n’est pas un déterminisme absolu de chaque individu."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "La mort de l’homme ?",
+          "idee": "Les sciences de l’homme rappellent sa complexité : il ne se définit ni par sa seule intériorité ni par un déterminisme des structures, mais par son rapport aux autres à travers le monde des objets. Leur étude est encadrée juridiquement et moralement : on ne peut ôter à l’homme son statut de sujet de droit, sa dignité, l’indisponibilité de son corps (bioéthique). La voie est difficile entre les tenants de l’exception humaine et ceux qui veulent dissoudre l’homme dans le cosmos.",
+          "refs": [
+            {
+              "auteur": "Foucault",
+              "oeuvre": "Les Mots et les Choses",
+              "these": "« L’homme est une invention dont l’archéologie de notre pensée montre aisément la date récente. Et peut-être la fin prochaine. » Si les dispositions qui l’ont fait naître disparaissaient, « l’homme s’effacerait, comme à la limite de la mer un visage de sable »."
+            }
+          ],
+          "exemple": "La porosité biologique entre l’homme et l’animal, constitués des mêmes briques.",
+          "defs": [
+            {
+              "terme": "Indisponibilité du corps",
+              "def": "Principe juridique selon lequel le corps humain ne peut faire l’objet d’un contrat ou d’une appropriation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "humanite-faite-bonheur",
+  "titre": "L’humanité est-elle faite pour le bonheur ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "L’humanité est faite pour le bonheur, fin suprême de l’homme : être homme, c’est actualiser ses facultés en vue d’être heureux, d’achever son existence",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’humanité aspire naturellement au bonheur",
+          "idee": "Il faut distinguer les fins relatives, qui servent de moyens à d’autres fins, et la fin absolue. La recherche du bonheur est une tendance naturelle à tous les hommes, le centre virtuel de toutes leurs actions. Même si les hommes s’opposent sur les genres de vie, personne ne conteste qu’il n’y a pas d’autre fin à l’activité humaine que le bonheur.",
+          "refs": [
+            {
+              "auteur": "Aristote",
+              "oeuvre": "Éthique à Nicomaque, I",
+              "these": "Le bonheur n’appartient pas aux « choses que l’on préfère pour une autre fin » : il « se suffit à soi-même ». Il se définit objectivement, comme but recherché par tous, et subjectivement, comme vie active selon la vertu, selon ce qui définit proprement l’homme sur le plan moral et intellectuel."
+            }
+          ],
+          "exemple": "L’argent n’est qu’un moyen pour se mettre à l’abri du besoin : l’avare se trompe en croyant que l’homme est fait pour l’argent.",
+          "defs": [
+            {
+              "terme": "Fin relative / fin absolue",
+              "def": "La fin relative sert de moyen à une autre fin ; la fin absolue est voulue pour elle-même."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le bonheur de l’humanité, satisfaction intégrale et maximale des désirs",
+          "idee": "Selon l’expérience, une vie heureuse abonde en plaisirs (affections agréables et modérées, renouvelables) et a le moins de souffrances. L’humanité serait faite pour le bonheur au sens où les hommes utilisent tous les moyens que leur offre la civilisation pour prendre plaisir à vivre, déchargés des travaux pénibles.",
+          "refs": [
+            {
+              "auteur": "Voltaire",
+              "oeuvre": "Le Mondain",
+              "these": "Contre les prédicateurs de l’austérité et ceux qui regrettent l’âge d’or : « J’aime le luxe, et même la mollesse, / Tous les plaisirs, les arts de toute espèce » ; « Le superflu, chose très nécessaire » ; « Le paradis terrestre est où je suis. »"
+            }
+          ],
+          "exemple": "Le plaisir devant un beau tableau, un mets exquis, une conversation entre amis.",
+          "defs": [
+            {
+              "terme": "Plaisir",
+              "def": "Affection agréable et modérée que l’on peut ressentir à de nombreuses reprises."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Si l’essence du plaisir est la fugacité, le bonheur peut-il être une somme durable de ce qui ne dure pas ? Le désir est décevant : il naît d’un manque et renaît sans cesse, si bien que vouer l’homme à la satisfaction de ses désirs, c’est le vouer au malheur. Enfin, rien ne garantit l’harmonie entre la tendance au bonheur et le monde extérieur : Voltaire la présuppose.",
+          "refs": [
+            {
+              "auteur": "Schopenhauer",
+              "oeuvre": "Le Monde comme volonté et comme représentation",
+              "these": "« Tout désir naît d’un manque, d’un état qui ne nous satisfait pas ; donc il est souffrance, tant qu’il n’est pas satisfait. Or, nulle satisfaction n’est de durée ; elle n’est que le point de départ d’un désir nouveau. » Satisfait, le désir laisse place à l’ennui ou à un nouveau désir."
+            }
+          ],
+          "exemple": "Le désir répétitif cache sa vacuité par la nouveauté de ses objets.",
+          "defs": [
+            {
+              "terme": "Désir",
+              "def": "Tendance née d’un manque, qui vise un objet dont on attend la satisfaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Si l’humanité était faite pour le bonheur, la vie heureuse serait la règle : or l’aspiration au bonheur se heurte à des obstacles, et l’homme imagine par réaction un monde idéal où ils seraient levés",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’homme aspire au bonheur parce que le principe de réalité le rend malheureux",
+          "idee": "Croire que l’humanité est faite pour le bonheur est un mécanisme de compensation : on réaffirme son droit au bonheur face à une situation pénible, comme si la nature et la société devaient garantir à chacun une quantité de bonheur, ce qui est absurde. Le dualisme du principe de plaisir et du principe de réalité structure notre psychisme : l’équilibre est impossible.",
+          "refs": [
+            {
+              "auteur": "Freud",
+              "oeuvre": "Malaise dans la civilisation",
+              "these": "Le principe de plaisir détermine le but de la vie, mais « l’univers entier […] cherche querelle à son programme » : « on serait tenté de dire qu’il n’est point entré dans le plan de la “création” que l’homme soit “heureux” ». L’homme tente de limiter la souffrance venue du corps, d’autrui ou du monde."
+            }
+          ],
+          "exemple": "L’usage des stupéfiants, et paradoxalement la maladie mentale, comme moyens d’échapper à la souffrance.",
+          "defs": [
+            {
+              "terme": "Principe de plaisir / principe de réalité",
+              "def": "Le premier pousse à réduire toute tension psychique ; le second oppose des obstacles à la satisfaction des tendances."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Bonheur et utopie",
+          "idee": "Entre désespoir et résignation, l’humanité peut imaginer une société où les conditions d’existence empêcheraient la souffrance. Aucune société réelle n’a réalisé le bonheur collectif ; l’utopie projette dans un espace sans frictions et une temporalité statique une humanité qui a atteint un optimum de bonheur, par l’élimination systématique des causes de malheur.",
+          "refs": [
+            {
+              "auteur": "Thomas More",
+              "oeuvre": "L’Utopie",
+              "these": "Pour que tous soient heureux, il faut supprimer l’argent, cause de querelles, organiser précisément la vie de chacun et planifier les activités pour développer au maximum les facultés intellectuelles et corporelles."
+            }
+          ],
+          "exemple": "La suppression de la pauvreté et de la faim dans l’île d’Utopie.",
+          "defs": [
+            {
+              "terme": "Utopie",
+              "def": "Société imaginaire, hors de tout lieu réel, où les causes du malheur ont été éliminées."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Qu’est-ce qu’un bonheur imposé par la contrainte, sans le consentement éclairé des individus ? Qui autorise à définir un but commun incontestable, comme si une vie rythmée par les mêmes occupations satisfaisait tout le monde ? Les utopies font du bonheur le produit d’une machine sociale et de l’homme un rouage : l’humanité aspire au bonheur et réalise l’enfer quand elle veut créer les conditions du bonheur de tous.",
+          "refs": [
+            {
+              "auteur": "Thomas More",
+              "oeuvre": "L’Utopie (catéchisme des Utopiens)",
+              "these": "« Chercher le bonheur sans violer les lois, est sagesse ; travailler au bien général, est religion » : les Utopiens ramènent toutes les actions et les vertus au plaisir, comme à leur fin."
+            },
+            {
+              "auteur": "Cioran",
+              "oeuvre": "Histoire et utopie",
+              "these": "« On y est astreint à un bonheur fait d’idylles géométriques, d’extases réglementées » ; « hostile à l’anomalie, au difforme, à l’irrégulier, [l’utopie] tend à l’affermissement de l’homogène, du type, de la répétition et de l’orthodoxie »."
+            }
+          ],
+          "exemple": "Des hommes qui trouveraient le sens de leur vie dans un travail rationnellement organisé : la logique de productivité de notre monde poussée à l’extrême.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "L’humanité n’est pas faite pour un bonheur absolu, mais l’homme peut se prédisposer au bonheur par une attitude face au monde : il faut passer du tout (l’humanité) à l’individu qui la représente",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le choix entre la vacuité et le désespoir ?",
+          "idee": "Dire que l’humanité est vouée au malheur serait excessif, mais cela ruine l’idée naïve d’un bonheur à portée de main : l’humanité est faite pour un bonheur qui se mérite. Dès que l’homme veut être immédiatement heureux, il s’investit dans une activité prenante pour ne pas faire retour sur soi. Même sans la réponse pascalienne (Dieu), la critique du divertissement montre la vacuité des occupations qui distraient l’homme.",
+          "refs": [
+            {
+              "auteur": "Pascal",
+              "oeuvre": "Pensées, le divertissement",
+              "these": "Le divertissement révèle la formidable capacité d’auto-illusion de l’homme, qui prend l’objet de son agitation pour le bonheur afin de ne pas penser à sa « misère », à ses faiblesses ; l’homme est traversé par la dualité du repos et du mouvement."
+            }
+          ],
+          "exemple": "L’agitation qui évite de penser à soi.",
+          "defs": [
+            {
+              "terme": "Divertissement",
+              "def": "Chez Pascal, tout ce qui détourne l’homme de penser à sa condition misérable."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le bonheur n’est pas dans la réussite",
+          "idee": "Le bonheur n’est ni dans un objet, ni dans la réussite matérielle ; l’humanité ne sera jamais heureuse si elle attend la satisfaction de ses désirs du cours des événements. À l’échelle de l’individu, il faut distinguer ce qui dépend de nous et ce qui n’en dépend pas, et ne pas confondre l’ordre des choses avec l’ordre de ses désirs.",
+          "refs": [
+            {
+              "auteur": "Descartes",
+              "oeuvre": "Lettre à Élisabeth du 4 août 1645",
+              "these": "Le « contentement de l’esprit » ne dépend ni du rang ni de la richesse, mais de règles de morale : bien user de la raison, exécuter fermement ce qu’elle conseille, ne pas désirer les biens hors de notre pouvoir. « Les maladies et les infortunes ne sont pas moins naturelles à l’homme, que les prospérités et la santé. »"
+            }
+          ],
+          "exemple": "Nous ne désirons pas avoir plus de bras ou plus de langues, mais plus de santé ou de richesses, parce que nous croyons à tort que ces dernières dépendent de notre conduite.",
+          "defs": [
+            {
+              "terme": "Contentement",
+              "def": "Satisfaction intérieure qui dépend du bon usage de la raison et non des biens extérieurs."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Le bonheur comme accueil et disponibilité",
+          "idee": "Pour être heureux, l’homme doit changer d’attitude : accepter le cours des événements au lieu de vouloir le dominer, dépasser la douleur des désirs insatisfaits dans une ouverture à l’être. Le bonheur n’est ni en moi ni hors de moi : il est dans l’émerveillement devant la diversité de la vie, quand on regarde les choses sans vouloir les dominer.",
+          "refs": [
+            {
+              "auteur": "Gide",
+              "oeuvre": "Les Nourritures terrestres",
+              "these": "La « ferveur » n’est pas l’attachement aux jouissances sensibles, mais la découverte de la volupté qu’offrent chaque chose et chaque instant : « Je pris ainsi l’habitude de séparer chaque instant de ma vie, pour une totalité de joie, isolée. » Les nourritures terrestres remplacent les nourritures célestes promises dans l’au-delà."
+            }
+          ],
+          "exemple": "La « volubilité des phénomènes » : la présence envoûtante de chaque chose regardée sans intention de la dominer.",
+          "defs": []
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "dieu-a-son-image",
+  "titre": "L’humanité a-t-elle créé Dieu à son image ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [
+    "Alfred Jarry, Le Surmâle (1902) : « l’homme a créé Dieu à son image et à sa ressemblance, agrandies jusqu’à ce que l’esprit humain ne pût concevoir de dimensions »"
+  ],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "En théorie, Dieu est la cause de l’existence de l’humanité : c’est lui qui a fait l’humanité à son image",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La création est un concept inapplicable à l’humanité",
+          "idee": "Au sens faible, créer signifie produire, fabriquer ; au sens fort, c’est la creatio ex nihilo, concept théologique qui marque l’éminence de Dieu. L’humanité ne crée rien : elle combine ce qui existe déjà. Elle ne peut donc créer le divin. Toute image est image de quelque chose : elle ne peut être le principe de ce dont elle est l’image, sauf à régresser à l’infini. L’image traduit une réalité préexistante et supérieure qu’elle ne produit pas.",
+          "refs": [
+            {
+              "auteur": "Théologie chrétienne",
+              "oeuvre": "Creatio ex nihilo",
+              "these": "La création à partir de rien, passage d’une absence radicale à une présence totale, réservée à Dieu."
+            }
+          ],
+          "exemple": "Les Égyptiens adorent des dieux à forme animale (un dieu de l’inondation du Nil sous forme de bélier) : le choix de l’animal signifie justement la distance entre l’homme et le divin.",
+          "defs": [
+            {
+              "terme": "Création (sens faible / fort)",
+              "def": "Sens faible : production, fabrication ; sens fort : création ex nihilo, à partir de rien."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’humanité est une image qui renvoie à son créateur",
+          "idee": "L’homme engendre l’homme, mais le premier homme pose la question de l’origine, comme l’image renvoie à un original : une cause métaphysique distincte des causes scientifiques. En Occident, la Genèse pense le rapport de l’homme à Dieu comme celui de la créature au créateur par la médiation de l’image. Place éminente (dominer la nature) et subordonnée (créée) à la fois.",
+          "refs": [
+            {
+              "auteur": "Genèse",
+              "oeuvre": "Bible, Genèse, 1",
+              "these": "« Faisons l’homme à notre image, selon notre ressemblance. Qu’il soit le maître des poissons de la mer, des oiseaux du ciel […]. Dieu créa l’homme à son image […], il les créa homme et femme. »"
+            },
+            {
+              "auteur": "Thomas d’Aquin",
+              "oeuvre": "Somme théologique",
+              "these": "Une image ne peut être égale à son modèle, sans quoi elle se confondrait avec lui : l’homme est « une image imparfaite » de Dieu, inférieur à Dieu et à l’ange."
+            }
+          ],
+          "exemple": "La domestication des animaux, traduction de la vocation de l’homme à dominer la nature.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "L’humanité ne crée rien, mais il n’en découle pas que l’image ne puisse être trompeuse. Le simulacre est une image qui se fait passer pour la réalité et supplante l’original. Les monothéismes ont inventé le péché d’idolâtrie contre les simulacres de la divinité, mais en laissant intacte l’idée d’une réalité distincte. Peut-on douter de l’image elle-même comme médiation vers le divin ? L’imagination ne serait-elle pas l’origine de l’image du divin ?",
+          "refs": [
+            {
+              "auteur": "Platon",
+              "oeuvre": "République, X",
+              "these": "Trois niveaux de réalité : le lit en soi (l’Idée), le lit fabriqué par l’artisan, le lit peint par le peintre, simulacre ou image de l’image."
+            }
+          ],
+          "exemple": "Le bâton brisé dans l’eau (illusion perceptive) ou les voix entendues par un psychotique (hallucination) ne sont pas des simulacres : le simulacre se fait passer pour l’original.",
+          "defs": [
+            {
+              "terme": "Simulacre",
+              "def": "Image d’une image, qui se fait passer pour la réalité."
+            },
+            {
+              "terme": "Idolâtrie",
+              "def": "Adoration d’une image ou d’une chose divinisée à la place du divin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Si l’image de Dieu dépend de l’imagination humaine, l’humanité crée Dieu à son image : au sens faible, on distingue la forme humaine et le contenu divin ; au sens fort, Dieu n’est qu’une fiction",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La distinction de la forme et du contenu",
+          "idee": "La variété et la bizarrerie des représentations du divin font douter de leur fidélité : des copies fidèles seraient en nombre limité. Les images traduisent la participation active de celui qui les produit : anthropomorphisme au sens propre (un corps humain) ou dérivé (des passions humaines). Le mode de représentation détermine la façon de présenter la chose : l’artisan laisse sa marque sur ce qu’il produit.",
+          "refs": [
+            {
+              "auteur": "Xénophane",
+              "oeuvre": "Silles",
+              "these": "« Homère et Hésiode ont attribué aux dieux tout ce qui chez les mortels provoque opprobre et honte : vols, adultères et tromperies réciproques » ; « les mortels s’imaginent que les dieux sont engendrés comme eux et qu’ils ont des vêtements, une voix et un corps semblables aux leurs ». Si les bœufs, les chevaux et les lions avaient des mains, ils feraient des dieux à leur ressemblance. Xénophane ne nie pas les dieux : il critique leur représentation."
+            }
+          ],
+          "exemple": "Les dieux adorés sous forme animale, humaine ou mixte ; le temple, l’église, le lieu saint qui délimitent spatialement le divin.",
+          "defs": [
+            {
+              "terme": "Anthropomorphisme",
+              "def": "Représentation du divin sous une forme humaine (corps) ou avec des passions humaines."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Dieu comme fiction réalisée",
+          "idee": "L’esprit tend à prendre les images pour des réalités ; le second mouvement est de douter. Personne ne croit plus aux dieux égyptiens ou gréco-romains : ce sont des divinités mortes. Comment l’humanité forge-t-elle une fiction et pourquoi la réalise-t-elle en un être séparé d’elle ? Dieu est une image illusoire, mais la divinisation de l’espèce est un processus nécessaire qui permet de transcender les limites de la vie.",
+          "refs": [
+            {
+              "auteur": "Feuerbach",
+              "oeuvre": "L’Essence du christianisme",
+              "these": "Les athées des Lumières ont tort de dire que les croyants n’adorent rien : ils adorent autre chose que ce qu’ils croient. « L’objet de l’homme n’est rien d’autre que son essence objective elle-même. Telle est la pensée de l’homme, tels ses sentiments, tel son Dieu. » L’homme, fini et mortel, projette hors de lui l’humanité, l’espèce, sous la forme d’un être supérieur."
+            }
+          ],
+          "exemple": "L’homme médiéval croyait à la licorne parce qu’on pouvait la décrire et la montrer ; nos contemporains croient parfois ce qu’ils voient sur les réseaux sociaux.",
+          "defs": [
+            {
+              "terme": "Projection",
+              "def": "Opération par laquelle l’homme place hors de lui, dans un être imaginaire, ses propres qualités."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Si Dieu est une fiction et l’humanité l’être supérieur, faudrait-il diviniser réellement l’homme ? L’histoire montre surtout l’usage de la croyance pour justifier l’ordre social : en faisant de Dieu la cause de la condition humaine, on la rend invariable, et le pauvre n’a plus qu’à se résigner. Comment adorer l’humanité sans tomber dans l’apothéose politique, ou dans un nouveau culte qui reproduirait l’aliénation religieuse ?",
+          "refs": [
+            {
+              "auteur": "Marx",
+              "oeuvre": "Contribution à la critique de la philosophie du droit de Hegel",
+              "these": "« C’est l’homme qui fait la religion, et non la religion qui fait l’homme. » La croyance en Dieu est une aliénation qui justifie les inégalités au service des classes dominantes ; les rois se sont définis comme images de Dieu sur terre."
+            }
+          ],
+          "exemple": "L’apothéose romaine, déification de l’empereur figurée par un aigle (ou un paon pour les femmes) emportant le défunt au ciel : personne n’est dupe de son caractère politique. Marianne, individu censé incarner l’espèce.",
+          "defs": [
+            {
+              "terme": "Apothéose",
+              "def": "À Rome, déification d’un empereur ou d’un membre de sa famille, avant ou après sa mort."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Pendant que la religion affine sa représentation de Dieu, l’humanité produit des images qui la divinisent, sans que la personne singulière fasse l’objet d’un culte : elle forge des images de Dieu pour mieux les détruire",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Paganisme et monothéisme",
+          "idee": "Deux tendances s’affrontent : localiser et figurer le divin dans le sensible (tendance païenne, présente aussi dans le christianisme et l’orthodoxie par le rôle des images dans le culte), ou rejeter le culte des images, car de l’image à l’idole il n’y a qu’un pas (judaïsme, islam, protestantisme). Même dans la religion, les hommes ont conscience que toute image du divin risque de les enfermer dans l’adoration et l’aliénation.",
+          "refs": [
+            {
+              "auteur": "Platon et Aristote",
+              "oeuvre": "",
+              "these": "Ils distinguent le divin et les cultes de la religion populaire : personne ne peut penser que Zeus se manifeste sous la forme d’un cygne pour enlever Léda."
+            }
+          ],
+          "exemple": "Le pharaon Akhenaton (vers 1343 av. J.-C.) aurait inventé le premier culte monothéiste, celui de la lumière solaire personnifiée par le disque solaire.",
+          "defs": [
+            {
+              "terme": "Paganisme",
+              "def": "Tendance à localiser et figurer le divin, à chercher sa manifestation sensible dans le monde."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La divinisation de l’humanité",
+          "idee": "Paradoxe : la religion affine sa représentation de Dieu pendant que l’humanité produit des images d’elle-même à statut divin, détruisant les anciens dieux pour en créer de nouveaux. L’imagination ne suffit pas à l’expliquer : il faut remonter à la socialisation de l’homme. Les hommes doivent tout à la société et projettent dans un dieu leur appartenance à un tout : les croyants ont raison, Dieu existe, mais c’est la société.",
+          "refs": [
+            {
+              "auteur": "Durkheim",
+              "oeuvre": "Les Formes élémentaires de la vie religieuse",
+              "these": "« Une société a tout ce qu’il faut pour éveiller dans les esprits, par la seule action qu’elle exerce sur eux, la sensation du divin ; car elle est à ses membres ce qu’un dieu est à ses fidèles. » Un dieu est un être supérieur dont l’homme croit dépendre."
+            }
+          ],
+          "exemple": "La dépendance du croyant envers Dieu transpose la dépendance de chacun envers tous et de tous envers chacun.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Culte de l’humanité ou culte des valeurs ?",
+          "idee": "La divinisation de l’homme n’est pas nécessairement aliénante. Être un « dieu » pour l’homme, ce n’est pas être objet d’un culte, mais créer les conditions favorables à l’existence de ses semblables et s’inscrire dans une continuité où la grandeur des uns appelle celle des autres. Ce qui mérite d’être honoré, ce sont les valeurs (esprit d’investigation, refus de la fatalité, altruisme), non la personne : rien à voir avec le culte de la personnalité des régimes totalitaires. Les valeurs s’incarnent dans des représentants sans qu’aucun en soit la réalisation totale.",
+          "refs": [
+            {
+              "auteur": "Érasme",
+              "oeuvre": "Adages",
+              "these": "« L’homme est un dieu pour l’homme » : l’homme est capable du meilleur pour ses semblables et les générations suivantes."
+            },
+            {
+              "auteur": "Éluard",
+              "oeuvre": "Poème à la gloire de Staline",
+              "these": "« Car la vie et les hommes ont élu Staline / Pour figurer sur terre leurs espoirs sans bornes » : exemple d’une image divinisée et monstrueuse de l’homme."
+            }
+          ],
+          "exemple": "Alexander Fleming, inventeur de la pénicilline, « dieu » au sens figuré. Le Panthéon ne demande pas d’adorer des personnes, mais d’honorer la mémoire des meilleurs représentants des valeurs de l’humanité.",
+          "defs": [
+            {
+              "terme": "Valeur",
+              "def": "Ce qui inspire des actes et peut être représenté, sans se réduire à aucune image ni à aucun représentant."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "insociable-sociabilite",
+  "titre": "L’insociable sociabilité",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Pour des raisons pratiques et conformément à sa nature, l’humanité, l’homme est un vivant chez qui les tendances asociales sont subordonnées à la sociabilité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La sociabilité spécifique de l’homme",
+          "idee": "L’homme n’est pas le seul vivant à vivre en société (associations provisoires pour l’élevage des petits, communautés hiérarchisées avec mâles alpha ou femelles dominantes), mais la dimension biologique ne suffit pas à expliquer les sociétés humaines. L’homme réalise sa nature dans des communautés de plus en plus larges (famille, village, cité) : l’humanité se définit par la sociabilité, et l’insociable est relégué hors de la cité.",
+          "refs": [
+            {
+              "auteur": "Aristote",
+              "oeuvre": "Politiques, I, 2",
+              "these": "L’homme est un « animal politique » : ce qui le distingue est le logos, raison et parole, par lequel il manifeste « l’utile et le nuisible, puis aussi, par voie de conséquence, le juste et l’injuste ». L’insociable, hors-la-cité, est soit criminel, soit dieu."
+            }
+          ],
+          "exemple": "Le hors-la-cité, comme on parle de hors-la-loi.",
+          "defs": [
+            {
+              "terme": "Animal politique",
+              "def": "Vivant destiné par nature à vivre dans une cité, grâce au logos."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’homme comme animal qui échange",
+          "idee": "L’homme seul ne peut subsister : l’autarcie se heurte à des limites matérielles et personnelles et rendrait les autres hostiles, rivaux pour les ressources. L’échange permet de se spécialiser et transforme la rivalité en concurrence utile. Les liens créés par l’intérêt sont plus solides que les liens purement moraux : l’intérêt mercantile agit mieux que toute philanthropie.",
+          "refs": [
+            {
+              "auteur": "Adam Smith",
+              "oeuvre": "Recherches sur la nature et les causes de la richesse des nations",
+              "these": "Les animaux obtiennent leur subsistance par coopération ou par flatterie ; l’homme s’appuie sur l’égoïsme : « Ce n’est pas de la bienveillance du boucher, du marchand de bière et du boulanger, que nous attendons notre dîner, mais bien du soin qu’ils apportent à leurs intérêts. Nous ne nous adressons pas à leur humanité, mais à leur égoïsme. »"
+            }
+          ],
+          "exemple": "Le bon accueil du client, les formules de politesse, le souci de le satisfaire : conséquences directes de l’intérêt du marchand.",
+          "defs": [
+            {
+              "terme": "Autarcie",
+              "def": "Fait de se suffire à soi-même, sans échange avec autrui."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "1° Peut-on concilier une sociabilité fondée sur l’essence et une sociabilité fondée sur le calcul ? Celui qui calcule s’en passerait s’il le pouvait, comme le voleur pèse le gain et la sanction. 2° Si les tendances non sociales sont reléguées à l’arrière-plan, c’est qu’elles étaient là dès le début : il faut expliquer comment l’antagonisme a été dissimulé.",
+          "refs": [
+            {
+              "auteur": "Adam Smith",
+              "oeuvre": "Richesse des nations",
+              "these": "La sociabilité marchande repose sur l’intérêt, non sur la bienveillance."
+            }
+          ],
+          "exemple": "Le calcul du voleur, qui pèse le gain du vol et la perte de la sanction.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "La sociabilité dissimule l’agressivité ou l’hypocrisie de l’humanité : l’homme n’aime pas son prochain, il n’est pas spontanément bienveillant",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La nature querelleuse de l’humanité",
+          "idee": "L’homme vit rarement seul, mais cela ne signifie pas des relations pacifiées. La comparaison avec les sociétés d’insectes est biaisée : chez l’homme, l’individuation est décisive, chacun veut faire reconnaître sa différence. L’amour de l’humanité unit tous les hommes et donc n’unit personne : l’union véritable suppose l’exclusion d’un membre ou la prééminence d’un seul. La sociabilité n’est qu’apparente : elle dissimule une insociabilité latente.",
+          "refs": [
+            {
+              "auteur": "Hobbes",
+              "oeuvre": "Du citoyen, I",
+              "these": "Les hommes ne sont pas philanthropes par nature : ils ne se joignent à un groupe qu’en vue de leurs avantages. Ce qui fait « les délices de la société », c’est de railler et critiquer les absents ; dans toute assemblée, chacun recherche la « gloire » au détriment des autres."
+            }
+          ],
+          "exemple": "Un groupe se constitue toujours contre quelqu’un.",
+          "defs": [
+            {
+              "terme": "Individuation",
+              "def": "Processus par lequel les individus se séparent et aspirent à faire reconnaître leur différence."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La comédie sociale ou le vernis de sociabilité",
+          "idee": "L’impression que la sociabilité prime vient de ce que l’homme déguise ses tendances hostiles par des manières et des codes. La vie sociale devient une comédie où chacun fait semblant de croire ce qu’il dit et s’interdit de rompre le consensus : la sociabilité est insociable, fondée sur des motifs antisociaux (déguisement, mensonge, hypocrisie).",
+          "refs": [
+            {
+              "auteur": "Pascal",
+              "oeuvre": "Pensées",
+              "these": "L’amour-propre s’aime et veut être aimé ; ne pouvant effacer ses défauts, il conçoit une « haine mortelle » pour la vérité qui le reprend. « Nous haïssons la vérité, on nous la cache ; nous voulons être flattés, on nous flatte ; nous aimons à être trompés, on nous trompe. »"
+            }
+          ],
+          "exemple": "On s’éloigne de rendre à quelqu’un un office désagréable si l’on a intérêt à en être aimé : on nous traite comme nous voulons être traités.",
+          "defs": [
+            {
+              "terme": "Amour-propre",
+              "def": "Chez Pascal, amour démesuré de soi qui veut être aimé et hait la vérité sur soi."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Les moralistes prennent souvent la dualité de l’être et du paraître pour de l’hypocrisie. La psychologie des groupes y voit une adaptation efficace qui évite les tensions. La politesse, rituel éprouvé, gère les micro-conflits de la vie quotidienne en faisant abstraction de toute intention bienveillante : ses formules ne sont ni sincères ni hypocrites, c’est leur usage qui l’est, et elles réparent l’offense. L’homme peut canaliser sa conflictualité pour en faire le moteur de sa sociabilité.",
+          "refs": [
+            {
+              "auteur": "Psychologie des groupes",
+              "oeuvre": "",
+              "these": "Nous changeons de ton et de manières selon les cadres d’interaction symbolique avec autrui."
+            }
+          ],
+          "exemple": "La même personne médit de son employeur avec ses collègues, puis se montre déférente avec lui. Les transports bondés, les nuisances sonores et olfactives, qui imposent une charge mentale quotidienne.",
+          "defs": [
+            {
+              "terme": "Politesse",
+              "def": "Ensemble de formules toutes faites destinées à prévenir ou réparer les micro-conflits sociaux."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Sociabilité et insociabilité ne sont pas contradictoires, car l’insociabilité n’est pas l’antisociabilité : l’insociable sociabilité est le moteur de l’humanité, la sociabilité antisociale sa destruction",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La possibilité de la relation à l’autre",
+          "idee": "Les critiques de la sociabilité naturelle forcent le trait en faisant du calcul le seul principe de conduite. L’intérêt ne peut agir que s’il n’est pas le seul motif : il faut une communauté morale et un climat de confiance préalables, car aucune société ne repose sur le seul contrat. L’homme n’est ni insociable ni sociable par nature : il peut le devenir dans certaines circonstances.",
+          "refs": [
+            {
+              "auteur": "Rousseau",
+              "oeuvre": "Discours sur l’origine et les fondements de l’inégalité",
+              "these": "Trois caractères de l’humanité : l’amour de soi, la pitié, la perfectibilité. La famille n’a rien de naturel ; la pitié fonde une communauté sur l’identification à celui qui souffre. Dans l’état social, l’amour de soi devient amour-propre, amour de l’image que les autres ont de moi, source de conflits."
+            }
+          ],
+          "exemple": "L’envie suppose l’identification à l’autre : j’estime ne pas avoir ce que je mérite, ou qu’il ne mérite pas ce qu’il a.",
+          "defs": [
+            {
+              "terme": "Amour de soi / amour-propre",
+              "def": "Chez Rousseau, le premier est le désir naturel de se conserver ; le second, l’amour de son image aux yeux des autres, né de la société."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La positivité du négatif",
+          "idee": "Sur le modèle newtonien de l’attraction et de la répulsion, corrélats ni positifs ni négatifs en eux-mêmes, Kant pense deux penchants : s’associer pour en tirer avantage, se séparer pour ne pas subir l’ego des autres. La formule serait un oxymore si l’insociabilité était un penchant sociopathe. Contrairement à Smith, la rivalité ne se limite pas à l’économie : toute activité est motivée par le désir de se faire valoir. Avec le temps, la contrainte extérieure devient autocontrainte morale.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Idée d’une histoire universelle d’un point de vue cosmopolitique, 4e proposition",
+              "these": "L’insociable sociabilité produit « un accord pathologiquement arraché pour [former] la société en un tout moral », sans hypocrisie au sens pascalien."
+            }
+          ],
+          "exemple": "Les micro-frictions quotidiennes, qui peuvent dégénérer en violence, mais par lesquelles les hommes apprennent à se discipliner.",
+          "defs": [
+            {
+              "terme": "Oxymore",
+              "def": "Alliance de deux termes contradictoires."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "La société des individus",
+          "idee": "On ne peut séparer l’individu de son contexte historique. Pour la première fois, les individus peuvent vivre comme s’ils étaient insociables tout en tirant avantage de l’association. Parler de société des individus, c’est désigner une nouvelle insociabilité, par manque d’interactions : l’atomisation démocratique replie chacun sur soi et ses proches, au risque de faire disparaître l’esprit civique.",
+          "refs": [
+            {
+              "auteur": "Tocqueville",
+              "oeuvre": "De la démocratie en Amérique, II, 2, 2",
+              "these": "L’égoïsme vient d’une sécheresse de cœur (morale) ; l’individualisme est propre aux sociétés démocratiques, où la structure d’ordres a disparu. « Non seulement la démocratie fait oublier à chaque homme ses aïeux, mais elle lui cache ses descendants et le sépare de ses contemporains ; elle le ramène sans cesse vers lui seul. » Remède : les associations politiques ou confessionnelles."
+            },
+            {
+              "auteur": "Norbert Elias",
+              "oeuvre": "La Société des individus",
+              "these": "Expression non tautologique : ni l’humanité ni la société ne se réduisent à une poussière d’individus."
+            }
+          ],
+          "exemple": "La réforme du Code civil, qui partage le patrimoine et accentue la fragmentation de la société.",
+          "defs": [
+            {
+              "terme": "Égoïsme / individualisme",
+              "def": "L’égoïsme est un vice moral ; l’individualisme, un effet social de l’égalisation des conditions (Tocqueville)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "liberte-essence-homme",
+  "titre": "La liberté est-elle l’essence de l’homme ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "La liberté n’est pas l’essence de l’homme, mais elle en découle : le choix entre au moins deux options doit être éclairé par la pensée, ce qui distingue l’humanité de l’animalité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La liberté et le jugement",
+          "idee": "La plupart des animaux ont un éthogramme, un programme d’actions en partie déterminé dès la naissance. L’homme, néoténique, n’est pas immédiatement capable de choisir selon des motifs : c’est à l’âge de raison qu’il détermine librement la fin de son activité. Le critère de l’humanité n’est pas la liberté seule, mais le mouvement libre lié au jugement, opération de la raison. La liberté découle du pouvoir de choisir, défini par la pensée, essence de l’animal raisonnable.",
+          "refs": [
+            {
+              "auteur": "Thomas d’Aquin",
+              "oeuvre": "Somme théologique, I, q. 83, a. 1",
+              "these": "« L’homme est libre : sans quoi conseils, exhortations, préceptes, interdictions, récompenses et châtiments seraient vains. » La pierre agit sans discernement ; la brebis fuit le loup par un discernement naturel, non libre ; l’homme agit par jugement, acte de la raison, et peut donc diversifier son action : dans le domaine contingent, « la raison peut faire des choix opposés »."
+            }
+          ],
+          "exemple": "Choisir d’aller à Rome ou à Venise selon ses ressources et ses envies, après examen des raisons.",
+          "defs": [
+            {
+              "terme": "Éthogramme",
+              "def": "Répertoire des comportements d’une espèce animale, en partie déterminé génétiquement."
+            },
+            {
+              "terme": "Néoténie",
+              "def": "Hypothèse selon laquelle l’enfant humain naît prématuré par nature."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La liberté d’indifférence comme fausse liberté",
+          "idee": "Si l’homme était absolument libre, il pourrait agir sans raison et même contre elle, ce qui est absurde : agir « sans raison », c’est choisir de mauvaises raisons. Faire de la liberté l’essence de l’homme, ce serait le penser à l’image de Dieu, contre sa finitude. La liberté dit pourtant quelque chose d’essentiel : elle traduit sous une forme déficiente l’affinité de l’homme avec l’infini, et lui rappelle sa condition subordonnée.",
+          "refs": [
+            {
+              "auteur": "Descartes",
+              "oeuvre": "Méditations métaphysiques, IV",
+              "these": "L’erreur vient de ce que la volonté, infinie, affirme plus que l’entendement, fini, ne connaît. La liberté d’indifférence, choisir sans raison déterminante, est en l’homme « le plus bas degré de la liberté » ; je suis libre quand je suis la lumière de la raison ou de la grâce. En Dieu seul la liberté est totale."
+            }
+          ],
+          "exemple": "Le voleur qui calcule ses chances de se faire prendre plutôt que d’économiser : il n’agit pas sans raison, il choisit de mauvaises raisons.",
+          "defs": [
+            {
+              "terme": "Liberté d’indifférence",
+              "def": "Pouvoir de choisir sans raison déterminante ; chez Descartes, le plus bas degré de la liberté humaine."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "1° La liberté n’intervient-elle pas déjà en amont de la pensée ? Sans la liberté de tourner son attention vers tel contenu, la pensée serait-elle possible ? Liberté et rationalité sont co-impliquées dans l’essence de l’homme. 2° Comment la liberté de l’homme peut-elle subsister du point de vue d’un Dieu qui sait tout à l’avance ? La solution de Descartes donne l’impression que l’humanité n’est pas maîtresse de son destin.",
+          "refs": [
+            {
+              "auteur": "Descartes",
+              "oeuvre": "Lettre à Élisabeth, janvier 1646",
+              "these": "Un roi qui a défendu les duels envoie deux gentilshommes ennemis au même endroit : il sait qu’ils se battront, mais ne les y contraint pas, et ils peuvent être justement punis. Dieu, par sa prescience et sa toute-puissance, fait de même pour toutes nos actions : les théologiens distinguent en lui une volonté absolue et une volonté relative au mérite des hommes."
+            }
+          ],
+          "exemple": "Les deux gentilshommes en querelle, envoyés au même jour au même lieu par le roi.",
+          "defs": [
+            {
+              "terme": "Prescience",
+              "def": "Connaissance de ce qui arrivera avant que cela n’arrive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Faire de la liberté la conséquence de la pensée ne résiste pas à l’examen : la pensée elle-même peut être déterminée, et l’humanité n’échappe pas aux déterminismes",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La « libre nécessité »",
+          "idee": "On ne reconnaît la liberté à l’homme qu’en isolant artificiellement son individualité du reste du monde. Si le déterminisme vaut intégralement, il concerne la pensée et donc la liberté qui en dépend. La liberté n’est pas la possibilité de choisir, mais le développement nécessaire de sa nature propre : l’homme devient libre quand il remplace une causalité subie par l’intelligence des causes qui le font agir.",
+          "refs": [
+            {
+              "auteur": "Spinoza",
+              "oeuvre": "Lettre à Schuller (lettre 58)",
+              "these": "Une pierre mue par une cause extérieure, si elle avait conscience, croirait choisir de rouler. Les hommes se croient libres parce qu’ils « ont conscience de leurs appétits et ignorent les causes qui les déterminent ». Est libre « une chose qui est et agit par la seule nécessité de sa nature » : la libre nécessité."
+            }
+          ],
+          "exemple": "L’enfant qui désire le lait n’est pas libre : il ne peut choisir de ne pas se nourrir. L’alcoolique ne cessera pas de boire tant qu’on le morigène ou qu’on lui fait croire qu’il peut arrêter quand il veut : il doit comprendre la causalité qui le pousse à boire.",
+          "defs": [
+            {
+              "terme": "Libre nécessité",
+              "def": "Chez Spinoza, le fait d’agir par la seule nécessité de sa nature, et non sous une contrainte extérieure."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La liberté comme fiction",
+          "idee": "La « libre nécessité » est une réconciliation verbale où la nécessité l’emporte ; mais si liberté et nécessité sont corrélatives, peut-on encore parler de nécessité quand la liberté disparaît ? Le débat repose sur un usage naïf de la causalité. Il y a aussi une mégalomanie à s’imputer tout ce qui vient de Dieu, de l’univers, des ancêtres ou de la société. Nietzsche remplace la liberté par la volonté forte, organisation hiérarchique des pulsions.",
+          "refs": [
+            {
+              "auteur": "Nietzsche",
+              "oeuvre": "Par-delà bien et mal, § 21",
+              "these": "Le libre arbitre et le déterminisme reposent tous deux sur un usage non critiqué de la causalité : « cause » et « effet » sont des fictions conventionnelles, des coupures dans le devenir. Est libre celui dont la volonté a du pouvoir sur ses pulsions et sur celles des autres, et qui assume tout ce qui lui arrive sans se décharger sur autrui."
+            }
+          ],
+          "exemple": "La pensée découpe le flux du divers sensible en une succession d’états statiques.",
+          "defs": [
+            {
+              "terme": "Volonté forte",
+              "def": "Chez Nietzsche, organisation hiérarchique, aristocratique, des pulsions."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "1° Rien à objecter à l’universalité de la causalité chez Spinoza, mais son usage est dogmatique : il redouble le déterminisme physique et mental par un déterminisme métaphysique des essences. L’essence n’est-elle pas un point de vue rétrospectif ? Peut-on supprimer toute contingence et toute historicité ? 2° Nietzsche se soustrait à la discussion rationnelle et confond la dimension langagière du concept et son idéalité. Il conserve d’ailleurs le mot « volonté ». Surtout, la disparition du lexique de la liberté dissout la dignité de l’homme, sujet de droits et de devoirs : n’est-ce pas la liberté qui permet de résister à l’arbitraire du pouvoir ?",
+          "refs": [
+            {
+              "auteur": "Nietzsche",
+              "oeuvre": "Crépuscule des idoles",
+              "these": "La liberté ne serait qu’un présupposé inventé pour pouvoir punir et châtier."
+            }
+          ],
+          "exemple": "Chacun naît avec un capital génétique qui se développe selon les circonstances : rien n’est joué à la naissance.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Pour que l’homme ne soit ni chose ni instrument d’un pouvoir, il faut penser une essence qui ne soit pas fixée une fois pour toutes : subsumer l’essence sous l’existence, et l’existence sous la liberté",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’humanité comme image indistincte",
+          "idee": "Une essence n’est pas forcément statique : il faut articuler autrement l’essence et l’existence. L’homme a une nature incomplète au sens positif : il lui revient d’achever la création divine. Son indétermination foncière ouvre un double processus, animalisation ou perfectibilité, qui repose sur lui. Il faut penser l’essence de l’homme à partir de l’autodifférenciation.",
+          "refs": [
+            {
+              "auteur": "Pic de la Mirandole",
+              "oeuvre": "De la dignité de l’homme",
+              "these": "Combinant l’image de Dieu et le mythe d’Épiméthée (l’homme oublié, le plus démuni des animaux), Pic fait de l’homme une « œuvre indistinctement imagée » : il peut « dégénérer en formes inférieures, qui sont bestiales » ou, « par décision de [son] esprit, [se] régénérer en formes supérieures, qui sont divines »."
+            }
+          ],
+          "exemple": "Une génération d’hommes peut se démarquer de la précédente.",
+          "defs": [
+            {
+              "terme": "Dignité",
+              "def": "Chez Pic, valeur de l’homme qui tient à son pouvoir de se façonner lui-même et de parachever la création."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La liberté par nature",
+          "idee": "Il faut attendre le XVIIIe siècle pour faire de la liberté un droit naturel, et le XXe pour lutter contre les discriminations. Contre la complexité des pratiques juridiques, Rousseau oppose la force de l’idée : l’homme est libre par nature, et se faire esclave contredit l’essence de l’homme. Cette définition juridico-politique est une révolution conceptuelle : elle interdit de légitimer un pouvoir qui viole le consentement des intéressés et oblige tout pouvoir à se justifier.",
+          "refs": [
+            {
+              "auteur": "Rousseau",
+              "oeuvre": "Du contrat social, I, 4",
+              "these": "Contre Grotius (De la guerre et de la paix), qui expose le fonctionnement de l’esclavage romain, Rousseau oppose la liberté naturelle de l’homme aux « conventions » devenues un carcan. Nul ne peut se transformer lui-même ou autrui (pas même ses enfants) en esclave, c’est-à-dire en chose."
+            }
+          ],
+          "exemple": "L’esclavage romain, institution qui avait un sens dans la civilisation de son temps.",
+          "defs": [
+            {
+              "terme": "Aliénation (juridique)",
+              "def": "Fait de céder un bien ; se donner comme esclave, c’est s’aliéner soi-même, ce qui contredit l’essence de l’homme."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "La liberté comme identité de l’essence et de l’existence",
+          "idee": "Si l’on ne peut plus définir l’homme par une métaphysique des essences, il reste à le définir par ce qu’il fait de lui-même. L’essence de l’homme serait de ne pas en avoir, d’exister en assumant sa contingence : l’humanité est le produit de sa propre activité. Mais comment cette liberté absolue s’accorde-t-elle avec la liberté en situation ? Dire que les limites n’existent que pour une liberté qui les reconnaît est une solution rapide.",
+          "refs": [
+            {
+              "auteur": "Sartre",
+              "oeuvre": "L’Être et le néant ; Critique de la raison dialectique",
+              "these": "La liberté est une antiphysis, négation de l’en-soi : l’homme, pour-soi, est temporalisation permanente, arrachement à toute coïncidence avec soi (sur le modèle du temps hégélien, passage de l’être au non-être). Ce n’est que dans la Critique de la raison dialectique que Sartre dialectise la liberté avec le monde matériel et en fait l’objet d’une conquête collective par l’action historique."
+            }
+          ],
+          "exemple": "L’homme peut toujours modifier ses choix, au risque de l’inconstance et de l’incohérence.",
+          "defs": [
+            {
+              "terme": "Antiphysis",
+              "def": "Ce qui s’oppose à la nature ; chez Sartre, la liberté comme négation de toute essence donnée."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "nature-horreur-humanite",
+  "titre": "La nature a horreur de l’humanité",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [
+    "Sartre, Les Mouches : « La nature a horreur de l’homme »"
+  ],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Dire que la nature a horreur de l’humanité, c’est prendre le point de vue du mythe qui fait de la nature un instrument de punition (le déluge), et souligner les obstacles que l’homme rencontre hors de lui",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le point de vue du mythe",
+          "idee": "Seul le mythe attribue à la nature une intention hostile, en faisant d’elle un sujet et de l’homme son objet. En réalité, la nature n’y est que l’instrument des desseins divins. Le déluge universel répare par une lustration un crime si énorme qu’il souille la terre. Ce n’est pas l’illustration d’un fait vrai (les extinctions d’espèces), mais l’expression de la subordination de l’humanité au cosmos : le partage entre le crime et son agent, l’homme et la nature, n’est pas encore fait.",
+          "refs": [
+            {
+              "auteur": "Ovide",
+              "oeuvre": "Métamorphoses, I (Deucalion et Pyrrha)",
+              "these": "Le déluge envoyé par les dieux anéantit l’humanité criminelle ; seuls Deucalion et Pyrrha survivent pour la repeupler. Le même scénario se trouve dans le déluge biblique."
+            }
+          ],
+          "exemple": "L’homo sacer des Romains : un être dangereux que n’importe quel citoyen peut éliminer sur-le-champ, comme le criminel devenu objet de répulsion.",
+          "defs": [
+            {
+              "terme": "Lustration",
+              "def": "Rite de purification qui efface une souillure."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’humanité et l’absence de finalité",
+          "idee": "L’humanité s’est adaptée à son milieu, mais l’adaptation n’est pas la finalité : la nature n’était pas faite pour l’homme. On ne peut attribuer à la nature une intention hostile (elle n’a pas voulu la peste), mais la mort aveugle montre l’absence d’harmonie entre l’homme et la nature. Si la nature a horreur de l’humanité, c’est que l’homme projette son horreur sur une nature qui ne veut rien.",
+          "refs": [
+            {
+              "auteur": "Lucrèce",
+              "oeuvre": "De la nature, VI (la peste d’Athènes)",
+              "these": "Reprenant Thucydide (La Guerre du Péloponnèse), Lucrèce décrit la peste d’Athènes sans autre cause que naturelle : tas de cadavres, impuissance des hommes, plus personne ne respecte rien. La « mort immortelle » : les atomes suivent aveuglément leurs mouvements dans le vide."
+            }
+          ],
+          "exemple": "La peste d’Athènes, qui menace la civilisation elle-même.",
+          "defs": [
+            {
+              "terme": "Adaptation / finalité",
+              "def": "L’adaptation est un ajustement de fait d’une espèce à son milieu ; la finalité supposerait une intention."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Le mythe cherche à comprendre la nature (lui trouver un sens), non à l’expliquer (en chercher les mécanismes). Il faut un point de vue rationnel qui évite l’aporie anthropocentrique : si l’horreur de la nature n’est qu’une projection humaine, on ne sort pas de l’homme et la nature disparaît comme telle. Il faut expliquer rationnellement pourquoi une horreur de la nature contredit le concept de nature.",
+          "refs": [
+            {
+              "auteur": "Lucrèce",
+              "oeuvre": "De la nature",
+              "these": "La nature n’a ni intention ni fin."
+            }
+          ],
+          "exemple": "Les inondations et les éruptions volcaniques, auxquelles l’homme ignorant ne pouvait s’empêcher de trouver un sens.",
+          "defs": [
+            {
+              "terme": "Expliquer / comprendre",
+              "def": "Expliquer, c’est chercher les mécanismes causaux ; comprendre, chercher un sens, une intention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Le mythe est incompatible avec une analyse rationnelle : si l’humanité est une partie de la nature, une hostilité du tout envers sa partie serait contradictoire ; et l’humanité a elle-même une nature",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La partie et le tout",
+          "idee": "La nature est un tout, une natura naturans, puissance productive dont l’homme est une partie. Il ne faut pas confondre les contrariétés entre les êtres naturels et une contradiction qui rendrait la nature contraire à elle-même. Tout est déterminé par des lois générales, auxquelles rien ne fait exception, hormis les miracles : une horreur de la nature pour l’humanité est rationnellement inconcevable.",
+          "refs": [
+            {
+              "auteur": "Malebranche",
+              "oeuvre": "Traité de la nature et de la grâce",
+              "these": "Tout dans la nature est déterminé par les lois générales fixées par Dieu, celles de la conservation et de la transmission du mouvement ; tout en l’homme s’explique par ces lois et par celles de l’union de l’âme et du corps."
+            }
+          ],
+          "exemple": "Le miracle, seule exception aux lois générales.",
+          "defs": [
+            {
+              "terme": "Natura naturans",
+              "def": "La nature naturante : la nature comme puissance productive, et non comme ensemble des choses produites."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La nature de l’humanité et la nature",
+          "idee": "Par-delà la variété des mœurs, l’homme a des tendances naturelles, répandues chez la plupart des hommes, qu’il suit sans culpabilité et avec bien-être. Si la nature avait horreur de l’humanité, elle ne lui aurait donné aucun moyen d’affronter les grandes épreuves, comme la peur de la mort. Même devant la mort, la nature a pensé en nous.",
+          "refs": [
+            {
+              "auteur": "Montaigne",
+              "oeuvre": "Essais, III, 12, « De la physionomie »",
+              "these": "La sagesse tendue des stoïciens n’est rien face à la leçon des paysans qui acceptent la mort avec courage et en silence, sans avoir lu les Tusculanes de Cicéron : il faut suivre les leçons de la nature sur le plaisir et la souffrance."
+            }
+          ],
+          "exemple": "Le paysan qui meurt sans angoisse, sans médiation philosophique.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "La relation logique du tout et des parties se transpose mal dans une nature où l’espace et le temps introduisent irrégularités et contingence (les monstres). Et si la nature n’a pas horreur de l’homme, veut-elle pour autant son bien ? C’est l’optimisme métaphysique que réfute le désastre de Lisbonne : comment concilier la rationalité d’une nature réglée par des lois et l’existence du mal physique et moral ?",
+          "refs": [
+            {
+              "auteur": "Voltaire",
+              "oeuvre": "Poème sur le désastre de Lisbonne, Préface (1756)",
+              "these": "Contre l’axiome « Tout est bien » (l’optimisme attribué à Leibniz) : « si les malheurs de tous les particuliers ne sont que la suite de cet ordre général et nécessaire, nous ne sommes donc que des roues qui servent à faire jouer la grande machine ; nous ne sommes pas plus précieux aux yeux de Dieu que les animaux qui nous dévorent »."
+            }
+          ],
+          "exemple": "Le tremblement de terre de Lisbonne (1755), qui traumatise une Europe des Lumières habituée à se représenter la nature comme une horloge remontée par un Dieu horloger.",
+          "defs": [
+            {
+              "terme": "Optimisme métaphysique",
+              "def": "Thèse selon laquelle tout est bien, chaque mal trouvant sa raison dans l’ordre général du monde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Si l’humanité est malmenée par la nature, ce n’est pas par malignité de celle-ci, mais parce que l’homme, qui n’a pas encore réalisé son humanité, est destiné à ne pas rester passif",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le rapport actif à la nature et l’horreur initiale",
+          "idee": "L’« horreur de la nature » exprime, dans le langage humain, la transformation que la nature subit du fait de l’homme. L’horreur a changé de camp : les premiers hommes étaient terrifiés et imaginaient des fables de puissances en lutte ; par l’habileté et l’outil, l’humanité a fait de la nature son propre corps. Si la nature pouvait réagir, c’est elle qui serait horrifiée, mais cela n’a été possible que grâce à la terreur initiale qui a forcé l’homme à agir.",
+          "refs": [
+            {
+              "auteur": "Buffon",
+              "oeuvre": "Les Époques de la nature",
+              "these": "Les premiers hommes, témoins des explosions volcaniques, étaient terrifiés comme si la création était proche de l’apocalypse ; progressivement, grâce aux outils, l’humanité intègre la nature à son activité, sélectionne les espèces et en fait un matériau."
+            }
+          ],
+          "exemple": "La sélection des espèces domestiques, qui fait de la nature un matériau où l’homme puise à volonté.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "L’affirmation de la liberté de l’humanité",
+          "idee": "L’humanité n’est pas une espèce naturelle comme les autres : elle se définit par la négation du donné naturel et de ce qui fait obstacle à l’affirmation de soi. Si la nature est en-soi, l’humanité est pour-soi : la liberté fait de l’homme une écharde dans la chair, une présence inquiétante qui remet en cause l’ordre des choses.",
+          "refs": [
+            {
+              "auteur": "Sartre",
+              "oeuvre": "Les Mouches",
+              "these": "Oreste à Jupiter : « Car je suis un homme, Jupiter, et chaque homme doit inventer son chemin. La nature a horreur de l’homme, et toi, toi, souverain des Dieux, toi aussi tu as les hommes en horreur. » Oreste rejette un ordre des choses imposé et veut délivrer les hommes de la peur des dieux."
+            }
+          ],
+          "exemple": "Le matricide d’Oreste, viol de la nature, mis sur le même plan que l’affirmation éthique de la liberté.",
+          "defs": [
+            {
+              "terme": "En-soi / pour-soi",
+              "def": "Chez Sartre, l’être statique des choses, et la conscience comme négation de l’en-soi."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Nature et destination de l’homme",
+          "idee": "Plutôt que de faire de l’humanité une antinature, on peut dire que la nature a horreur de l’homme qui n’est pas encore humanisé : sa destination le pousse à se réaliser en passant par le négatif, le travail, la souffrance. La seule chose que l’homme doive craindre est l’inadéquation entre son être et son devoir-être, entre sa situation et sa destination : c’est à cette condition que la formule de Sartre a un sens acceptable devant le tribunal de la raison.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Idée d’une histoire universelle au point de vue cosmopolitique",
+              "these": "« L’homme veut la concorde, mais la nature veut la discorde » : non par malignité, mais parce que l’opposition et l’égoïsme arrachent l’humanité à l’inertie. La nature marâtre a semé d’obstacles le développement de l’homme pour qu’il tire tout de ce qu’il fait."
+            }
+          ],
+          "exemple": "La nature « marâtre » qui pose des obstacles au développement de l’humanité.",
+          "defs": [
+            {
+              "terme": "Destination",
+              "def": "Ce à quoi l’homme est appelé par sa nature raisonnable inachevée : réaliser toutes ses dispositions dans l’histoire."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "science-bonheur",
+  "titre": "La science fait-elle le bonheur de l’humanité ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "La science soulage l’humanité et réduit les maux dont elle souffre : en ce sens, elle fait son bonheur, entendu comme amélioration de la condition humaine",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La condition initiale de l’homme est l’impuissance",
+          "idee": "Avant la science, les sociétés vivaient sous le joug de la nécessité, de la rareté et de la tradition ; les hommes composaient par l’imagination ce qu’ils ne pouvaient avoir. Le désenchantement de la nature par la science rend inutile toute négociation avec les esprits : c’est par la connaissance et l’application des lois de la nature qu’on réduit la mortalité, lutte contre les maladies et améliore le bien-être.",
+          "refs": [
+            {
+              "auteur": "Bergson",
+              "oeuvre": "Les Deux Sources de la morale et de la religion",
+              "these": "L’humanité primitive, privée de science, aurait désespéré si elle n’avait compensé sa faiblesse en s’en remettant aux dieux, produits de la fonction fabulatrice, analogue de l’instinct."
+            },
+            {
+              "auteur": "Roberte Hamayon",
+              "oeuvre": "La Chasse à l’âme (1990)",
+              "these": "Chez les Évenks de Sibérie, jusqu’aux années 1930, les animaux chassés ont une âme : pour les tuer, le chamane doit passer un échange avec leurs esprits."
+            }
+          ],
+          "exemple": "Le chamanisme de chasse des Évenks : tuer un animal rompt un équilibre qu’il faut compenser par un échange.",
+          "defs": [
+            {
+              "terme": "Désenchantement du monde",
+              "def": "Recul des explications magiques et religieuses au profit d’une connaissance rationnelle de la nature."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La science agit réellement",
+          "idee": "Contrairement à la philosophie, qui spécule sur la nature du bonheur, la science agit. Le bonheur n’est plus une félicité intellectuelle réservée à une élite : la science moderne anticipe la démocratie en se proposant de produire la santé à l’échelle de l’humanité. Elle a allongé l’espérance de vie par une meilleure alimentation, la médecine et l’hygiène.",
+          "refs": [
+            {
+              "auteur": "Descartes",
+              "oeuvre": "Discours de la méthode, VI",
+              "these": "Au lieu de la philosophie spéculative des écoles, une philosophie pratique peut nous rendre « comme maîtres et possesseurs de la nature », non seulement pour jouir sans peine des fruits de la terre, mais pour « la conservation de la santé, laquelle est sans doute le premier bien et le fondement de tous les autres biens de cette vie »."
+            }
+          ],
+          "exemple": "En France, de 1740 à 1789, la mortalité infantile avoisinait 270 pour mille : gastro-entérites, bronchites, variole et rougeole.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Les progrès de la science ne sont pas généralisés : ils se concentrent dans les parties les plus riches du monde. Plus profondément, comment définir un bonheur à l’échelle de l’humanité, quand on ne peut même pas le définir pour un individu ? Nul ne peut utiliser la science pour réaliser un bonheur indéterminé.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Fondements de la métaphysique des mœurs, II",
+              "these": "« Le concept de bonheur est un concept si indéterminé, que, malgré le désir qu’a tout homme d’arriver à être heureux, personne ne peut jamais dire en termes précis et cohérents ce que véritablement il désire. » Il exige un maximum de bien-être présent et futur, ce qui supposerait l’omniscience : richesse, savoir, longue vie, santé peuvent se retourner contre nous."
+            }
+          ],
+          "exemple": "Veut-il une longue vie ? Qui lui répond que ce ne serait pas une longue souffrance ?",
+          "defs": [
+            {
+              "terme": "Bonheur (chez Kant)",
+              "def": "Idéal de l’imagination, non de la raison : un maximum de bien-être présent et futur, impossible à déterminer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Confier à la science le soin de faire le bonheur de l’humanité, c’est préparer son malheur",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La chimère d’un gouvernement scientifique",
+          "idee": "On pourrait préférer une gestion rationnelle par des experts au cycle chaotique de l’alternance politique. Mais un tel gouvernement menacerait de tyrannie : la science moderne est passée de la contemplation à la manipulation d’êtres réduits à l’état d’objets. Les valeurs de la vie humaine sont indépendantes de la science, qui doit rester un moyen au service des fins de l’humanité.",
+          "refs": [
+            {
+              "auteur": "Bertrand Russell",
+              "oeuvre": "L’Esprit scientifique et la science dans le monde moderne",
+              "these": "Une société scientifique, dirigée par des experts de la manipulation, planifierait la production et distribuerait les matières premières par une autorité mondiale : plus personne n’aurait faim, mais à quel prix ? « La science a peu à peu substitué à la connaissance-amour la connaissance-pouvoir, et, à mesure que cette substitution devient plus complète, la science devient plus sadique. » L’amant de la nature est devenu son tyran."
+            }
+          ],
+          "exemple": "La recherche de succédanés des matières premières orientée par une autorité mondiale.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "Le progrès des sciences n’est pas celui des mœurs",
+          "idee": "Il n’y a pas de corrélation entre progrès scientifique et progrès moral : la science peut allonger la vie sans faire le bonheur, si le bonheur est un équilibre entre les aspirations humaines et le monde. Plus les sciences et les arts se perfectionnent, plus les âmes se corrompent : on ne doit pas mettre aveuglément son bonheur dans leur promotion.",
+          "refs": [
+            {
+              "auteur": "Rousseau",
+              "oeuvre": "Discours sur les sciences et les arts (1750)",
+              "these": "Les sciences et les arts « étendent des guirlandes de fleurs sur les chaînes de fer » des hommes et leur font aimer leur esclavage ; ils donnent les apparences de la vertu (la politesse, voile de l’hypocrisie). Chaque science naît d’un vice (l’astronomie de la superstition, la géométrie de l’avarice, la physique d’une vaine curiosité). « La nature a voulu vous préserver de la science, comme une mère arrache une arme dangereuse des mains de son enfant. »"
+            }
+          ],
+          "exemple": "Entre Athènes et Sparte, il faut préférer Sparte pour sa vertu : le luxe, né de l’oisiveté, dissout les mœurs et énerve le courage.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "La science ne peut définir ce qui contribue au bonheur sans supposer une nature humaine dont les individus seraient des copies : où commence le désir inutile ? La pluralité des cultures interdit un type de bonheur valable pour tous. Faut-il pour autant priver les autres peuples des avancées de la science ? Si l’on rêve d’un gouvernement de la science, c’est que les gouvernants l’utilisent plus qu’ils ne l’écoutent.",
+          "refs": [
+            {
+              "auteur": "Lévi-Strauss",
+              "oeuvre": "Race et histoire",
+              "these": "L’Occident a misé sur l’usage individuel de ressources énergétiques considérables et prétend prolonger la vie (ce qui se discute, l’âge du décès dépendant de la condition sociale), quand d’autres civilisations privilégient l’ordre social ou l’équilibre avec la nature. On ne peut en faire le but nécessaire du bonheur de tous les peuples sans hiérarchiser les cultures."
+            }
+          ],
+          "exemple": "La corrélation entre l’âge du décès et la condition sociale.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Il est trop facile de voir dans la science la cause de tous nos maux : elle ruine l’idée d’une condition vouée au malheur et contribue indirectement au bonheur de l’humanité, sans que le bonheur des individus croisse avec celui de l’humanité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La critique de la rationalité instrumentale",
+          "idee": "La rationalité scientifique semble avoir trahi ses promesses. Tout change quand la science, au lieu de servir les fins jugées dignes par l’humanité, commande aux hommes et définit leur bonheur. L’émancipation promise sur la nature est devenue une domination de la raison sur l’humanité : un bonheur frelaté, standardisé, qui permet la manipulation des masses.",
+          "refs": [
+            {
+              "auteur": "Bacon",
+              "oeuvre": "Novum Organum",
+              "these": "« On ne commande à la nature qu’en lui obéissant » : connaître les mécanismes naturels permet de réaliser les fins humaines."
+            },
+            {
+              "auteur": "Adorno et Horkheimer",
+              "oeuvre": "La Dialectique de la raison",
+              "these": "La raison instrumentale envahit jusqu’aux biens culturels : « l’industrie culturelle » offre à chacun sa ration de divertissement, bonheur de la société de masse qui fait accepter un monde administré. Même la chanson engagée peut être absorbée par le système."
+            }
+          ],
+          "exemple": "Les produits culturels standardisés, interchangeables et faciles à consommer de la société des loisirs.",
+          "defs": [
+            {
+              "terme": "Raison instrumentale",
+              "def": "Raison réduite au calcul des moyens, indifférente aux fins, qui finit par dominer ceux qui l’utilisent."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "La contribution indirecte de la science au bonheur",
+          "idee": "En remplaçant les théories fausses, la science rend impossible de croire que la condition humaine est stationnaire et l’ordre des sociétés immuable. Faut-il freiner l’innovation pour ses conséquences sociales ? Choisir de stagner, c’est infliger des souffrances inutiles. Mais la science, avec l’IA et la robotique, risque de provoquer des transformations sociales profondes, jusqu’à la disparition du travail.",
+          "refs": [
+            {
+              "auteur": "Suétone",
+              "oeuvre": "Vies des douze Césars, Vespasien",
+              "these": "Vespasien récompense un ingénieur qui promettait d’apporter au Capitole d’énormes colonnes à peu de frais, mais le dispense de réaliser son invention, pour « donner du pain au petit peuple »."
+            },
+            {
+              "auteur": "Hannah Arendt",
+              "oeuvre": "Condition de l’homme moderne, prologue",
+              "these": "L’automatisation va libérer l’humanité du fardeau du travail, mais « c’est une société de travailleurs que l’on va délivrer des chaînes du travail, et cette société ne sait plus rien des activités plus hautes » : « une société de travailleurs sans travail […]. On ne peut rien imaginer de pire. »"
+            }
+          ],
+          "exemple": "Le cas de conscience de Vespasien : faut-il alléger le travail des hommes au risque de les priver de leur gagne-pain ?",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "La tension entre le bonheur de l’humanité et le bonheur des hommes",
+          "idee": "Paradoxe : l’humanité voit objectivement ses conditions de vie s’améliorer (bien des famines sont dues aux dictatures plutôt qu’au climat), mais le bonheur du tout ne fait pas celui de la partie. La science réduit les causes objectives du malheur et donne aux gouvernants des moyens, sans se substituer à la quête personnelle du bonheur : avec une alimentation saine, la question du bonheur se déplace ailleurs.",
+          "refs": [
+            {
+              "auteur": "Flaubert",
+              "oeuvre": "Lettre à Louise Colet, 8 octobre 1852",
+              "these": "« À mesure que l’humanité se perfectionne, l’homme se dégrade. Quand tout ne sera plus qu’une combinaison économique d’intérêts bien contrebalancés, à quoi servira la vertu ? » Les sociétés de l’avenir, organisées comme des mécaniques, n’auront plus besoin d’âme."
+            }
+          ],
+          "exemple": "Les indicateurs d’éducation et de santé d’une population peuvent être bons sans que l’individu soit heureux.",
+          "defs": []
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "bonheur-se-mesure",
+  "titre": "Le bonheur de l’humanité se mesure-t-il ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [
+    "Orwell, 1984",
+    "Huxley, Le Meilleur des mondes",
+    "Terry Gilliam, Brazil"
+  ],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "On peut mesurer le bonheur, si l’on entend par là déterminer ce que tous les hommes désirent naturellement, et un genre de vie où les plaisirs l’emportent en nombre sur les souffrances : c’est l’individu qui est la mesure du bonheur",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le bonheur comme fin recherchée par tous les hommes",
+          "idee": "Si le bonheur existe, il est légitime de le déterminer avec précision pour ne pas le confondre avec son contraire. Une hiérarchie subordonne les fins relatives à la fin suprême, ce qui suppose une échelle pour évaluer les moyens. Le bonheur se définit objectivement (but de tous) et subjectivement (vie active selon la vertu) : il peut et doit avoir une mesure.",
+          "refs": [
+            {
+              "auteur": "Aristote",
+              "oeuvre": "Éthique à Nicomaque, I",
+              "these": "« Le bien parfait, ou absolu, est celui qu’on préfère toujours pour lui-même, et jamais en vue d’aucun autre. » Nous désirons la considération, la volupté ou le mérite pour eux-mêmes, mais aussi en vue du bonheur ; personne ne recherche le bonheur en vue d’autre chose."
+            }
+          ],
+          "exemple": "La richesse, désirée parce qu’elle donne l’indépendance : est-elle une fin absolue à laquelle tout sacrifier ?",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "La mesure du bonheur : une vie sans souffrance",
+          "idee": "Il suffirait d’interroger les hommes : une vie heureuse abonde en plaisirs et compte le moins de souffrances. Chacun peut vérifier s’il est plus heureux aujourd’hui qu’hier. La mesure du bonheur serait la possibilité de jouir de la vie grâce au luxe et à la satisfaction des désirs, rendue possible par l’industrie et le commerce international, contre l’illusion d’un âge d’or qui n’était qu’un âge de rareté.",
+          "refs": [
+            {
+              "auteur": "Voltaire",
+              "oeuvre": "Le Mondain",
+              "these": "« J’aime le luxe, et même la mollesse, / Tous les plaisirs, les arts de toute espèce » ; « O le bon temps que ce siècle de fer ! / Le superflu, chose très nécessaire, / A réuni l’un et l’autre hémisphère » ; « Le paradis terrestre est où je suis »."
+            }
+          ],
+          "exemple": "Le commerce international qui réunit « l’un et l’autre hémisphère ».",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Comment concilier l’universalité du désir de bonheur et la pluralité des moyens (gloire, plaisirs raffinés, contemplation) ? Si le bonheur est l’augmentation de sa puissance, il n’est pas partageable ; s’il consiste en plaisirs raffinés, seuls quelques-uns seront heureux. La relativité des goûts semble rendre illusoire une mesure unique ; or des mesures plurielles sans rapport entre elles ne seraient plus des mesures.",
+          "refs": [
+            {
+              "auteur": "Platon",
+              "oeuvre": "Gorgias (discours de Calliclès)",
+              "these": "Pour vivre comme il faut, il faut laisser aller ses passions, si grandes soient-elles, et les assouvir avec courage et intelligence. La masse, incapable de vivre ainsi, blâme le dérèglement et fait l’éloge de la tempérance et de la justice par manque de courage : elle réduit en esclaves les natures plus fortes."
+            }
+          ],
+          "exemple": "Le bonheur des puissants opposé à celui de la « multitude envieuse ».",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "La mesure du bonheur n’est pas une évaluation grossière du bien-être de chacun, mais un état de la société produit par un calcul précis des plaisirs et des souffrances d’une population : le critère est objectif",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La mesure quantitative du bonheur",
+          "idee": "Il faut passer de l’estimation au calcul. Le tout n’est pas la somme des parties : on ne peut généraliser à tous ce qui vaut d’un seul. Mesurer, c’est ramener une multiplicité à une unité ; on ne se contente pas de saisir les moments de bonheur, on les provoque. Celui qui trouve le bonheur par un calcul précis peut servir de mesure, de modèle, puisque le bonheur est dans la mesure.",
+          "refs": [
+            {
+              "auteur": "Épicure",
+              "oeuvre": "Lettre à Ménécée",
+              "these": "Parmi les désirs, les uns sont naturels, les autres vains ; parmi les naturels, certains sont nécessaires (au bonheur, à la santé du corps, à la vie). « Une étude rigoureuse des désirs permet de rapporter tout choix et tout refus à la santé du corps et à l’absence de trouble dans l’âme. » « Le plaisir est principe et fin de la vie bienheureuse. »"
+            }
+          ],
+          "exemple": "Accepter la souffrance d’une opération en vue d’un plaisir plus grand.",
+          "defs": [
+            {
+              "terme": "Ataraxie / aponie",
+              "def": "Absence de trouble dans l’âme et absence de douleur dans le corps : la fin de la vie heureuse selon Épicure."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le calcul scientifique pour la vie des hommes en société",
+          "idee": "Le modèle individuel du calcul des plaisirs et des peines se transpose à la société. Le législateur ne fait pas le bonheur des individus un par un : il restreint la souffrance du plus grand nombre par des moyens appropriés. Il ne s’agit pas de rendre tous les hommes heureux, mais de fixer un seuil de tolérance au-delà duquel une décision serait insupportable.",
+          "refs": [
+            {
+              "auteur": "John Stuart Mill",
+              "oeuvre": "L’Utilitarisme",
+              "these": "La fin dernière est « une existence aussi exempte que possible de douleurs, aussi riche que possible en jouissances », du double point de vue de la quantité et de la qualité ; la pierre de touche de la qualité est la préférence de ceux qui ont l’expérience des deux plaisirs. L’utilitarisme vise « le plus grand bonheur total et général »."
+            },
+            {
+              "auteur": "Jeremy Bentham",
+              "oeuvre": "Introduction aux principes de morale et de législation",
+              "these": "Critères de mesure du plaisir et de la peine : intensité, durée, certitude, proximité, fécondité (probabilité d’être suivi de sensations de même espèce), pureté (probabilité de ne pas être suivi de sensations contraires), portée (nombre de personnes affectées)."
+            }
+          ],
+          "exemple": "Les impôts sur les riches financent l’assainissement et une politique de santé publique qui soulagent les classes populaires.",
+          "defs": [
+            {
+              "terme": "Utilitarisme",
+              "def": "Doctrine morale et politique qui juge les actions par leurs conséquences sur le plus grand bonheur du plus grand nombre."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "1° Le calcul suppose des unités homogènes : une baisse de la mortalité infantile équivaut-elle à une hausse du bonheur ? L’absence de souffrance est-elle un plaisir positif ? 2° Faut-il mesurer le positif ou le négatif ? Quand le contraste n’est plus entre peine et plaisir, l’expérience vécue du plaisir diminue. Le bonheur d’une société ne peut-il léser des individus ? 3° Peut-on induire le bonheur d’un homme de celui du plus grand nombre ? Une opposition irréductible peut subsister entre bonheur collectif et malheur individuel.",
+          "refs": [
+            {
+              "auteur": "Baudelaire",
+              "oeuvre": "Curiosités esthétiques (Exposition universelle de 1855)",
+              "these": "L’idée de progrès est un « fanal obscur » qui « jette des ténèbres sur tous les objets de la connaissance » et décharge chacun de son devoir. Le bon Français de l’estaminet croit que le progrès, c’est « la vapeur, l’électricité et l’éclairage au gaz » : il confond l’ordre matériel et l’ordre spirituel."
+            }
+          ],
+          "exemple": "Ne pas perdre un enfant est l’absence d’une souffrance : est-ce pour autant un plaisir positif ?",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Planifier collectivement le bonheur de l’humanité, ce serait rendre une population heureuse malgré elle, ce qui est inacceptable",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Le bonheur de l’humanité dans les utopies",
+          "idee": "Seules les utopies réalisent un bonheur total, où les individus ne désirent rien de plus que ce qu’ils sont et ont : tout y est mesurable et décrété (habits, nourriture, religion, divertissement). Mais rendre les gens heureux malgré eux cumule deux inconvénients : déterminer a priori le genre de vie préférable pour chacun, avant même sa naissance, et organiser la vie selon des critères qu’il doit approuver et non choisir.",
+          "refs": [
+            {
+              "auteur": "Thomas More",
+              "oeuvre": "L’Utopie",
+              "these": "Pour que tous soient heureux, il faut empêcher la naissance des conflits : supprimer l’argent, organiser précisément la vie des individus, programmer le développement de leurs potentialités spirituelles et corporelles."
+            }
+          ],
+          "exemple": "Orwell (1984), Huxley (Le Meilleur des mondes), Terry Gilliam (Brazil).",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "Ne pas mesurer le bonheur, mais les conditions du bonheur",
+          "idee": "Ce qui est calculable, ce n’est pas la fin que chacun doit réaliser, mais la mise à disposition des moyens de son bonheur, quel que soit l’usage qui en est fait. Dans le cadre de l’État-providence et des droits de l’homme, on parle d’un droit au bonheur. Le paternalisme d’État est un despotisme : personne ne peut centraliser toutes les demandes ni rendre commensurables toutes les vies heureuses.",
+          "refs": [
+            {
+              "auteur": "Kant",
+              "oeuvre": "Théorie et pratique",
+              "these": "« Personne ne peut me conduire à être heureux à sa manière » ; chacun peut chercher son bonheur comme il l’entend, sans nuire à la liberté d’autrui. Un gouvernement paternaliste, qui traite les sujets comme des enfants mineurs, « est le plus grand despotisme qu’on puisse concevoir »."
+            }
+          ],
+          "exemple": "Les sujets d’un gouvernement paternaliste, réduits à attendre du chef de l’État la manière dont ils doivent être heureux.",
+          "defs": [
+            {
+              "terme": "Paternalisme",
+              "def": "Gouvernement qui prétend faire le bonheur des sujets à leur place, comme un père pour ses enfants."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Toute mesure est une souffrance",
+          "idee": "Même si les hommes s’accordaient sur des normes du bonheur, accepteraient-ils de bon gré le règne de la mesure ? La société exige, au nom du principe de réalité, que l’on soit mesuré dans la satisfaction de ses désirs : ce n’est qu’en lui volant du temps qu’on espère vivre intensément. On peut mesurer le malheur de l’individu aux moyens par lesquels il tente d’échapper à sa condition : drogue, sublimations, névroses.",
+          "refs": [
+            {
+              "auteur": "Freud",
+              "oeuvre": "Malaise dans la civilisation",
+              "these": "Le bonheur « résulte d’une satisfaction plutôt soudaine de besoins ayant atteint une haute tension » et n’est possible que sous forme épisodique ; « seul le contraste est capable de nous dispenser une jouissance intense ». La souffrance menace de trois côtés : le corps, le monde extérieur et les rapports avec les autres hommes."
+            }
+          ],
+          "exemple": "La drogue, les sublimations, les névroses comme compensations de la souffrance.",
+          "defs": []
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "on-devient-humain",
+  "titre": "On ne naît pas comme être humain, on le devient",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [
+    "Nietzsche, Le Gai Savoir, III, § 270 : « Que dit ta conscience ? — Tu dois devenir celui que tu es » (formule reprise de Pindare, IIe Pythique, v. 72)"
+  ],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Tout devenir est le devenir de quelque chose qui est déjà, mais l’être humain n’est rien à la naissance : son identité est indéterminée, il doit parvenir à son humanité",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’individualisation humaine par la variation",
+          "idee": "Si l’individu était ce qu’il est dès sa naissance, son identité serait fixée une fois pour toutes, indépendamment de ses choix. Or aucun être humain n’est identique à soi-même au cours de sa vie. Il n’y a pas de « caractère universel », de patron dont les hommes seraient des variations : chacun réalise son humanité par une individualité propre, par ce qui le fait varier en lui-même et par rapport aux autres.",
+          "refs": [
+            {
+              "auteur": "Montaigne",
+              "oeuvre": "Essais, II, 1, « De l’inconstance de nos actions »",
+              "these": "Nos actions « se contredisent de telle façon qu’il semble impossible qu’elles fassent partie du même fonds » ; l’irrésolution est le plus courant des défauts. Les auteurs choisissent « un caractère universel » et y voient de la dissimulation dès que les actes n’y entrent pas : Auguste leur a échappé par la variété de ses attitudes."
+            }
+          ],
+          "exemple": "Marius, tantôt fils de Mars, tantôt fils de Vénus ; Néron, « symbole de la cruauté », pleurant quand on lui fit signer la sentence d’un condamné à mort.",
+          "defs": [
+            {
+              "terme": "Inconstance",
+              "def": "Variation permanente des actions et des opinions d’un même homme."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le devenir humain et la liberté",
+          "idee": "La naissance n’est que le commencement d’un être encore virtuel : il faut du temps pour s’affirmer et découvrir son humanité aux autres et à soi. Le point de vue objectivant, qui définit l’homme par des caractères extérieurs, le naturalise : le propre de l’homme est de se poser dans l’existence par sa liberté. Son individualité est identique à la série des actes et des choix par lesquels il est devenu ce qu’il est.",
+          "refs": [
+            {
+              "auteur": "Sartre",
+              "oeuvre": "L’Être et le néant",
+              "these": "L’homme, pour-soi, est « l’être qui est ce qu’il n’est pas et qui n’est pas ce qu’il est » : à distance de l’être extérieur et de son propre être, il n’a pas d’identité en soi dont son existence serait la pâle copie."
+            },
+            {
+              "auteur": "Simone de Beauvoir",
+              "oeuvre": "Le Deuxième Sexe",
+              "these": "« On ne naît pas femme : on le devient. Aucun destin biologique, psychique, économique ne définit la figure que revêt au sein de la société la femelle humaine. » Filles et garçons appréhendent d’abord l’univers de la même manière ; c’est la médiation d’autrui et de la civilisation qui constitue le « féminin »."
+            }
+          ],
+          "exemple": "Le drame de la naissance et celui du sevrage se déroulent de la même manière pour les nourrissons des deux sexes.",
+          "defs": [
+            {
+              "terme": "Pour-soi",
+              "def": "Chez Sartre, la conscience, toujours à distance d’elle-même, par opposition à l’en-soi des choses."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Tant que César n’est pas mort, il peut changer le cours de sa vie et renoncer à son ambition. Mais spéculer ainsi suppose qu’il aurait pu être autre qu’il est : peut-être ne pouvait-il que franchir le Rubicon. Si l’identité était prédéterminée, le devenir ne serait que le déploiement d’une identité antérieure. Ne pas pouvoir penser l’identité de l’individu ne prouve pas qu’elle n’existe pas déjà.",
+          "refs": [
+            {
+              "auteur": "Histoire romaine",
+              "oeuvre": "",
+              "these": "Jules César franchit le Rubicon en janvier 49 av. J.-C. et est assassiné par Brutus aux ides de mars."
+            }
+          ],
+          "exemple": "César aurait-il pu se retirer de la scène du pouvoir sans menacer la République ?",
+          "defs": [
+            {
+              "terme": "Évolution",
+              "def": "Au sens prédarwinien, déploiement de ce qui existe déjà ; au sens darwinien, sélection inter et intraspécifique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Croire que l’être humain crée son identité par un devenir spontané séduit ceux qui se croient maîtres de leur condition : ni l’homme ni l’humanité ne peuvent se créer absolument",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "L’autocréation de soi est impossible",
+          "idee": "Aucun être ne se crée lui-même (« rien ne naît de rien »). L’existentialisme fait comme si l’on pouvait se donner une identité, la liberté n’étant limitée que par elle-même ; la théorie queer pousse l’idée à son terme : aucune identité sexuelle n’est assignable a priori, l’individu se définit par auto-identification. Cette thèse nie l’être donné, la contingence de l’existence par laquelle l’individu découvre qui il est : nul n’est son origine, et nul n’est un « salaud » parce qu’il aime ce qu’il est.",
+          "refs": [
+            {
+              "auteur": "Lucrèce",
+              "oeuvre": "De la nature",
+              "these": "Ex nihilo nihil, in nihilum nil posse reverti : rien ne naît de rien, rien ne retourne au néant."
+            },
+            {
+              "auteur": "Descartes",
+              "oeuvre": "Méditations métaphysiques, III",
+              "these": "Le cogito saisit son existence actuelle, mais penser son être n’est pas en être la cause : il n’est pas capable de se donner l’être par lui-même."
+            }
+          ],
+          "exemple": "La théorie queer (Judith Butler) : l’identité civile ne serait qu’une formalité, l’individu adoptant la vie sexuée qui lui plaît.",
+          "defs": [
+            {
+              "terme": "Auto-identification",
+              "def": "Fait de définir soi-même son identité, indépendamment des caractères donnés."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "Le gouvernement des vivants par les morts",
+          "idee": "Dès sa naissance, l’homme appartient à des ensembles de plus en plus vastes, actuels et historiques : il est débiteur de ceux qui vivent avec lui et de ceux qui l’ont précédé. Deux axes : la solidarité actuelle (horizontal) et la continuité des générations (vertical). Devenir humain, ce n’est pas se singulariser, mais reconnaître sa dette envers l’humanité passée et s’inscrire dans son prolongement.",
+          "refs": [
+            {
+              "auteur": "Comte",
+              "oeuvre": "Catéchisme positiviste",
+              "these": "« La vraie sociabilité consiste davantage dans la continuité successive que dans la solidarité actuelle. Les vivants sont toujours, et de plus en plus, gouvernés nécessairement par les morts : telle est la loi fondamentale de l’ordre humain. »"
+            }
+          ],
+          "exemple": "Le capital moral, intellectuel et économique légué par les générations passées, parfois au prix de leurs sacrifices (cf. le solidarisme de Léon Bourgeois).",
+          "defs": [
+            {
+              "terme": "Solidarisme",
+              "def": "Doctrine de Léon Bourgeois : chacun est lié par un quasi-contrat et une dette envers la société et les générations passées."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Si l’identité est donnée à l’origine, l’existence n’est que le déroulement d’une identité déterminée à l’avance. Soit une conception essentialiste, où la liberté n’est que le phénomène de la nécessité ; soit une conception sociologique, où l’individu n’existe pas réellement. Paradoxe de Comte : comment nier l’individu, quand l’Humanité est faite d’individus dont d’autres cerveaux individuels se souviennent ?",
+          "refs": [
+            {
+              "auteur": "Leibniz",
+              "oeuvre": "Discours de métaphysique",
+              "these": "La notion individuelle d’Alexandre contient tous ses prédicats : Dieu y voit qu’il vaincra Darius et Porus et comment il mourra ; « il y a de tout temps dans l’âme d’Alexandre des restes de tout ce qui lui est arrivé, et les marques de tout ce qui lui arrivera »."
+            },
+            {
+              "auteur": "Comte",
+              "oeuvre": "Système de politique positive, conclusion",
+              "these": "« L’homme proprement dit n’est qu’une pure abstraction : il n’y a de réel que l’HUMANITÉ. »"
+            }
+          ],
+          "exemple": "Il y a eu plusieurs rois depuis la création du monde, mais un seul qui soit Alexandre et roi.",
+          "defs": []
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Devenir un être humain, c’est être soi-même et contribuer à réaliser l’humanité en soi et hors de soi par ses échanges avec les autres",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La religion de l’être humain (et non la religion de l’humanité au sens de Comte)",
+          "idee": "La littérature du XXe siècle s’oppose à ce qui empêche l’homme d’être lui-même, sans compromis ni dissimulation : l’individu doit renaître pour être un au sens d’unique. Pour les modernes, l’individu est à la fois infiniment lui-même et représentant de l’humanité, d’où sa valeur sacrée. Mais faut-il devenir humain au sens de l’unique, ou au sens du représentant de l’humanité, au risque de revenir au Grand-Être de Comte ?",
+          "refs": [
+            {
+              "auteur": "Gide",
+              "oeuvre": "Les Nourritures terrestres",
+              "these": "« Familles, je vous hais ! Foyers clos ; portes refermées ; possessions jalouses du bonheur » : le désir d’être soi-même, affranchi des conventions."
+            },
+            {
+              "auteur": "Durkheim",
+              "oeuvre": "« L’individualisme et les intellectuels » (1898)",
+              "these": "L’individu a une valeur sacrée pour les modernes : il est à la fois lui-même et un représentant de l’humanité."
+            }
+          ],
+          "exemple": "La société moderne encourage chacun à devenir soi-même, un agent autonome.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "La tension féconde entre l’individualité et l’humanité",
+          "idee": "Si être homme, c’est être un exemplaire de l’humanité, devenir individu, c’est s’intégrer à la communauté et assumer ses devoirs (thèse solidariste) ; si c’est cultiver sa singularité, l’individualité est une conquête sur ce qui s’y oppose. Il ne s’agit ni de narcissisme ni d’égoïsme, mais de ne plus avoir honte d’être soi en refusant le conformisme : dire non à ce qui nous nie, par amour de la différence en soi et chez les autres.",
+          "refs": [
+            {
+              "auteur": "Georges Palante",
+              "oeuvre": "La Sensibilité individualiste",
+              "these": "« La sensibilité individualiste suppose un vif besoin d’indépendance, de sincérité avec soi et avec autrui » et « un vif sentiment de la barrière qui sépare les moi », souvent aussi, dans la jeunesse, l’enthousiasme pour l’honneur et l’héroïsme que Stendhal appelle « espagnolisme »."
+            }
+          ],
+          "exemple": "L’ami de Stendhal qui lui reprochait : « Vous tendez vos filets trop haut. »",
+          "defs": [
+            {
+              "terme": "Sensibilité individualiste",
+              "def": "Chez Palante, besoin d’indépendance et de sincérité qui résiste au grégarisme."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "L’authenticité en question",
+          "idee": "Notre époque a récupéré la valeur singulière de l’individu jusqu’à en faire un lieu commun. La publicité offre à chacun le miroir où se découvrir dans un produit différent : devenir singulier, c’est choisir parmi des manières d’être proposées par la société marchande, selon son pouvoir d’achat. À l’âge démocratique de l’égalisation des conditions, que signifie devenir une personne singulière quand les possibilités d’être viennent de l’extérieur ? Le droit à la différence suffit-il ?",
+          "refs": [
+            {
+              "auteur": "Nietzsche",
+              "oeuvre": "Le Gai Savoir, III, § 270",
+              "these": "« Que dit ta conscience ? — Tu dois devenir celui que tu es » : une formule que la publicité reprend à son compte pour justifier l’acte d’achat."
+            }
+          ],
+          "exemple": "Le « deviens ce que tu es » repris par le marketing publicitaire pour donner une plus-value à un produit banal.",
+          "defs": [
+            {
+              "terme": "Authenticité",
+              "def": "Fait d’être vraiment soi-même, et non conforme à un modèle extérieur."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "homme-unique",
+  "titre": "Suis-je un homme unique ?",
+  "source": "Corrigé du professeur",
+  "refsPossibles": [],
+  "parties": [
+    {
+      "num": "I",
+      "titre": "Je suis un homme unique, car personne n’est l’être singulier que je suis : j’appartiens à l’humanité, mais je ne suis l’égal de personne",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Je suis un individu absolument déterminé dans sa notion",
+          "idee": "Je ne me distingue pas des autres seulement par des caractères extérieurs (taille, poids), mais par un principe interne qui contient toutes mes déterminations. Le Je est un au sens de ce qui ne se répète pas : il est inconcevable que deux êtres strictement identiques existent dans le même monde. Tout ce qui m’arrive n’est que le développement des prédicats de ma définition ; le monde serait différent si un seul être humain manquait ou était autrement déterminé.",
+          "refs": [
+            {
+              "auteur": "Leibniz",
+              "oeuvre": "Discours de métaphysique",
+              "these": "Selon le principe des indiscernables, corollaire du principe de raison, il n’y a pas deux êtres absolument identiques : Dieu n’aurait aucune raison de les traiter différemment. Dieu voit dans la notion individuelle d’Alexandre « le fondement et la raison de tous les prédicats qui se peuvent dire de lui véritablement »."
+            }
+          ],
+          "exemple": "Faire partie de la même génération, parler la même langue : des points communs qui n’empêchent pas que l’existence de chacun soit unique.",
+          "defs": [
+            {
+              "terme": "Principe des indiscernables",
+              "def": "Il n’existe pas dans le monde deux êtres absolument identiques."
+            },
+            {
+              "terme": "Principe de raison",
+              "def": "Rien n’existe sans une raison suffisante de son existence et de son intelligibilité."
+            }
+          ]
+        },
+        {
+          "num": "§2",
+          "titre": "L’amour naturel de moi-même confirme mon caractère unique",
+          "idee": "Je fais tout pour conserver ma vie : j’ai un rapport privilégié à moi-même, je m’aime avant d’aimer mon semblable ou l’humanité. Nul n’a autant d’importance à mes yeux que moi-même, et rien n’est plus naturel. Même l’ascète le plus sévère ne met pas sa vie en danger : par cet attachement à la vie, il s’affirme encore comme individu unique.",
+          "refs": [
+            {
+              "auteur": "Rousseau",
+              "oeuvre": "Émile, IV",
+              "these": "« L’amour de soi-même est toujours bon, et toujours conforme à l’ordre. Chacun étant chargé spécialement de sa propre conservation, le premier et le plus important de ses soins est et doit être d’y veiller sans cesse. » Passion naturelle, qui ne vient pas de l’imitation des autres, elle s’étend à ceux qui nous secourent."
+            }
+          ],
+          "exemple": "L’ascète qui s’en tient au minimum vital mais se conserve.",
+          "defs": [
+            {
+              "terme": "Amour de soi",
+              "def": "Chez Rousseau, passion naturelle et bonne qui porte chacun à veiller à sa conservation."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "L’amour de soi ne risque-t-il pas de devenir morbide ? Si je suis unique, je ne peux aimer que moi et je deviens indifférent à tout ce qui n’est pas moi, jusqu’à me perdre dans mon image. La tragédie de Narcisse n’est pas un amour malsain de soi, mais l’aveuglement à l’altérité des autres : la relation à soi est grosse d’un rapport à un tiers, le prochain, présence virtuelle de l’humanité, qui m’authentifie dans mon être.",
+          "refs": [
+            {
+              "auteur": "Ovide",
+              "oeuvre": "Métamorphoses, III (Narcisse et Écho)",
+              "these": "La relation se joue à trois : Narcisse, son reflet et la nymphe Écho. Écho, punie par Junon, ne peut que répéter ce qu’elle entend, privée d’image et de parole propre ; Narcisse, puni par Rhamnusie (Némésis), ne voit l’autre que comme une image de soi qu’il ne reconnaît pas. Chacun s’épuise à rejoindre une image ou une voix d’autant plus absentes qu’elles sont proches."
+            }
+          ],
+          "exemple": "L’eau-miroir qui reflète l’image de Narcisse, la voix d’Écho qui répète sa parole.",
+          "defs": [
+            {
+              "terme": "Narcissisme",
+              "def": "Amour excessif de sa propre image ; selon le corrigé, plutôt aveuglement à l’altérité d’autrui."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "titre": "Je ne peux être unique au sens d’une unicité absolue, sans vis-à-vis : en tant qu’homme, j’appartiens au genre humain, et c’est le genre qui est unique, non ses membres",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "Je suis un animal politique",
+          "idee": "Se croire absolument unique, c’est croire qu’on peut s’affranchir des conditions de son existence : l’individu se découvre dans une famille, intégrée dans une société, qui le produisent et le reproduisent. Affirmer mon unicité, ce serait faire de l’effet (l’individu) la cause (le groupe). L’homme ne développe ses facultés qu’en présence des autres : il ne peut être absolument unique.",
+          "refs": [
+            {
+              "auteur": "Aristote",
+              "oeuvre": "Politiques, I, 2",
+              "these": "« La cité fait partie des choses naturelles, et l’homme est un animal politique » ; celui qui est hors cité par nature « est soit un être dégradé soit un être surhumain », « naturellement passionné de guerre, étant comme un pion isolé au jeu de trictrac »."
+            }
+          ],
+          "exemple": "Le pion isolé au jeu de trictrac.",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "Je suis un homme qui appartient à l’humanité",
+          "idee": "Être un homme, ce n’est pas être l’humanité. L’enfant croit que le monde se réduit à sa famille, puis découvre les autres peuples et distingue les hommes particuliers et l’humanité, distinction longtemps ignorée (au nom de prétendues différences naturelles entre maîtres et esclaves). Je ne suis qu’un représentant de l’humanité sans privilège : aucun homme n’est plus homme qu’un autre, même si l’on peut montrer plus ou moins la vertu d’humanité.",
+          "refs": [
+            {
+              "auteur": "Montesquieu",
+              "oeuvre": "Pensées",
+              "these": "« Si je savais une chose utile à ma nation qui fût ruineuse à une autre, je ne la proposerais pas à mon prince, parce que je suis homme avant d’être Français, ou bien parce que je suis nécessairement homme et que je ne suis Français que par hasard. »"
+            }
+          ],
+          "exemple": "L’enfant qui élargit progressivement sa conscience de la famille aux autres peuples et cultures.",
+          "defs": [
+            {
+              "terme": "Humanité (vertu / genre)",
+              "def": "Le genre humain, auquel chacun appartient également, et la vertu d’humanité (compassion), qu’on manifeste plus ou moins."
+            }
+          ]
+        },
+        {
+          "num": "§3",
+          "titre": "Problème",
+          "idee": "Si je ne suis qu’un homme parmi d’autres, suis-je encore moi-même ? Dire « je » ne me rend pas unique, puisque tous les êtres parlants le peuvent. Ma conscience n’est mienne que par abus de langage : elle est l’intériorisation de la morale du troupeau, une uniformisation. Mais n’avoir aucune personnalité, être une personne sans personnalité, est inacceptable.",
+          "refs": [
+            {
+              "auteur": "Nietzsche",
+              "oeuvre": "Le Gai Savoir, § 354 (cité dans le corrigé comme Aurore)",
+              "these": "« La conscience n’est en somme qu’un réseau de communications d’homme à homme » : l’homme, l’animal le plus exposé, avait besoin de ses semblables et devait exprimer sa détresse et se rendre intelligible ; l’homme solitaire et bête de proie aurait pu s’en passer."
+            }
+          ],
+          "exemple": "Dès que je parle, ma personnalité s’efface au profit d’une communication impersonnelle qui nie le singulier.",
+          "defs": [
+            {
+              "terme": "Morale du troupeau",
+              "def": "Chez Nietzsche, pression sociale et morale qui uniformise les individus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "titre": "Mon unicité n’est pas immédiatement donnée : mon humanité se construit en rapport avec les autres, selon le précepte de Pindare (« Puisses-tu devenir qui tu es en l’apprenant »)",
+      "sous": [
+        {
+          "num": "§1",
+          "titre": "La solitude est une impasse",
+          "idee": "On peut être tenté de fuir le troupeau pour se découvrir dans son intégrité. Mais la solitude ne fait pas découvrir son individualité : elle fait éprouver sa précarité, un morne ennui, une agitation stérile, et l’urgence de sortir de soi. Je ne suis un que dans un rapport à la fois de distance et de proximité avec les autres.",
+          "refs": [
+            {
+              "auteur": "Chateaubriand",
+              "oeuvre": "René",
+              "these": "René, qui ne trouve rien ni personne qui lui corresponde, découvre sa solitude totale : « Levez-vous vite, orages désirés, qui devez emporter René dans les espaces d’une autre vie ! »"
+            }
+          ],
+          "exemple": "René marchant à grands pas, « enchanté, tourmenté, et comme possédé par le démon de [son] cœur ».",
+          "defs": []
+        },
+        {
+          "num": "§2",
+          "titre": "La découverte réciproque des individualités",
+          "idee": "Je suis unique par les relations uniques, non imposées, que je noue avec les autres : je découvre mon individualité par contraste. Les autres sont des variations sur un modèle commun qui n’existe pas. Être unique, ce n’est pas l’égoïsme, c’est un style de vie singulier et l’amour des différences : l’être unique cherche l’unique hors de soi, quand le troupeau hait celui qui diffère et veut que le « Nous-on » remplace le je.",
+          "refs": [
+            {
+              "auteur": "Georges Palante",
+              "oeuvre": "La Sensibilité individualiste",
+              "these": "L’individualiste a la haine instinctive de tout unanimisme, contre la « sensibilité chrétienne, humanitaire, solidariste et démocratique [qui] voudrait effacer les distinctions entre les moi ». La société impose « l’unicité par le conformisme, la spontanéité par la discipline […] la confiance en soi et l’orgueil de soi par l’humiliation inséparable de tout dressage social »."
+            }
+          ],
+          "exemple": "La personnalité, les goûts, une manière de sentir, de juger et de penser qui distingue chacun.",
+          "defs": []
+        },
+        {
+          "num": "§3",
+          "titre": "Je suis une personne humaine en devenir",
+          "idee": "Le monde est un théâtre : faut-il regarder l’agitation humaine avec détachement, ou se considérer comme un acteur ? La persona désigne à Rome le masque des comédiens, par lequel résonne la parole. Mon rôle n’est pas fixe : je suis en changement constant, non parce que je suis dans le temps, mais parce que le Je est lui-même transformation de soi. Cette diversité interne me rattache à l’humanité et me rend sensible à la différence des autres.",
+          "refs": [
+            {
+              "auteur": "Montaigne",
+              "oeuvre": "Essais, III, 2, « Du repentir »",
+              "these": "« Je ne peins pas l’être. Je peins le passage : non un passage d’âge en autre […] mais de jour en jour, de minute en minute. » « Si mon âme pouvait prendre pied, je ne m’essaierais pas, je me résoudrais ; elle est toujours en apprentissage et en épreuve. »"
+            }
+          ],
+          "exemple": "Le sage épicurien qui regarde de loin l’agitation humaine, au début du livre II du poème de Lucrèce.",
+          "defs": [
+            {
+              "terme": "Personne",
+              "def": "Du latin persona, le masque de théâtre à travers lequel résonne la voix de l’acteur."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ];
 
@@ -3617,6 +6519,1379 @@ const THESES_COLLES = [
       "âme",
       "vivant",
       "continuité"
+    ]
+  },
+  {
+    "aid": "augustin",
+    "t": "Le temps est dans l’esprit : souvenir, attention, attente",
+    "col": "deviens-homme-que-tu-es/0/0",
+    "o": "Confessions, XI",
+    "c": "Le passé n’est plus, et l’avenir n’est pas encore.",
+    "x": "Le temps est passage sans permanence. Seul l’esprit, qui n’est pas purement temporel, le mesure : le passé est souvenir, le présent attention, l’avenir attente, toujours au présent. Comme la syllabe d’un cantique, « la vie entière de l’homme » est tenue par l’esprit.",
+    "n": [
+      "temps",
+      "esprit",
+      "identité",
+      "mémoire"
+    ]
+  },
+  {
+    "aid": "leibniz",
+    "t": "La substance individuelle contient tout ce qui arrivera à l’individu",
+    "col": "deviens-homme-que-tu-es/0/1",
+    "o": "Discours de métaphysique",
+    "x": "Dieu voit dans la notion individuelle d’Alexandre le fondement de tous ses prédicats : qu’il vaincra Darius et Porus, comment il mourra. La vie n’est que le développement d’une identité substantielle préexistante. Problème : la substance dit ce que je suis (quid), non qui je suis, et prive l’individu de toute initiative.",
+    "n": [
+      "identité",
+      "individu",
+      "Dieu",
+      "liberté"
+    ]
+  },
+  {
+    "aid": "locke",
+    "nom": "Locke",
+    "dates": "1632 – 1704",
+    "courant": "Empirisme",
+    "intro": "L’identité personnelle fondée sur la conscience et la mémoire.",
+    "t": "L’identité personnelle repose sur la conscience et la mémoire",
+    "col": "deviens-homme-que-tu-es/1/0",
+    "o": "Essai philosophique concernant l’entendement humain, II, 27",
+    "x": "Locke distingue l’identité d’une chose, celle du vivant (organisation) et celle de la personne, être pensant qui se considère comme le même en différents temps et lieux par la conscience de ses actions. Approche juridique : je suis la personne qui peut répondre de ses actes. Il pose ainsi les bases de l’ipséité. Limite : les éclipses de la vie mentale (sommeil, évanouissement).",
+    "n": [
+      "identité",
+      "personne",
+      "mémoire",
+      "conscience",
+      "responsabilité"
+    ]
+  },
+  {
+    "aid": "alain",
+    "nom": "Alain",
+    "dates": "1868 – 1951",
+    "courant": "Rationalisme, spiritualisme",
+    "intro": "La personnalité, ce qui surmonte et juge l’humeur, le caractère et le métier.",
+    "t": "La personnalité, « ce qui surmonte et juge toutes ces choses »",
+    "col": "deviens-homme-que-tu-es/1/1",
+    "o": "Éléments de philosophie",
+    "x": "L’individu se forme par étapes : humeur, caractère, fonction sociale, enfin personnalité, conscience morale qui juge les étapes précédentes. Dans le rapport de moi à moi, je m’élève à l’universel. Problème : la personnalité surmonte les étapes sans en être le produit.",
+    "n": [
+      "personne",
+      "individu",
+      "morale",
+      "universel"
+    ]
+  },
+  {
+    "aid": "bergson",
+    "t": "Le moi profond et le moi social",
+    "col": "deviens-homme-que-tu-es/2/1",
+    "o": "Essai sur les données immédiates de la conscience",
+    "x": "La vie du moi profond est une multiplicité qualitative fluide ; le langage et la vie sociale la transforment en multiplicité quantitative d’états distincts : le moi devient extérieur à lui-même. L’intelligence, liée à l’espace, commence cette spatialisation. Devenir soi, c’est retrouver la durée contre l’espace.",
+    "n": [
+      "moi",
+      "société",
+      "langage",
+      "temps",
+      "identité"
+    ]
+  },
+  {
+    "aid": "beauvoir",
+    "t": "« On ne naît pas femme : on le devient »",
+    "col": "deviens-homme-que-tu-es/2/2",
+    "o": "Le Deuxième Sexe",
+    "x": "L’humanité n’est pas une essence immédiatement donnée en chaque individu. On devient ce qu’on est par un projet lucide, une liberté en situation qui s’arrache aux déterminations sociales et à l’identité posée par les autres.",
+    "n": [
+      "liberté",
+      "femme",
+      "genre",
+      "identité",
+      "existence"
+    ]
+  },
+  {
+    "aid": "rousseau",
+    "t": "La perfectibilité, qualité neutre qui distingue l’homme de l’animal",
+    "col": "progres-perfectionnement-indefini/0/1",
+    "o": "Discours sur l’origine et les fondements de l’inégalité",
+    "x": "La faculté de se perfectionner réside dans l’espèce comme dans l’individu ; l’animal est au bout de quelques mois ce qu’il sera toute sa vie. Ce n’est ni l’instinct, ni la raison, ni la liberté, mais la condition qui les rend possibles. L’homme peut perdre ce qu’il a acquis et retomber « plus bas que la bête même » : la perfectibilité produit le pire comme le meilleur.",
+    "n": [
+      "perfectibilité",
+      "animal",
+      "propre de l’homme",
+      "progrès"
+    ]
+  },
+  {
+    "aid": "condorcet",
+    "nom": "Condorcet",
+    "dates": "1743 – 1794",
+    "courant": "Lumières",
+    "intro": "Le progrès indéfini de l’esprit humain.",
+    "t": "Le perfectionnement réel de l’homme",
+    "col": "progres-perfectionnement-indefini/0/2",
+    "o": "Esquisse d’un tableau historique des progrès de l’esprit humain",
+    "c": "Nos espérances sur l’état à venir de l’espèce humaine peuvent se réduire à ces trois points importants : la destruction de l’inégalité entre les nations, les progrès de l’égalité dans un même peuple, enfin le perfectionnement réel de l’homme.",
+    "x": "Dix époques mènent de la réunion des hommes en peuplades aux progrès futurs. Représentation linéaire du progrès, critiquée car elle ignore l’imprévisibilité et les externalités négatives du progrès.",
+    "n": [
+      "progrès",
+      "histoire",
+      "égalité",
+      "perfectibilité"
+    ]
+  },
+  {
+    "aid": "hegel",
+    "t": "Contre le « progrès à l’infini »",
+    "col": "progres-perfectionnement-indefini/1/0",
+    "o": "La Raison dans l’histoire",
+    "x": "La perfectibilité ne donne qu’une croissance quantitative et élimine le qualitatif. Le progrès de l’esprit est négation de soi créatrice de nouveauté, alors que la négation naturelle reproduit l’identique (la graine, la plante, la graine). Un peuple qui change de régime ne revient pas en arrière.",
+    "n": [
+      "progrès",
+      "histoire",
+      "esprit",
+      "nature"
+    ]
+  },
+  {
+    "aid": "valery",
+    "nom": "Paul Valéry",
+    "dates": "1871 – 1945",
+    "courant": "Poésie, essai",
+    "intro": "Contre l’idole du progrès et l’idole de sa malédiction.",
+    "t": "L’idole du Progrès et l’idole de la malédiction du Progrès",
+    "col": "progres-perfectionnement-indefini/2/0",
+    "o": "Propos sur le progrès",
+    "x": "On remplace un lieu commun par un autre. Le progrès fait éclater l’histoire : les hommes passés deviennent des inconnus. Il entre en conflit avec les mœurs et dévalorise les productions présentes au nom de celles du futur.",
+    "n": [
+      "progrès",
+      "histoire",
+      "science"
+    ]
+  },
+  {
+    "aid": "pierre-levy",
+    "nom": "Pierre Lévy",
+    "dates": "né en 1956",
+    "courant": "Philosophie du numérique",
+    "intro": "L’éloge du corps virtuel.",
+    "t": "Le corps contemporain, flamme d’un « hypercorps » technobiologique",
+    "col": "progres-perfectionnement-indefini/2/2",
+    "o": "Qu’est-ce que le virtuel ? (1995)",
+    "c": "Mon corps personnel est l’actualisation d’un énorme hypercorps hybride, social et technobiologique.",
+    "x": "Lévy fait l’éloge de la dissolution du corps dans les réseaux. Mais un corps sans matière, détaché de la terre, est-il encore humain ?",
+    "n": [
+      "corps",
+      "technique",
+      "post-humanité"
+    ]
+  },
+  {
+    "aid": "russell",
+    "nom": "Bertrand Russell",
+    "dates": "1872 – 1970",
+    "courant": "Philosophie analytique",
+    "intro": "Le cauchemar d’une société gouvernée par la science.",
+    "t": "Une société scientifique serait oligarchique",
+    "col": "organiser-scientifiquement/1/0",
+    "o": "L’Esprit scientifique et la science dans le monde moderne",
+    "x": "Si l’on appliquait la science dans tous les domaines, on n’investirait que dans l’utile, on ne choisirait ni son logement, ni sa profession, ni sa reproduction. La classe gouvernante interviendrait dans la vie privée : le prix serait la négation des libertés individuelles.",
+    "n": [
+      "science",
+      "liberté",
+      "politique",
+      "individu"
+    ]
+  },
+  {
+    "aid": "canguilhem",
+    "nom": "Georges Canguilhem",
+    "dates": "1904 – 1995",
+    "courant": "Épistémologie",
+    "intro": "Distingue la science et l’idéologie scientifique.",
+    "t": "L’idéologie scientifique",
+    "col": "organiser-scientifiquement/1/1",
+    "o": "Idéologie et rationalité dans l’histoire des sciences de la vie",
+    "c": "Les idéologies scientifiques seraient plutôt des idéologies de philosophes, des discours à prétention scientifique tenus par des hommes qui ne sont, en la matière, que des scientifiques présomptifs et présomptueux.",
+    "x": "L’idéologie de scientifique est une réflexion de la science sur sa place ; l’idéologie scientifique mime la science en méconnaissant ses exigences. Exemple : le lyssenkisme, utilisé par Staline.",
+    "n": [
+      "science",
+      "idéologie",
+      "politique"
+    ]
+  },
+  {
+    "aid": "salomon",
+    "nom": "Jean-Jacques Salomon",
+    "dates": "1929 – 2008",
+    "courant": "Sociologie des sciences",
+    "intro": "Les savants dépendent du pouvoir qui les finance.",
+    "t": "La vérité pour le savant, l’utilité pour le politique",
+    "col": "organiser-scientifiquement/2/0",
+    "o": "Les Scientifiques entre savoir et pouvoir",
+    "c": "L’idéal du scientifique renvoie à la vérité, non à l’utilité ; et le pouvoir politique ne s’intéresse à la vérité qu’en fonction de l’utilité.",
+    "x": "C’est surtout pour la guerre que les politiques ont promu les savants (Lavoisier, la bombe atomique, la course à la Lune). La science peut donc être instrumentalisée malgré les savants.",
+    "n": [
+      "science",
+      "politique",
+      "guerre",
+      "vérité"
+    ]
+  },
+  {
+    "aid": "stengers",
+    "nom": "Isabelle Stengers",
+    "dates": "née en 1949",
+    "courant": "Philosophie des sciences",
+    "intro": "Démoraliser le pouvoir des experts.",
+    "t": "« Démoraliser le pouvoir » : science et démocratie",
+    "col": "organiser-scientifiquement/2/2",
+    "o": "Sciences et pouvoirs. La démocratie face à la technoscience",
+    "x": "La rationalité experte peut s’opposer à la volonté de la majorité. Faire taire des questions au nom de la science court-circuite la démocratie et la mise en risque qui fait la fiabilité du savoir. Rationalité et démocratie progressent quand se constitue un collectif de citoyens jusque-là jugés incapables de faire valoir leurs intérêts.",
+    "n": [
+      "science",
+      "démocratie",
+      "politique",
+      "expertise"
+    ]
+  },
+  {
+    "aid": "weber",
+    "nom": "Max Weber",
+    "dates": "1864 – 1920",
+    "courant": "Sociologie",
+    "intro": "Les formes de la domination.",
+    "t": "Les trois types de domination",
+    "col": "organiser-scientifiquement/0/2",
+    "o": "Économie et société",
+    "x": "Domination traditionnelle (coutumes), charismatique (dons) et légale-rationnelle (lois). Le pouvoir sur les hommes suppose le consentement, à la différence de la maîtrise de la nature.",
+    "n": [
+      "politique",
+      "domination",
+      "pouvoir"
+    ]
+  },
+  {
+    "aid": "erasme",
+    "nom": "Érasme",
+    "dates": "v. 1467 – 1536",
+    "courant": "Humanisme de la Renaissance",
+    "intro": "On ne naît pas homme, on le devient.",
+    "t": "« On ne naît pas homme, on le devient »",
+    "col": "nier-sa-nature/1/0",
+    "o": "De pueris instituendis",
+    "x": "Nul n’est homme immédiatement : laissé à sa nature, même l’enfant le plus doué ne s’élèverait pas seul à l’humanité. L’éducation ne détruit pas la nature, elle l’oriente par un savoir-être et des savoir-faire.",
+    "n": [
+      "éducation",
+      "nature",
+      "enfance",
+      "humanité"
+    ]
+  },
+  {
+    "aid": "hegel",
+    "t": "L’école, sphère médiane entre la famille et le monde",
+    "col": "nier-sa-nature/1/0",
+    "o": "Textes pédagogiques",
+    "c": "L’école est la sphère médiane qui fait passer l’homme du cercle de la famille dans le monde.",
+    "x": "Dans la famille, l’enfant obéit par amour ; à l’école, il agit selon le devoir et la loi, cesse de valoir par sa personne immédiate et vaut par ce qu’il fait. Il apprend à tenir compte d’autrui : il s’élève du particulier à l’universel.",
+    "n": [
+      "éducation",
+      "universel",
+      "enfance",
+      "autrui"
+    ]
+  },
+  {
+    "aid": "rabelais",
+    "nom": "Rabelais",
+    "dates": "v. 1494 – 1553",
+    "courant": "Humanisme de la Renaissance",
+    "intro": "Socrate, Silène laid au-dehors et divin au-dedans.",
+    "t": "Socrate comme les Silènes",
+    "col": "nier-sa-nature/0/2",
+    "o": "Gargantua, Prologue",
+    "x": "Les Silènes sont des boîtes peintes de figures risibles qui contiennent de fines drogues : Socrate, laid et ridicule, cache une intelligence plus qu’humaine. La singularité de l’individu (sa laideur) n’est pas contenue dans la définition de la nature humaine.",
+    "n": [
+      "individu",
+      "corps",
+      "singularité"
+    ]
+  },
+  {
+    "aid": "anders",
+    "nom": "Günther Anders",
+    "dates": "1902 – 1992",
+    "courant": "Philosophie de la technique",
+    "intro": "La honte prométhéenne de l’homme devant ses machines.",
+    "t": "La honte prométhéenne",
+    "col": "nier-sa-nature/2/2",
+    "o": "L’Obsolescence de l’homme",
+    "c": "La honte qui s’empare de l’homme devant l’humiliante qualité des choses qu’il a lui-même fabriquées.",
+    "x": "L’homme a honte d’être né et non fabriqué. Face au transhumanisme, rester humain serait peut-être avoir honte de cette honte.",
+    "n": [
+      "technique",
+      "post-humanité",
+      "nature",
+      "condition humaine"
+    ]
+  },
+  {
+    "aid": "fenelon",
+    "nom": "Fénelon",
+    "dates": "1651 – 1715",
+    "courant": "Christianisme, critique de l’absolutisme",
+    "intro": "La critique des guerres de gloire au nom de l’humanité.",
+    "t": "La guerre de gloire ruine le peuple",
+    "col": "guerre-maladie/0/0",
+    "o": "Lettre à Louis XIV",
+    "c": "La France entière n’est plus qu’un grand hôpital désolé et sans provision.",
+    "x": "Les guerres de Louis XIV contredisent l’Évangile et la bonne politique : terres abandonnées, commerce anéanti, peuple qui meurt de faim pour de vaines conquêtes. Fénelon en appelle à l’humanité du roi : le bonheur des peuples vaut mieux que la gloire.",
+    "n": [
+      "guerre",
+      "politique",
+      "bonheur",
+      "humanité"
+    ]
+  },
+  {
+    "aid": "tite-live",
+    "nom": "Tite-Live",
+    "dates": "59 av. J.-C. – 17 apr. J.-C.",
+    "courant": "Histoire romaine",
+    "intro": "L’apologue des membres et de l’estomac.",
+    "t": "L’apologue de Menenius Agrippa : les membres et l’estomac",
+    "col": "guerre-maladie/0/1",
+    "o": "Histoire romaine, II",
+    "x": "Les membres, révoltés contre l’estomac qu’ils croient oisif, refusent de le nourrir et tombent eux-mêmes en langueur. Le corps politique ne vit que par la coopération de ses parties : la guerre civile est une maladie intestine.",
+    "n": [
+      "guerre",
+      "société",
+      "corps",
+      "politique"
+    ]
+  },
+  {
+    "aid": "thomas-aquin",
+    "nom": "Thomas d’Aquin",
+    "dates": "1225 – 1274",
+    "courant": "Scolastique",
+    "intro": "Les conditions de la guerre juste.",
+    "t": "Les trois conditions de la guerre juste",
+    "col": "guerre-maladie/1/0",
+    "o": "Somme théologique",
+    "x": "Autorité légitime du prince agissant pour le bien public, cause juste, intention droite. La guerre juste n’est pas un bien, mais il est meilleur de la faire pour éviter une injustice.",
+    "n": [
+      "guerre",
+      "justice",
+      "morale",
+      "politique"
+    ]
+  },
+  {
+    "aid": "hegel",
+    "t": "La guerre, manifestation de la souveraineté des États",
+    "col": "guerre-maladie/1/1",
+    "o": "Principes de la philosophie du droit, § 333-334",
+    "x": "Contre la paix perpétuelle kantienne : les États souverains restent dans l’état de nature les uns envers les autres, et leurs conflits ne peuvent être tranchés que par la guerre. On peut rendre la guerre moins inhumaine, non y renoncer. « Les peuples heureux n’ont pas d’histoire. »",
+    "n": [
+      "guerre",
+      "État",
+      "histoire",
+      "paix"
+    ]
+  },
+  {
+    "aid": "clausewitz",
+    "nom": "Clausewitz",
+    "dates": "1780 – 1831",
+    "courant": "Théorie de la guerre",
+    "intro": "La guerre, continuation de la politique.",
+    "t": "« La guerre est la continuation de la politique par d’autres moyens »",
+    "col": "guerre-maladie/1/2",
+    "o": "De la guerre",
+    "c": "La guerre est la continuation de la politique par d’autres moyens.",
+    "x": "La guerre n’est pas une fin mais un moyen au service d’une finalité politique : une guerre gagnée sans les moyens de faire la paix est une catastrophe (Irak). Mais l’arme nucléaire rend cette subordination problématique.",
+    "n": [
+      "guerre",
+      "politique",
+      "paix"
+    ]
+  },
+  {
+    "aid": "aron",
+    "t": "« Paix impossible, guerre improbable »",
+    "col": "guerre-maladie/2/0",
+    "o": "Le Grand Schisme",
+    "x": "Formule de la guerre froide : la paix est impossible du fait des oppositions idéologiques, la guerre improbable du fait de l’arme nucléaire, dont l’emploi signifierait l’autodestruction.",
+    "n": [
+      "guerre",
+      "paix",
+      "politique"
+    ]
+  },
+  {
+    "aid": "kagan",
+    "nom": "Robert Kagan",
+    "dates": "né en 1958",
+    "courant": "Réalisme politique",
+    "intro": "La puissance et la faiblesse : les limites de l’idéalisme juridique.",
+    "t": "Les limites de l’idéalisme juridique",
+    "col": "guerre-maladie/2/1",
+    "o": "La Puissance et la Faiblesse",
+    "x": "Le fort impose sa vision de la justice. Une application trop rigide du droit international peut entraver la poursuite de la justice (le Kosovo) : l’idéalisme qui ignore le réalisme peut produire de l’injustice au nom de la justice.",
+    "n": [
+      "guerre",
+      "droit",
+      "justice",
+      "politique"
+    ]
+  },
+  {
+    "aid": "habermas",
+    "t": "L’histoire n’est pas un abattoir : la primauté des normes reconnues",
+    "col": "guerre-maladie/2/2",
+    "o": "Entretien au Grand Continent",
+    "c": "L’idée que l’histoire du monde serait un abattoir n’est pas un fait fondé dans la nature humaine.",
+    "x": "Contre Weber, les normes juridiques peuvent l’emporter sur les valeurs particulières si leur validité repose sur une reconnaissance générale, fondée sur de bonnes raisons. L’ordre de l’ONU, reconnu par 193 États, en est un contre-exemple ; reste à savoir si l’on domestiquera le bellicisme des grandes puissances.",
+    "n": [
+      "guerre",
+      "droit",
+      "droits de l’homme",
+      "universel"
+    ]
+  },
+  {
+    "aid": "rabelais",
+    "t": "Connaître « l’autre monde qu’est l’homme »",
+    "col": "homme-objet-etude/0/0",
+    "o": "Pantagruel, chap. 8",
+    "x": "La lettre de Gargantua à Pantagruel est le programme de l’humanisme : langues anciennes, arts libéraux, droit, médecine et dissections pour connaître « l’autre monde qu’est l’homme ». Tout le savoir encyclopédique est au service de l’étude de l’homme.",
+    "n": [
+      "humanisme",
+      "éducation",
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "aid": "changeux",
+    "nom": "Jean-Pierre Changeux",
+    "dates": "né en 1936",
+    "courant": "Neurobiologie",
+    "intro": "L’homme neuronal : un matérialisme cognitif.",
+    "t": "L’homme neuronal",
+    "col": "homme-objet-etude/0/1",
+    "o": "L’Homme neuronal ; L’Homme de vérité",
+    "x": "La pensée se réduit au fonctionnement des neurones, et la connaissance du cerveau favoriserait la tolérance. Objection : localiser l’activité cérébrale ne dit rien de son contenu, ni de la pluralité des cultures et des religions.",
+    "n": [
+      "science",
+      "corps",
+      "esprit",
+      "sciences humaines"
+    ]
+  },
+  {
+    "aid": "spinoza",
+    "t": "L’homme n’est pas « un empire dans un empire »",
+    "col": "homme-objet-etude/0/2",
+    "o": "Éthique, III, Préface",
+    "x": "On croit que l’homme perturbe l’ordre de la nature et dispose d’une puissance absolue sur ses actions. Spinoza veut traiter les actions humaines comme des lignes, des plans et des corps : la liberté comme libre arbitre est une fiction.",
+    "n": [
+      "nature",
+      "liberté",
+      "déterminisme",
+      "passions"
+    ]
+  },
+  {
+    "aid": "comte",
+    "t": "Contre l’introspection : l’esprit ne peut s’observer lui-même",
+    "col": "homme-objet-etude/1/0",
+    "o": "Cours de philosophie positive, 1re leçon",
+    "c": "L’individu pensant ne saurait se partager en deux, dont l’un raisonnerait, tandis que l’autre regarderait raisonner.",
+    "x": "L’esprit observe tous les phénomènes sauf les siens. La passion est incompatible avec l’observation, et l’auto-analyse ne permet pas de passer du singulier à l’universel : il faut observer l’homme du dehors.",
+    "n": [
+      "méthode",
+      "sciences humaines",
+      "conscience",
+      "connaissance"
+    ]
+  },
+  {
+    "aid": "quetelet",
+    "nom": "Adolphe Quetelet",
+    "dates": "1796 – 1874",
+    "courant": "Statistique",
+    "intro": "L’homme moyen, fiction statistique.",
+    "t": "L’homme moyen",
+    "col": "homme-objet-etude/2/0",
+    "o": "Physique sociale (1835)",
+    "x": "On ne comprend l’humanité qu’à partir de la population : le calcul des probabilités produit un homme moyen, fiction épistémologique qui permet de prévoir les comportements sans hypothèse sur la nature humaine. Mais le déterminisme statistique n’abolit pas l’initiative humaine.",
+    "n": [
+      "sciences humaines",
+      "méthode",
+      "individu",
+      "société"
+    ]
+  },
+  {
+    "aid": "kant",
+    "t": "Les statistiques et le dessein de la nature",
+    "col": "homme-objet-etude/2/1",
+    "o": "Idée d’une histoire universelle, introduction",
+    "x": "Mariages, naissances et décès, qui semblent dépendre du libre vouloir, suivent des lois constantes à l’échelle d’un pays. Le philosophe cherche, dans le cours insensé des choses humaines, un dessein de la nature, comme Kepler et Newton ont trouvé les lois des planètes.",
+    "n": [
+      "histoire",
+      "liberté",
+      "nature",
+      "science"
+    ]
+  },
+  {
+    "aid": "foucault",
+    "t": "« Un visage de sable » : l’homme, invention récente",
+    "col": "homme-objet-etude/2/2",
+    "o": "Les Mots et les Choses",
+    "c": "L’homme est une invention dont l’archéologie de notre pensée montre aisément la date récente. Et peut-être la fin prochaine.",
+    "x": "L’ancien savoir humaniste a été remplacé par ce que les sciences humaines disent de l’homme ; si ces dispositions disparaissaient, l’homme s’effacerait « comme à la limite de la mer un visage de sable ».",
+    "n": [
+      "humanisme",
+      "sciences humaines",
+      "histoire"
+    ]
+  },
+  {
+    "aid": "aristote",
+    "t": "Le bonheur, fin suprême qui se suffit à soi-même",
+    "col": "humanite-faite-bonheur/0/0",
+    "o": "Éthique à Nicomaque, I",
+    "x": "Toutes les fins relatives sont subordonnées au bonheur, voulu pour lui-même. Objectivement, c’est le but de tous ; subjectivement, une vie active selon la vertu. On peut discuter des genres de vie, non du fait que le bonheur est la fin de l’activité humaine.",
+    "n": [
+      "bonheur",
+      "fin",
+      "vertu"
+    ]
+  },
+  {
+    "aid": "voltaire",
+    "t": "Le Mondain : « Le paradis terrestre est où je suis »",
+    "col": "humanite-faite-bonheur/0/1",
+    "o": "Le Mondain",
+    "c": "Le superflu, chose très nécessaire.",
+    "x": "Éloge du luxe, de la mollesse et des plaisirs de la civilisation moderne contre les regrets de l’âge d’or et les prédicateurs de l’austérité. Mais Voltaire présuppose une harmonie entre le désir de bonheur et le monde.",
+    "n": [
+      "bonheur",
+      "luxe",
+      "progrès",
+      "civilisation"
+    ]
+  },
+  {
+    "aid": "freud",
+    "t": "Il n’est pas entré dans le plan de la création que l’homme soit heureux",
+    "col": "humanite-faite-bonheur/1/0",
+    "o": "Malaise dans la civilisation",
+    "x": "Le principe de plaisir fixe le but de la vie, mais l’univers entier s’oppose à son programme : le principe de réalité dresse des obstacles. L’homme cherche à limiter la souffrance venue du corps, d’autrui et du monde (stupéfiants, maladie mentale).",
+    "n": [
+      "bonheur",
+      "désir",
+      "souffrance",
+      "civilisation"
+    ]
+  },
+  {
+    "aid": "more",
+    "nom": "Thomas More",
+    "dates": "1478 – 1535",
+    "courant": "Humanisme de la Renaissance",
+    "intro": "L’Utopie : le bonheur collectif organisé.",
+    "t": "L’Utopie : un bonheur collectif planifié",
+    "col": "humanite-faite-bonheur/1/1",
+    "o": "L’Utopie",
+    "x": "Pour rendre tous les hommes heureux, il faut supprimer l’argent et planifier la vie de chacun. Les Utopiens ramènent toutes leurs actions au plaisir. Mais qu’est-ce qu’un bonheur imposé sans le consentement des individus ?",
+    "n": [
+      "bonheur",
+      "utopie",
+      "société",
+      "politique"
+    ]
+  },
+  {
+    "aid": "cioran",
+    "nom": "Cioran",
+    "dates": "1911 – 1995",
+    "courant": "Pessimisme, essai",
+    "intro": "La critique des utopies.",
+    "t": "L’utopie, hostile à l’anomalie",
+    "col": "humanite-faite-bonheur/1/2",
+    "o": "Histoire et utopie",
+    "c": "On y est astreint à un bonheur fait d’idylles géométriques, d’extases réglementées.",
+    "x": "L’utopie, hostile au difforme et à l’irrégulier, tend à l’homogène, à la répétition et à l’orthodoxie : elle fait du bonheur le produit d’une machine sociale et de l’homme un rouage.",
+    "n": [
+      "utopie",
+      "bonheur",
+      "individu"
+    ]
+  },
+  {
+    "aid": "pascal",
+    "t": "Le divertissement, capacité d’auto-illusion",
+    "col": "humanite-faite-bonheur/2/0",
+    "o": "Pensées",
+    "x": "L’homme prend l’objet de son agitation pour le bonheur afin de ne pas penser à sa misère. La critique du divertissement montre la vacuité des occupations humaines.",
+    "n": [
+      "bonheur",
+      "divertissement",
+      "condition humaine"
+    ]
+  },
+  {
+    "aid": "descartes",
+    "t": "Le contentement de l’esprit ne dépend que de nous",
+    "col": "humanite-faite-bonheur/2/1",
+    "o": "Lettre à Élisabeth, 4 août 1645",
+    "x": "Le bonheur ne dépend pas du rang ou de la richesse mais du bon usage de la raison et de la fermeté de la volonté. Il ne faut pas désirer ce qui est hors de notre pouvoir : maladies et infortunes sont aussi naturelles à l’homme que la santé.",
+    "n": [
+      "bonheur",
+      "raison",
+      "volonté",
+      "désir"
+    ]
+  },
+  {
+    "aid": "gide",
+    "nom": "André Gide",
+    "dates": "1869 – 1951",
+    "courant": "Littérature",
+    "intro": "La ferveur et les nourritures terrestres.",
+    "t": "La ferveur : le bonheur comme accueil",
+    "col": "humanite-faite-bonheur/2/2",
+    "o": "Les Nourritures terrestres",
+    "x": "Remplacer les nourritures célestes par des nourritures terrestres : séparer chaque instant pour en faire une totalité de joie, s’émerveiller devant la diversité de la vie sans chercher à la dominer.",
+    "n": [
+      "bonheur",
+      "désir",
+      "présent"
+    ]
+  },
+  {
+    "aid": "thomas-aquin",
+    "t": "L’homme, image imparfaite de Dieu",
+    "col": "dieu-a-son-image/0/1",
+    "o": "Somme théologique",
+    "x": "Une image ne peut être égale à son modèle sans se confondre avec lui : l’homme, image de Dieu, lui est inférieur, ainsi qu’à l’ange. Place éminente et subordonnée à la fois dans la hiérarchie ontologique.",
+    "n": [
+      "Dieu",
+      "ange",
+      "religion",
+      "échelle des êtres"
+    ]
+  },
+  {
+    "aid": "xenophane",
+    "nom": "Xénophane",
+    "dates": "v. 570 – 475 av. J.-C.",
+    "courant": "Présocratique",
+    "intro": "La critique de l’anthropomorphisme des dieux.",
+    "t": "Si les bœufs avaient des mains, ils feraient des dieux à leur image",
+    "col": "dieu-a-son-image/1/0",
+    "o": "Silles",
+    "c": "Les mortels s’imaginent que les dieux sont engendrés comme eux et qu’ils ont des vêtements, une voix et un corps semblables aux leurs.",
+    "x": "Homère et Hésiode ont prêté aux dieux vols, adultères et tromperies. Xénophane ne nie pas les dieux, mais distingue la forme de la représentation, humaine, et le contenu divin.",
+    "n": [
+      "Dieu",
+      "religion",
+      "anthropocentrisme",
+      "croyance"
+    ]
+  },
+  {
+    "aid": "feuerbach",
+    "nom": "Feuerbach",
+    "dates": "1804 – 1872",
+    "courant": "Matérialisme, critique de la religion",
+    "intro": "Dieu, projection de l’essence humaine.",
+    "t": "Dieu, projection de l’essence humaine",
+    "col": "dieu-a-son-image/1/1",
+    "o": "L’Essence du christianisme",
+    "c": "Telle est la pensée de l’homme, tels ses sentiments, tel son Dieu.",
+    "x": "Les croyants adorent autre chose que ce qu’ils croient : l’homme fini et mortel projette hors de lui l’humanité, l’espèce, sous la forme d’un être supérieur. Dieu est une illusion, mais une divinisation nécessaire de l’espèce.",
+    "n": [
+      "Dieu",
+      "religion",
+      "aliénation",
+      "humanité"
+    ]
+  },
+  {
+    "aid": "erasme",
+    "t": "« L’homme est un dieu pour l’homme »",
+    "col": "dieu-a-son-image/2/2",
+    "o": "Adages",
+    "x": "L’homme est capable du meilleur pour ses semblables et les générations suivantes. Être un dieu en ce sens figuré, ce n’est pas être objet d’un culte, mais incarner des valeurs (Fleming et la pénicilline).",
+    "n": [
+      "humanité",
+      "religion",
+      "altruisme"
+    ]
+  },
+  {
+    "aid": "smith",
+    "t": "Nous nous adressons non à leur humanité, mais à leur égoïsme",
+    "col": "insociable-sociabilite/0/1",
+    "o": "Recherches sur la nature et les causes de la richesse des nations",
+    "c": "Ce n’est pas de la bienveillance du boucher, du marchand de bière et du boulanger, que nous attendons notre dîner, mais bien du soin qu’ils apportent à leurs intérêts.",
+    "x": "L’homme est l’animal qui échange. L’échange transforme la rivalité en concurrence utile et crée des liens plus solides que la philanthropie : l’intérêt du marchand produit la sociabilité.",
+    "n": [
+      "échange",
+      "égoïsme",
+      "société",
+      "économie"
+    ]
+  },
+  {
+    "aid": "hobbes",
+    "nom": "Hobbes",
+    "dates": "1588 – 1679",
+    "courant": "Philosophie politique, matérialisme",
+    "intro": "L’homme n’est pas sociable par nature : il cherche son avantage et sa gloire.",
+    "t": "Les « délices de la société » : railler les absents",
+    "col": "insociable-sociabilite/1/0",
+    "o": "Du citoyen, I",
+    "x": "Les hommes ne sont pas philanthropes par nature : ils ne s’associent qu’en vue de leurs avantages, se plaisent à critiquer les absents et recherchent la gloire au détriment des autres. Un groupe se constitue toujours contre quelqu’un : la sociabilité dissimule une insociabilité latente.",
+    "n": [
+      "société",
+      "égoïsme",
+      "autrui",
+      "conflit"
+    ]
+  },
+  {
+    "aid": "pascal",
+    "t": "La comédie sociale : « nous aimons à être trompés, on nous trompe »",
+    "col": "insociable-sociabilite/1/1",
+    "o": "Pensées",
+    "x": "L’amour-propre hait la vérité sur soi ; chacun la cache aux autres en se rendant agréable. La vie sociale est déguisement, mensonge et hypocrisie : la sociabilité repose sur des motifs antisociaux.",
+    "n": [
+      "société",
+      "amour-propre",
+      "vérité",
+      "autrui"
+    ]
+  },
+  {
+    "aid": "rousseau",
+    "t": "Amour de soi, pitié, amour-propre",
+    "col": "insociable-sociabilite/2/0",
+    "o": "Discours sur l’origine et les fondements de l’inégalité",
+    "x": "L’homme n’est ni sociable ni insociable par nature. La pitié, identification à celui qui souffre, rend possible la relation à l’autre ; dans l’état social, l’amour de soi devient amour-propre, amour de son image aux yeux des autres, source de conflits.",
+    "n": [
+      "pitié",
+      "autrui",
+      "société",
+      "nature"
+    ]
+  },
+  {
+    "aid": "tocqueville",
+    "t": "L’individualisme démocratique",
+    "col": "insociable-sociabilite/2/2",
+    "o": "De la démocratie en Amérique, II, 2, 2",
+    "c": "Non seulement la démocratie fait oublier à chaque homme ses aïeux, mais elle lui cache ses descendants et le sépare de ses contemporains.",
+    "x": "L’égoïsme est un vice du cœur ; l’individualisme naît de l’égalisation des conditions, qui permet à chacun de se suffire et le replie sur soi. Nouvelle insociabilité, qui menace l’esprit civique : il faut des associations.",
+    "n": [
+      "individu",
+      "démocratie",
+      "société",
+      "égalité"
+    ]
+  },
+  {
+    "aid": "thomas-aquin",
+    "t": "L’homme agit par un jugement libre",
+    "col": "liberte-essence-homme/0/0",
+    "o": "Somme théologique, I, q. 83, a. 1",
+    "c": "L’homme est libre : sans quoi conseils, exhortations, préceptes, interdictions, récompenses et châtiments seraient vains.",
+    "x": "La pierre agit sans discernement, la brebis qui fuit le loup par un discernement naturel ; l’homme agit par un jugement de la raison, qui peut faire des choix opposés dans le domaine contingent. La liberté découle de la raison.",
+    "n": [
+      "liberté",
+      "raison",
+      "animal",
+      "jugement"
+    ]
+  },
+  {
+    "aid": "descartes",
+    "t": "La liberté d’indifférence, plus bas degré de la liberté",
+    "col": "liberte-essence-homme/0/1",
+    "o": "Méditations métaphysiques, IV",
+    "x": "L’erreur naît de ce que la volonté infinie dépasse l’entendement fini. Choisir sans raison est le plus bas degré de la liberté humaine ; on est libre en suivant la lumière de la raison. La volonté illimitée traduit sur un mode déficient l’infinité divine.",
+    "n": [
+      "liberté",
+      "volonté",
+      "Dieu",
+      "finitude"
+    ]
+  },
+  {
+    "aid": "descartes",
+    "t": "Le roi et les duellistes : liberté et prescience divine",
+    "col": "liberte-essence-homme/0/2",
+    "o": "Lettre à Élisabeth, janvier 1646",
+    "x": "Un roi qui défend les duels peut faire se rencontrer deux ennemis sans les contraindre à se battre. Ainsi Dieu connaît et veut d’avance nos choix sans nous y contraindre (volonté absolue / volonté relative). Mais l’humanité est-elle alors maîtresse de son destin ?",
+    "n": [
+      "liberté",
+      "Dieu",
+      "déterminisme"
+    ]
+  },
+  {
+    "aid": "spinoza",
+    "t": "La « libre nécessité »",
+    "col": "liberte-essence-homme/1/0",
+    "o": "Lettre à Schuller",
+    "c": "Les hommes ont conscience de leurs appétits et ignorent les causes qui les déterminent.",
+    "x": "La pierre consciente croirait choisir de rouler. Est libre ce qui agit par la seule nécessité de sa nature : l’homme se libère en comprenant les causes qui le font agir (l’alcoolique doit comprendre ce qui le pousse à boire).",
+    "n": [
+      "liberté",
+      "déterminisme",
+      "nature",
+      "connaissance"
+    ]
+  },
+  {
+    "aid": "nietzsche",
+    "t": "Cause et effet, fictions conventionnelles",
+    "col": "liberte-essence-homme/1/1",
+    "o": "Par-delà bien et mal, § 21",
+    "x": "Libre arbitre et déterminisme reposent sur un usage naïf de la causalité. Il y a de la mégalomanie à s’imputer tout ce qui vient du monde et des ancêtres. La liberté est remplacée par la volonté forte, maîtrise hiérarchique des pulsions. Objection : la disparition du lexique de la liberté dissout la dignité.",
+    "n": [
+      "liberté",
+      "volonté",
+      "déterminisme",
+      "pulsion"
+    ]
+  },
+  {
+    "aid": "pic",
+    "t": "L’homme, « œuvre indistinctement imagée »",
+    "col": "liberte-essence-homme/2/0",
+    "o": "De la dignité de l’homme",
+    "x": "L’homme, oublié par Épiméthée et fait à l’image de Dieu, a une nature incomplète : il peut dégénérer en formes bestiales ou se régénérer en formes divines. La liberté est dans sa définition même : il doit achever la création.",
+    "n": [
+      "liberté",
+      "dignité",
+      "perfectibilité",
+      "animal"
+    ]
+  },
+  {
+    "aid": "rousseau",
+    "t": "Contre Grotius : l’homme est libre par nature",
+    "col": "liberte-essence-homme/2/1",
+    "o": "Du contrat social, I, 4",
+    "x": "Aux conventions qui codifient l’esclavage, Rousseau oppose la liberté naturelle : se faire esclave, c’est devenir une chose, ce qui contredit l’essence de l’homme. Tout pouvoir qui limite la liberté doit dès lors se justifier.",
+    "n": [
+      "liberté",
+      "esclavage",
+      "droit",
+      "dignité"
+    ]
+  },
+  {
+    "aid": "sartre",
+    "t": "La liberté comme antiphysis : l’homme n’a pas d’essence",
+    "col": "liberte-essence-homme/2/2",
+    "o": "L’Être et le néant",
+    "x": "Le pour-soi est arrachement permanent à l’en-soi : l’essence de l’homme est de ne pas en avoir, l’humanité est le produit de son activité. Mais comment concilier cette liberté absolue avec la liberté en situation ? La Critique de la raison dialectique en fera une conquête collective.",
+    "n": [
+      "liberté",
+      "existence",
+      "essence",
+      "histoire"
+    ]
+  },
+  {
+    "aid": "ovide",
+    "t": "Le déluge de Deucalion et Pyrrha",
+    "col": "nature-horreur-humanite/0/0",
+    "o": "Métamorphoses, I",
+    "x": "Les dieux anéantissent par un déluge l’humanité criminelle. Le mythe exprime la subordination de l’humanité au cosmos et attribue à la nature, instrument des dieux, une intention punitive.",
+    "n": [
+      "mythe",
+      "nature",
+      "dieux",
+      "origine"
+    ]
+  },
+  {
+    "aid": "lucrece",
+    "t": "La peste d’Athènes : une nature sans finalité",
+    "col": "nature-horreur-humanite/0/1",
+    "o": "De la nature, VI",
+    "x": "D’après Thucydide, Lucrèce décrit la peste sans autre cause que naturelle. L’adaptation n’est pas la finalité : la nature ne veut rien, mais la mort aveugle (« mort immortelle ») montre l’absence d’harmonie entre l’homme et la nature.",
+    "n": [
+      "nature",
+      "finalité",
+      "mort",
+      "maladie"
+    ]
+  },
+  {
+    "aid": "malebranche",
+    "nom": "Malebranche",
+    "dates": "1638 – 1715",
+    "courant": "Cartésianisme, occasionnalisme",
+    "intro": "La nature réglée par les lois générales voulues par Dieu.",
+    "t": "Les lois générales de la nature ne souffrent pas d’exception",
+    "col": "nature-horreur-humanite/1/0",
+    "o": "Traité de la nature et de la grâce",
+    "x": "Tout dans la nature, l’homme compris, est déterminé par les lois générales du mouvement et de l’union de l’âme et du corps, fixées par Dieu. Seul le miracle y fait exception : une hostilité de la nature envers l’homme est inconcevable.",
+    "n": [
+      "nature",
+      "Dieu",
+      "loi",
+      "déterminisme"
+    ]
+  },
+  {
+    "aid": "montaigne",
+    "t": "La leçon des paysans devant la mort",
+    "col": "nature-horreur-humanite/1/1",
+    "o": "Essais, III, 12, « De la physionomie »",
+    "x": "Les paysans acceptent la mort avec courage et silence, sans avoir lu Cicéron : la nature a mis en nous de quoi affronter les grandes épreuves. Il faut suivre ses leçons sur le plaisir et la souffrance.",
+    "n": [
+      "nature",
+      "mort",
+      "sagesse",
+      "stoïcisme"
+    ]
+  },
+  {
+    "aid": "voltaire",
+    "t": "Contre « Tout est bien » : le désastre de Lisbonne",
+    "col": "nature-horreur-humanite/1/2",
+    "o": "Poème sur le désastre de Lisbonne, Préface",
+    "c": "Nous ne sommes donc que des roues qui servent à faire jouer la grande machine.",
+    "x": "L’optimisme métaphysique justifie chaque mal par l’ordre général. Le tremblement de terre de Lisbonne montre qu’on ne peut passer la souffrance par pertes et profits ni se représenter la nature comme un tableau harmonieux.",
+    "n": [
+      "mal",
+      "nature",
+      "Dieu",
+      "souffrance"
+    ]
+  },
+  {
+    "aid": "buffon",
+    "t": "La terreur des premiers hommes devant la nature",
+    "col": "nature-horreur-humanite/2/0",
+    "o": "Les Époques de la nature",
+    "x": "Les premiers hommes, terrifiés par les volcans, imaginaient des fables ; par l’outil, l’humanité a fini par intégrer la nature à son activité. L’horreur a changé de camp, mais la terreur initiale a forcé l’homme à agir.",
+    "n": [
+      "nature",
+      "peur",
+      "technique",
+      "mythe"
+    ]
+  },
+  {
+    "aid": "sartre",
+    "t": "« La nature a horreur de l’homme »",
+    "col": "nature-horreur-humanite/2/1",
+    "o": "Les Mouches",
+    "c": "Car je suis un homme, Jupiter, et chaque homme doit inventer son chemin. La nature a horreur de l’homme.",
+    "x": "Oreste rejette l’ordre des choses de Jupiter : l’humanité n’est pas une espèce naturelle, elle se définit par la négation du donné. La liberté fait de l’homme une écharde dans la chair de la nature.",
+    "n": [
+      "liberté",
+      "nature",
+      "dieux",
+      "existence"
+    ]
+  },
+  {
+    "aid": "hamayon",
+    "nom": "Roberte Hamayon",
+    "dates": "née en 1939",
+    "courant": "Anthropologie",
+    "intro": "Le chamanisme de chasse sibérien.",
+    "t": "Le chamanisme de chasse : négocier avec l’âme des animaux",
+    "col": "science-bonheur/0/0",
+    "o": "La Chasse à l’âme (1990)",
+    "x": "Chez les Évenks de Sibérie, les animaux ont une âme comme les hommes ; les tuer rompt un équilibre que le chamane compense par un échange avec leurs esprits. Le désenchantement de la nature par la science rend cette négociation inutile.",
+    "n": [
+      "animal",
+      "religion",
+      "échange",
+      "nature"
+    ]
+  },
+  {
+    "aid": "kant",
+    "t": "Le bonheur, concept indéterminé",
+    "col": "science-bonheur/0/2",
+    "o": "Fondements de la métaphysique des mœurs, II",
+    "c": "Le concept de bonheur est un concept si indéterminé, que, malgré le désir qu’a tout homme d’arriver à être heureux, personne ne peut jamais dire en termes précis et cohérents ce que véritablement il désire et il veut.",
+    "x": "Le bonheur suppose un maximum de bien-être présent et futur, qui exigerait l’omniscience : richesse, savoir, longue vie, santé peuvent se retourner contre nous. A fortiori, nul ne peut définir le bonheur de l’humanité.",
+    "n": [
+      "bonheur",
+      "raison",
+      "désir",
+      "finitude"
+    ]
+  },
+  {
+    "aid": "russell",
+    "t": "De la connaissance-amour à la connaissance-pouvoir",
+    "col": "science-bonheur/1/0",
+    "o": "L’Esprit scientifique et la science dans le monde moderne",
+    "c": "La science a peu à peu substitué à la connaissance-amour la connaissance-pouvoir.",
+    "x": "L’amant de la nature est devenu son tyran : plus la substitution est complète, plus la science devient « sadique ». Les valeurs humaines sont indépendantes de la science, qui doit rester un moyen.",
+    "n": [
+      "science",
+      "pouvoir",
+      "nature",
+      "technique"
+    ]
+  },
+  {
+    "aid": "rousseau",
+    "t": "Les sciences et les arts corrompent les mœurs",
+    "col": "science-bonheur/1/1",
+    "o": "Discours sur les sciences et les arts (1750)",
+    "c": "La nature a voulu vous préserver de la science, comme une mère arrache une arme dangereuse des mains de son enfant.",
+    "x": "Les sciences et les arts étendent « des guirlandes de fleurs sur les chaînes de fer » des hommes. Chaque science naît d’un vice ; le luxe et l’oisiveté qui les accompagnent dissolvent les mœurs. Le progrès des sciences n’est pas celui des mœurs.",
+    "n": [
+      "science",
+      "morale",
+      "progrès",
+      "luxe"
+    ]
+  },
+  {
+    "aid": "adorno",
+    "nom": "Adorno et Horkheimer",
+    "dates": "1903 – 1969 / 1895 – 1973",
+    "courant": "École de Francfort",
+    "intro": "La critique de la raison instrumentale et de l’industrie culturelle.",
+    "t": "L’industrie culturelle, bonheur frelaté de la société de masse",
+    "col": "science-bonheur/2/0",
+    "o": "La Dialectique de la raison",
+    "x": "La raison qui devait émanciper l’homme de la nature est devenue domination de l’homme. L’industrie culturelle distribue un divertissement standardisé qui fait accepter un monde administré ; même la chanson engagée peut être absorbée.",
+    "n": [
+      "science",
+      "culture",
+      "bonheur",
+      "domination"
+    ]
+  },
+  {
+    "aid": "arendt",
+    "t": "Une société de travailleurs sans travail",
+    "col": "science-bonheur/2/1",
+    "o": "Condition de l’homme moderne, prologue",
+    "x": "L’automatisation va libérer l’humanité du fardeau du travail, mais une société de travailleurs ne sait plus rien des activités plus hautes : « une société de travailleurs sans travail […]. On ne peut rien imaginer de pire. »",
+    "n": [
+      "travail",
+      "technique",
+      "science"
+    ]
+  },
+  {
+    "aid": "flaubert",
+    "nom": "Flaubert",
+    "dates": "1821 – 1880",
+    "courant": "Littérature",
+    "intro": "« À mesure que l’humanité se perfectionne, l’homme se dégrade. »",
+    "t": "« À mesure que l’humanité se perfectionne, l’homme se dégrade »",
+    "col": "science-bonheur/2/2",
+    "o": "Lettre à Louise Colet, 8 octobre 1852",
+    "x": "Les sociétés de l’avenir, organisées comme des mécaniques, n’auront plus besoin d’âme ni de vertu. Le bonheur du tout n’est pas celui de la partie.",
+    "n": [
+      "progrès",
+      "individu",
+      "bonheur",
+      "morale"
+    ]
+  },
+  {
+    "aid": "platon",
+    "t": "Calliclès : laisser aller ses passions",
+    "col": "bonheur-se-mesure/0/2",
+    "o": "Gorgias",
+    "x": "Selon Calliclès, le bonheur consiste à laisser croître ses passions et à les assouvir avec courage et intelligence ; la masse, incapable de vivre ainsi, loue la tempérance et la justice par faiblesse. Un tel bonheur n’est pas partageable.",
+    "n": [
+      "bonheur",
+      "désir",
+      "justice",
+      "passions"
+    ]
+  },
+  {
+    "aid": "epicure",
+    "nom": "Épicure",
+    "dates": "341 – 270 av. J.-C.",
+    "courant": "Épicurisme",
+    "intro": "Le bonheur par la mesure des désirs.",
+    "t": "La mesure des désirs, condition du bonheur",
+    "col": "bonheur-se-mesure/1/0",
+    "o": "Lettre à Ménécée",
+    "c": "Le plaisir est principe et fin de la vie bienheureuse.",
+    "x": "Il faut distinguer les désirs naturels et nécessaires, naturels seulement, et vains, pour rapporter tout choix à la santé du corps et à l’absence de trouble de l’âme. Le sage calcule les plaisirs et les peines et peut choisir une souffrance en vue d’un plaisir plus grand.",
+    "n": [
+      "bonheur",
+      "désir",
+      "plaisir",
+      "sagesse"
+    ]
+  },
+  {
+    "aid": "mill",
+    "nom": "John Stuart Mill",
+    "dates": "1806 – 1873",
+    "courant": "Utilitarisme",
+    "intro": "Le plus grand bonheur du plus grand nombre, en quantité et en qualité.",
+    "t": "Le plus grand bonheur total et général",
+    "col": "bonheur-se-mesure/1/1",
+    "o": "L’Utilitarisme",
+    "x": "La fin dernière est une existence aussi exempte que possible de douleurs et riche en jouissances, en quantité et en qualité ; la qualité se juge par la préférence de ceux qui ont l’expérience des deux plaisirs. Le législateur réduit la souffrance du plus grand nombre.",
+    "n": [
+      "bonheur",
+      "utilitarisme",
+      "politique",
+      "plaisir"
+    ]
+  },
+  {
+    "aid": "bentham",
+    "nom": "Jeremy Bentham",
+    "dates": "1748 – 1832",
+    "courant": "Utilitarisme",
+    "intro": "Le calcul des plaisirs et des peines.",
+    "t": "Le calcul des plaisirs et des peines",
+    "col": "bonheur-se-mesure/1/1",
+    "o": "Introduction aux principes de morale et de législation",
+    "x": "Sept critères mesurent plaisirs et peines : intensité, durée, certitude, proximité, fécondité, pureté, portée. Objection : le calcul suppose des unités homogènes, et l’absence de souffrance n’est pas un plaisir positif.",
+    "n": [
+      "bonheur",
+      "utilitarisme",
+      "plaisir",
+      "souffrance"
+    ]
+  },
+  {
+    "aid": "baudelaire",
+    "nom": "Baudelaire",
+    "dates": "1821 – 1867",
+    "courant": "Poésie",
+    "intro": "Contre l’idée moderne de progrès.",
+    "t": "Le progrès, « fanal obscur »",
+    "col": "bonheur-se-mesure/1/2",
+    "o": "Curiosités esthétiques",
+    "x": "L’idée de progrès jette des ténèbres sur la connaissance, décharge chacun de son devoir et confond l’ordre matériel (vapeur, électricité, gaz) et l’ordre spirituel. Les progrès de la civilisation n’épargnent pas aux individus leurs souffrances.",
+    "n": [
+      "progrès",
+      "morale",
+      "bonheur"
+    ]
+  },
+  {
+    "aid": "kant",
+    "t": "Le paternalisme, « le plus grand despotisme »",
+    "col": "bonheur-se-mesure/2/1",
+    "o": "Théorie et pratique",
+    "c": "Personne ne peut me conduire à être heureux à sa manière.",
+    "x": "Chacun cherche son bonheur comme il l’entend, sans nuire à la liberté d’autrui. Un gouvernement qui traite les sujets en enfants mineurs pour faire leur bonheur supprime toute liberté : on peut garantir les conditions du bonheur, non le bonheur lui-même.",
+    "n": [
+      "bonheur",
+      "liberté",
+      "politique",
+      "droit"
+    ]
+  },
+  {
+    "aid": "freud",
+    "t": "Le bonheur, phénomène épisodique",
+    "col": "bonheur-se-mesure/2/2",
+    "o": "Malaise dans la civilisation",
+    "c": "Nous sommes ainsi faits que seul le contraste est capable de nous dispenser une jouissance intense.",
+    "x": "Le bonheur naît de la satisfaction soudaine d’une tension et n’est qu’épisodique ; la souffrance menace du corps, du monde et des autres. La société exige que nous soyons mesurés : toute mesure est une souffrance.",
+    "n": [
+      "bonheur",
+      "souffrance",
+      "désir",
+      "société"
+    ]
+  },
+  {
+    "aid": "montaigne",
+    "t": "L’inconstance de nos actions : pas de « caractère universel »",
+    "col": "on-devient-humain/0/0",
+    "o": "Essais, II, 1, « De l’inconstance de nos actions »",
+    "x": "Nos actions se contredisent au point de sembler venir de fonds différents (Néron pleurant en signant une condamnation à mort). Les auteurs veulent faire de nous un composé solide et stable selon un patron universel : mais chacun réalise son humanité par une individualité qui varie.",
+    "n": [
+      "inconstance",
+      "individu",
+      "universel",
+      "identité"
+    ]
+  },
+  {
+    "aid": "comte",
+    "t": "« Il n’y a de réel que l’Humanité »",
+    "col": "on-devient-humain/1/2",
+    "o": "Système de politique positive, conclusion",
+    "c": "L’homme proprement dit n’est qu’une pure abstraction : il n’y a de réel que l’HUMANITÉ.",
+    "x": "Pour Comte, l’individu n’existe pas réellement : seul existe le Grand-Être. Paradoxe : l’Humanité est faite d’individus dont d’autres cerveaux individuels se souviennent.",
+    "n": [
+      "individu",
+      "humanité",
+      "société",
+      "mémoire"
+    ]
+  },
+  {
+    "aid": "palante",
+    "nom": "Georges Palante",
+    "dates": "1862 – 1925",
+    "courant": "Individualisme",
+    "intro": "La sensibilité individualiste contre le grégarisme.",
+    "t": "La sensibilité individualiste",
+    "col": "on-devient-humain/2/1",
+    "o": "La Sensibilité individualiste",
+    "x": "Devenir un être humain, c’est refuser le conformisme social : besoin d’indépendance, de sincérité, sentiment de la barrière entre les moi. Ce n’est ni narcissisme ni égoïsme, mais amour de la différence en soi et chez les autres.",
+    "n": [
+      "individu",
+      "singularité",
+      "société",
+      "liberté"
+    ]
+  },
+  {
+    "aid": "durkheim",
+    "t": "Le culte de l’individu, représentant de l’humanité",
+    "col": "on-devient-humain/2/0",
+    "o": "« L’individualisme et les intellectuels » (1898)",
+    "x": "Pour les modernes, l’individu a une valeur sacrée : il est à la fois infiniment lui-même et représentant de l’humanité. Reste à articuler le singulier et l’universel.",
+    "n": [
+      "individu",
+      "religion",
+      "humanité",
+      "dignité"
+    ]
+  },
+  {
+    "aid": "leibniz",
+    "t": "Le principe des indiscernables",
+    "col": "homme-unique/0/0",
+    "o": "Discours de métaphysique",
+    "x": "Corollaire du principe de raison : il n’y a pas dans le monde deux êtres absolument identiques, sans quoi Dieu n’aurait pas de raison de les traiter différemment. Chaque individu est unique par sa notion complète ; le monde serait autre si un seul grain de poussière manquait.",
+    "n": [
+      "individu",
+      "singularité",
+      "identité",
+      "Dieu"
+    ]
+  },
+  {
+    "aid": "rousseau",
+    "t": "« L’amour de soi-même est toujours bon »",
+    "col": "homme-unique/0/1",
+    "o": "Émile, IV",
+    "c": "L’amour de soi-même est toujours bon, et toujours conforme à l’ordre.",
+    "x": "Chacun est chargé de sa propre conservation et doit y veiller sans cesse. Passion naturelle, qui ne vient pas de l’imitation, elle s’étend à ceux qui nous secourent.",
+    "n": [
+      "moi",
+      "nature",
+      "passions",
+      "individu"
+    ]
+  },
+  {
+    "aid": "ovide",
+    "t": "Narcisse et Écho : l’aveuglement à l’altérité",
+    "col": "homme-unique/0/2",
+    "o": "Métamorphoses, III",
+    "x": "Écho ne peut que répéter la parole d’autrui ; Narcisse ne voit l’autre que comme une image de soi qu’il ne reconnaît pas. Sa tragédie n’est pas l’amour de soi, mais l’aveuglement à l’altérité des autres.",
+    "n": [
+      "moi",
+      "autrui",
+      "altérité",
+      "mythe"
+    ]
+  },
+  {
+    "aid": "montesquieu",
+    "nom": "Montesquieu",
+    "dates": "1689 – 1755",
+    "courant": "Lumières",
+    "intro": "Homme avant d’être Français.",
+    "t": "« Je suis nécessairement homme et je ne suis Français que par hasard »",
+    "col": "homme-unique/1/1",
+    "o": "Pensées",
+    "x": "Si une chose utile à ma nation était ruineuse à une autre, je ne la proposerais pas : l’universel, le genre humain, l’emporte sur les appartenances particulières.",
+    "n": [
+      "universel",
+      "humanité",
+      "nation",
+      "cosmopolitisme"
+    ]
+  },
+  {
+    "aid": "nietzsche",
+    "t": "La conscience, réseau de communications d’homme à homme",
+    "col": "homme-unique/1/2",
+    "o": "Le Gai Savoir, § 354",
+    "x": "La conscience s’est développée parce que l’homme, l’animal le plus exposé, devait se rendre intelligible pour obtenir aide et protection. Elle n’exprime pas mon unité individuelle, mais intériorise la morale du troupeau.",
+    "n": [
+      "conscience",
+      "langage",
+      "individu",
+      "société"
+    ]
+  },
+  {
+    "aid": "chateaubriand",
+    "nom": "Chateaubriand",
+    "dates": "1768 – 1848",
+    "courant": "Romantisme",
+    "intro": "La solitude de René.",
+    "t": "La solitude de René, une impasse",
+    "col": "homme-unique/2/0",
+    "o": "René",
+    "c": "Levez-vous vite, orages désirés, qui devez emporter René dans les espaces d’une autre vie !",
+    "x": "L’homme seul ne découvre pas son individualité mais sa précarité, un ennui morne et une agitation stérile : il a besoin des autres pour se découvrir dans son unité.",
+    "n": [
+      "individu",
+      "solitude",
+      "autrui"
+    ]
+  },
+  {
+    "aid": "palante",
+    "t": "La haine de l’unanimisme",
+    "col": "homme-unique/2/1",
+    "o": "La Sensibilité individualiste",
+    "x": "L’individualiste aime la différence en soi et chez les autres, contre une sensibilité « chrétienne, humanitaire, solidariste et démocratique » qui voudrait effacer les distinctions entre les moi, et contre le dressage social.",
+    "n": [
+      "individu",
+      "singularité",
+      "société"
+    ]
+  },
+  {
+    "aid": "montaigne",
+    "t": "« Je ne peins pas l’être. Je peins le passage »",
+    "col": "homme-unique/2/2",
+    "o": "Essais, III, 2, « Du repentir »",
+    "x": "Le moi change de jour en jour, de minute en minute ; l’âme est « toujours en apprentissage et en épreuve ». Cette diversité interne rattache à l’humanité et rend sensible à la différence des autres.",
+    "n": [
+      "moi",
+      "inconstance",
+      "identité",
+      "temps"
     ]
   }
 ];
